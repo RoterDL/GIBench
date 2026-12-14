@@ -4,13 +4,19 @@
   "prompt_source": "benchmark/endovl/services/api_service.py (English alternatives)",
   "system_role": "system",
   "system_prompt": "You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.",
-  "prepend_context_to": ["Q4", "Q5"],
+  "intended_prepend_context_to": ["Q4", "Q5"],
+  "historical_context_rule": "Archived runner prepends context_prompt only when question_type == '简答题'. In archived control runs, Lingshu-32B and HuatuoGPT-Vision-34B used Chinese stems (question_type='简答题', 2,000/2,000 Q4/Q5 items matched), whereas medgemma-27b-it used English stems (question_type='Short Answer', 0/2,000 matched under the archived runner condition despite saving English context_prompt metadata in output files; no raw request logs remain to verify runtime concatenation independently).",
   "context_prompt": "Please analyze according to the following requirements:\n1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.\nPlease analyze this endoscopic image and answer the questions:\n",
   "historical_runs": {
-    "source": "benchmark/other_results",
+    "source": "archived English control records",
     "system_and_context": "English, with one additional space after 'results.' before the newline in context_prompt.",
     "English_stems": ["medgemma-27b-it"],
-    "Chinese_stems": ["Lingshu-32B", "HuatuoGPT-Vision-34B"]
+    "Chinese_stems": ["Lingshu-32B", "HuatuoGPT-Vision-34B"],
+    "context_condition_matched_q4_q5": {
+      "Lingshu-32B": "2000/2000 (question_type='简答题')",
+      "HuatuoGPT-Vision-34B": "2000/2000 (question_type='简答题')",
+      "medgemma-27b-it": "0/2000 under archived runner condition (question_type='Short Answer')"
+    }
   },
   "Q1": "Which segment of the digestive tract is the main anatomical site shown in this image? Please select from the following options and return ONLY the letter representing the answer. No other text is allowed. Options: A. Esophagus, B. Stomach, C. Duodenum, D. Colorectum",
   "Q2": "[Instruction] Analyze this image. Task: Output the bounding box of the lesion in the image. Output Rules: 1. If no lesion is present, output: None of the above. 2. If a lesion is present, the output must be and only be the correctly formatted bounding box coordinates: [x1, y1, x2, y2]. No other text is allowed.",

@@ -79,6 +79,12 @@ class Evaluation(CliCase):
         self.reject(b'{"FIELD_SENTINEL":0,"FIELD_SENTINEL":1}', "duplicate field")
         self.reject(None)
         self.reject(bytes([255]))
+        for flag in ("--help=/tmp/FILE_SENTINEL.json", "-h=/tmp/FILE_SENTINEL.json", "--unknown=/tmp/FILE_SENTINEL.json"):
+            run = self.run_cli(flag)
+            self.assertEqual(run.returncode, 2)
+            self.assertEqual(run.stdout, b"")
+            self.assertIn(b"error:", run.stderr)
+            self.assertNotIn(b"FILE_SENTINEL", run.stderr)
 
     def test_prompt_assets(self):
         for name in ("primary_zh", "control_en"):
@@ -89,11 +95,13 @@ class Evaluation(CliCase):
                 self.assertEqual(set(asset["Q3"]), set("ABD"))
                 self.assertTrue(all(asset["Q3"].values()))
                 self.assertEqual(asset["system_role"], "system")
-                self.assertEqual(asset["prepend_context_to"], ["Q4", "Q5"])
                 self.assertTrue(asset["context_prompt"].endswith("\n"))
                 if name == "primary_zh":
+                    self.assertEqual(asset["prepend_context_to"], ["Q4", "Q5"])
                     self.assertIn("进行分析时，应预测其可能性，同时必须声明该判断仅为推测，最终诊断须以临床报告结果为准。", asset["context_prompt"])
                 else:
+                    self.assertEqual(asset["intended_prepend_context_to"], ["Q4", "Q5"])
+                    self.assertIn("Short Answer", asset["historical_context_rule"])
                     self.assertIn("only a conjecture", asset["context_prompt"])
                     self.assertIn("Lingshu-32B", asset["historical_runs"]["Chinese_stems"])
                     self.assertIn("Advanced esophageal cance,", asset["Q3"]["A"])

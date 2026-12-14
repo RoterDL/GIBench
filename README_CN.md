@@ -40,9 +40,9 @@ Q2 将所有真值框合并为最小外接矩形，按文本顺序取首个可�
 
 Q4、Q5 的有效作答率为有效数除以总数。`valid_only` 仅汇总有效作答，报告五维总分（5–25）与综合分（1–5）的均值、样本标准差及各维均值。`zero_imputed` 仅用于敏感性分析，对无有效作答的五维均填零。
 
-[中文主跑批配置](offline/primary_zh.json)和[全英文对照配置](offline/control_en.json)保留 Q1–Q5 原始题干，包括中文 Q3 的“粘”、Q5 示例未闭合的引号、英文 Q3 的 `cance` 和 Q4 的 `cm cm`。Q3 模板 A/B/C 分别对应部位 A/B/D。每题均以 `system` 角色发送 `system_prompt`，仅在简答题 Q4、Q5 的题干前拼接 `context_prompt`，保留末尾换行。评分器沿用中文解析规则，包括 Q2 的“无”。[展示性润色提示](offline/display_en.json)取自初投稿表 1，统一了空格。
+[中文主跑批配置](offline/primary_zh.json)和[全英文对照配置](offline/control_en.json)保留 Q1–Q5 原始题干，包括中文 Q3 的“粘”、Q5 示例未闭合的引号、英文 Q3 的 `cance` 和 Q4 的 `cm cm`。Q3 模板 A/B/C 分别对应部位 A/B/D。中文主跑批中，每题均以 `system` 角色发送 `system_prompt`，且仅在简答题 Q4、Q5（`question_type == "简答题"`）的题干前拼接 `context_prompt`（保留末尾换行）。评分器沿用中文解析规则，包括 Q2 的“无”。[展示性润色提示](offline/display_en.json)取自初投稿表 1，统一了空格。
 
-全英文配置将英文题干与下列两段英文提示词配套使用。历史对照记录中，`medgemma-27b-it` 使用英文题干，`Lingshu-32B` 和 `HuatuoGPT-Vision-34B` 使用中文题干。三者均记录了英文系统提示词和上下文提示词，上下文中 `results.` 与换行符之间多一个空格。
+全英文配置将英文题干与下列两段英文提示词配套，预期同样在 Q4、Q5 前拼接 `context_prompt`。但核查历史对照记录可见，三者均保存了英文系统提示词和上下文提示词（`results.` 与换行符之间多一个空格）：`Lingshu-32B` 和 `HuatuoGPT-Vision-34B` 使用中文题干（`question_type == "简答题"`，在归档运行器条件下命中 2,000/2,000 条 Q4/Q5 拼接），而 `medgemma-27b-it` 使用英文题干（`question_type == "Short Answer"`，在归档运行器条件下命中 0/2,000 条，且无原始请求报文日志可独立核实运行时是否实际拼接）。
 
 `system_prompt`
 
