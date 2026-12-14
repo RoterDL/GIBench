@@ -1,0 +1,126 @@
+{
+  "profile": "verified_v1",
+  "models": {
+    "ERNIE-4.5-Turbo-VL-32K": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": [
+        {
+          "when": "all_within_unit",
+          "scale": "unit_only"
+        }
+      ]
+    },
+    "GLM-4.5V": {
+      "scale": "norm_1000",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "Qwen2.5-VL-72B-Instruct": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "gemini-3-pro-preview": {
+      "scale": "norm_1000",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": [
+        {
+          "when": "all_within_unit",
+          "scale": "unit_only"
+        },
+        {
+          "when": "any_above_1000",
+          "scale": "pixel"
+        },
+        {
+          "when": "pixel_exceeds_image",
+          "scale": "norm_1000"
+        }
+      ]
+    },
+    "qwen3-vl-plus": {
+      "scale": "norm_1000",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": [
+        {
+          "when": "all_within_unit",
+          "scale": "unit_only"
+        }
+      ]
+    },
+    "claude-sonnet-4-5-20250929-thinking": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "gemini-2.5-pro-thinking": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": [
+        {
+          "when": "all_within_unit",
+          "scale": "unit_only"
+        },
+        {
+          "when": "any_above_1000",
+          "scale": "pixel"
+        },
+        {
+          "when": "pixel_exceeds_image",
+          "scale": "norm_1000"
+        }
+      ]
+    },
+    "gpt-4o": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "gpt-5-chat": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "xywh_legacy",
+      "box_rules": []
+    },
+    "medgemma-27b-it": {
+      "scale": "norm_1000",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "HuatuoGPT-Vision-34B": {
+      "scale": "unit_only",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": []
+    },
+    "Lingshu-32B": {
+      "scale": "pixel",
+      "axis_order": "xyxy",
+      "reversed_corner_rule": "sort_corners",
+      "box_rules": [
+        {
+          "when": "all_within_unit",
+          "scale": "unit_only"
+        },
+        {
+          "when": "any_above_1000",
+          "scale": "pixel"
+        },
+        {
+          "when": "pixel_exceeds_image",
+          "scale": "norm_1000"
+        }
+      ]
+    }
+  }
+}

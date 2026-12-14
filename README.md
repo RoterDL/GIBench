@@ -6,9 +6,37 @@
 
 ## Overview
 
-GIBench benchmarks **12 AI models** against **6 physicians** across **5 clinical evaluation dimensions**, covering **20 lesion types** and **947 images** from three anatomical regions: esophagus, stomach, and colorectum.
+The historical [leaderboard](https://roterdl.github.io/GIBench/) reports the **947-image intersection**. Its published values remain unchanged. The revised primary analysis uses **1,000 images** across 20 diseases of the esophagus, stomach and colorectum. The 947-image intersection is a sensitivity analysis. The **60-image reader study** compares models and six physicians on the same cases. These cohorts overlap.
 
-> **Note:** The GIBench dataset will be publicly released upon paper acceptance. Please stay tuned.
+## Offline evaluation
+
+Run from this directory with Python 3.11+ and the standard library. No installation, network, credentials or clinical files are needed.
+
+```sh
+python3 -m offline examples/synthetic.json
+python3 -m unittest discover -s tests
+```
+
+The CLI prints JSON matching [the checked result](examples/expected.json). A malformed document or invalid schema exits nonzero. An empty `rows` array is valid. Undefined statistics are `"NA"`. See [all-invalid examples](examples/no_valid.json). The optional maintainer check `PYTHONPATH=.:../revision/src python3 tests/parity.py` requires the companion research checkout and its Python dependencies. It compares every output field against independent recomputation on synthetic inputs.
+
+### Input contract
+
+Use one UTF-8 JSON object per model and cohort, with exactly `model` (a key in [verified_v1](offline/q2_coordinates.json)) and `rows` (one object per image). See [synthetic.json](examples/synthetic.json). Each row requires all fields below.
+
+- `id` is a unique nonblank string. `site` is the true site A (esophagus), B (stomach) or D (colorectum). `diagnosis` is the true site-specific disease letter A–G, A–F or A–G, respectively. The last **prompt** option H, G or H denotes no lesion.
+- `width` and `height` are positive integer pixels. `boxes` contains one or more nondegenerate, finite pixel rectangles `[x1,y1,x2,y2]`.
+- `Q1`, `Q2`, `Q3` are nonblank answer strings. Supply the reserved code `text_refusal`, `provider_blocked` or `technical_failure` for an adjudicated non-answer. Identify these upstream. Other unparseable text counts as a format violation.
+- `Q4` and `Q5` each require an object such as `{"status":"valid","scores":[1,2,3,4,5]}`. Status is `valid` or one of the three non-answer codes. Supply five integers from 1 to 5 in [rubric](offline/rubric.md) order. Only non-answers may use `null` for scores. Retained ratings on non-answers count toward `n_scored` only. The package reproduces deterministic aggregation of supplied ratings. It does not perform inference, adjudicate refusals or call a live judge.
+
+### Scoring and prompts
+
+Q1 and Q3 accuracy use every row. Macro accuracy and Macro-F1 weight supported classes equally (three sites and 20 diseases in the full cohort). Q1 keeps duodenum C as a prediction and excludes it from the macro average at zero support. Q3 uses the true site, with separate confusion rows and site summaries. The gastric disease column G is inapplicable. A gastric G prediction goes to `no_lesion`.
+
+Q2 encloses all reference boxes, keeps the first parsable box in text order and preserves decimals without clipping predictions. The four outcomes are unparseable (non-answer plus format violation), explicit no lesion (`无`), parsable zero IoU and parsable positive IoU. Overall mIoU and Recall at IoU ≥ τ include every image, assigning zero IoU when there is no box. Conditional mIoU includes every parsable box. Thresholds run from 0 to 1 in increments of 0.05.
+
+For Q4 and Q5, valid-answer rate is valid / total. `valid_only` reports the mean of the five-dimension sums (5–25) and its rescaled composite (1–5), sample SDs and dimension means. `zero_imputed` replaces each non-answer with five zeros for sensitivity analysis only.
+
+[Chinese primary-run prompts](offline/primary_zh.json) and [English control prompts](offline/control_en.json) preserve the benchmark configuration text. Q3 maps templates A/B/C to sites A/B/D. [Polished display prompts](offline/display_en.json) reproduce original manuscript Table 1 with normalized spaces. The scorer uses the Chinese primary-run rules, including the Q2 no-lesion token.
 
 ### Updates
 
@@ -75,7 +103,7 @@ Visit [https://roterdl.github.io/GIBench/](https://roterdl.github.io/GIBench/)
 
 ## License
 
-This project is for research purposes.
+The [MIT license](LICENSE) covers the evaluation code, scripts, prompts, rubric and synthetic examples. Clinical data are excluded. Release after acceptance under CC BY-NC 4.0 is proposed and remains subject to institutional authorization.
 
 ## Citation
 
