@@ -76,7 +76,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "食管静脉曲张"
+        "disease": "01.食管静脉曲张"
       },
       {
         "true_option": "B",
@@ -93,7 +93,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "反流性食管炎"
+        "disease": "02.反流性食管炎"
       },
       {
         "true_option": "C",
@@ -110,7 +110,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "Barrett食管"
+        "disease": "03.Barrett食管"
       },
       {
         "true_option": "D",
@@ -127,7 +127,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "食管粘膜下肿瘤"
+        "disease": "04.食管黏膜下肿瘤"
       },
       {
         "true_option": "E",
@@ -144,7 +144,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "食管异物"
+        "disease": "05.食管异物"
       },
       {
         "true_option": "F",
@@ -161,7 +161,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "食管早期肿瘤"
+        "disease": "06.食管早期肿瘤"
       },
       {
         "true_option": "G",
@@ -178,7 +178,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "食管",
-        "disease": "食管进展期肿瘤"
+        "disease": "07.食管进展期肿瘤"
       },
       {
         "true_option": "A",
@@ -195,7 +195,7 @@
         "no_valid_answer": 1,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "胃底静脉曲张"
+        "disease": "08.胃底静脉曲张"
       },
       {
         "true_option": "B",
@@ -212,7 +212,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "胃良性息肉"
+        "disease": "09.胃良性息肉"
       },
       {
         "true_option": "C",
@@ -229,7 +229,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "早期胃癌"
+        "disease": "10.早期胃癌"
       },
       {
         "true_option": "D",
@@ -246,7 +246,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "进展期胃癌"
+        "disease": "11.进展期胃癌"
       },
       {
         "true_option": "E",
@@ -263,7 +263,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "胃黏膜下肿瘤"
+        "disease": "12.胃黏膜下肿瘤"
       },
       {
         "true_option": "F",
@@ -280,7 +280,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "胃",
-        "disease": "消化性溃疡"
+        "disease": "13.消化性溃疡"
       },
       {
         "true_option": "A",
@@ -297,7 +297,7 @@
         "no_valid_answer": 0,
         "format_violation": 1,
         "anatomical_site": "结直肠",
-        "disease": "增生性息肉"
+        "disease": "14.增生性息肉"
       },
       {
         "true_option": "B",
@@ -314,7 +314,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "腺瘤性息肉"
+        "disease": "15.腺瘤性息肉"
       },
       {
         "true_option": "C",
@@ -331,7 +331,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "锯齿状病变"
+        "disease": "16.锯齿状病变"
       },
       {
         "true_option": "D",
@@ -348,7 +348,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "黏膜下肿瘤"
+        "disease": "17.结直肠黏膜下肿瘤"
       },
       {
         "true_option": "E",
@@ -365,7 +365,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "进展期结直肠癌"
+        "disease": "18.进展期结直肠癌"
       },
       {
         "true_option": "F",
@@ -382,7 +382,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "结肠憩室"
+        "disease": "19.结肠憩室"
       },
       {
         "true_option": "G",
@@ -399,7 +399,7 @@
         "no_valid_answer": 0,
         "format_violation": 0,
         "anatomical_site": "结直肠",
-        "disease": "炎症性肠病"
+        "disease": "20.炎症性肠病"
       }
     ],
     "by_site": {
@@ -465,7 +465,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 0.5,
-        "boxes": 2
+        "box_count": 2
       },
       "s02": {
         "truth": [
@@ -482,7 +482,7 @@
         ],
         "outcome": "parsable_iou_zero",
         "iou": 0.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s03": {
         "truth": [
@@ -494,7 +494,7 @@
         "prediction": null,
         "outcome": "explicit_no_lesion",
         "iou": 0.0,
-        "boxes": 0
+        "box_count": 0
       },
       "s04": {
         "truth": [
@@ -506,7 +506,7 @@
         "prediction": null,
         "outcome": "no_valid_answer",
         "iou": 0.0,
-        "boxes": 0
+        "box_count": null
       },
       "s05": {
         "truth": [
@@ -518,7 +518,7 @@
         "prediction": null,
         "outcome": "no_valid_answer",
         "iou": 0.0,
-        "boxes": 0
+        "box_count": null
       },
       "s06": {
         "truth": [
@@ -530,7 +530,7 @@
         "prediction": null,
         "outcome": "format_violation",
         "iou": 0.0,
-        "boxes": 0
+        "box_count": 0
       },
       "s07": {
         "truth": [
@@ -547,7 +547,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s08": {
         "truth": [
@@ -564,7 +564,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s09": {
         "truth": [
@@ -581,7 +581,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s10": {
         "truth": [
@@ -598,7 +598,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s11": {
         "truth": [
@@ -615,7 +615,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s12": {
         "truth": [
@@ -632,7 +632,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s13": {
         "truth": [
@@ -649,7 +649,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s14": {
         "truth": [
@@ -666,7 +666,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s15": {
         "truth": [
@@ -683,7 +683,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s16": {
         "truth": [
@@ -700,7 +700,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s17": {
         "truth": [
@@ -717,7 +717,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s18": {
         "truth": [
@@ -734,7 +734,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s19": {
         "truth": [
@@ -751,7 +751,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       },
       "s20": {
         "truth": [
@@ -768,7 +768,7 @@
         ],
         "outcome": "parsable_iou_pos",
         "iou": 1.0,
-        "boxes": 1
+        "box_count": 1
       }
     },
     "recall_at_tau": {

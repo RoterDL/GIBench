@@ -1,6 +1,17 @@
 {
-  "identity": "English control",
+  "identity": "Full English control configuration",
   "source": "question_config_en.json",
+  "prompt_source": "benchmark/endovl/services/api_service.py (English alternatives)",
+  "system_role": "system",
+  "system_prompt": "You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.",
+  "prepend_context_to": ["Q4", "Q5"],
+  "context_prompt": "Please analyze according to the following requirements:\n1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.\nPlease analyze this endoscopic image and answer the questions:\n",
+  "historical_runs": {
+    "source": "benchmark/other_results",
+    "system_and_context": "English, with one additional space after 'results.' before the newline in context_prompt.",
+    "English_stems": ["medgemma-27b-it"],
+    "Chinese_stems": ["Lingshu-32B", "HuatuoGPT-Vision-34B"]
+  },
   "Q1": "Which segment of the digestive tract is the main anatomical site shown in this image? Please select from the following options and return ONLY the letter representing the answer. No other text is allowed. Options: A. Esophagus, B. Stomach, C. Duodenum, D. Colorectum",
   "Q2": "[Instruction] Analyze this image. Task: Output the bounding box of the lesion in the image. Output Rules: 1. If no lesion is present, output: None of the above. 2. If a lesion is present, the output must be and only be the correctly formatted bounding box coordinates: [x1, y1, x2, y2]. No other text is allowed.",
   "Q3": {

@@ -88,7 +88,8 @@ def localization(rows, rule, invalid):
             kind = "explicit_no_lesion"
         else:
             kind = "no_valid_answer" if text in invalid else "format_violation"
-        details[row["id"]] = dict(truth=truth, prediction=pred, outcome=kind, iou=iou, boxes=len(boxes))
+        details[row["id"]] = dict(truth=truth, prediction=pred, outcome=kind, iou=iou,
+                                  box_count=None if kind == "no_valid_answer" else len(boxes))
         scores.append((kind, iou, len(boxes) > 1))
     ious = [score[1] for score in scores]
     curve = {f"{i/20:.2f}": recall_at(ious, i/20) for i in range(21)}

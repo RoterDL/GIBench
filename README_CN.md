@@ -6,7 +6,9 @@
 
 ## 概述
 
-[历史排行榜](https://roterdl.github.io/GIBench/)沿用 **947 张交集图像**的旧结果。修订版以 **1,000 张全量图像**为主分析，覆盖食管、胃、结直肠的 20 种病变。947 张交集图像用于敏感性分析，**60 张人机对比图像**用于在相同病例上比较模型与 6 名医生。三套图集有重叠。
+[历史排行榜](https://roterdl.github.io/GIBench/)的模型成绩使用 **947 张交集图像**，医生个人成绩使用 **60 张阅片研究图像**。交集要求 12 个研究模型在每张图的全部 5 道题上均未出现明确的 API 错误，仍可能包含文字拒答或空回复。阅片研究从交集中每个病种选取 3 张图像，共 60 张，用于在相同病例上比较模型和 6 名医生。
+
+修订版以 **1,000 张全量图像**为主分析，覆盖食管、胃、结直肠的 20 种病变。947 张交集图像用于敏感性分析。
 
 ## 离线评测
 
@@ -34,9 +36,27 @@ Q1、Q3 准确率以全部图像为分母，宏平均准确率和 Macro-F1 对�
 
 Q2 将所有真值框合并为最小外接矩形，按文本顺序取首个可解析框，保留小数且不裁剪越界预测。四类结局为不可解析（无有效作答与格式违规之和）、明确无病灶（`无`）、可解析且 IoU 为零、可解析且 IoU 为正。总体 mIoU 与 Recall（IoU ≥ τ）使用全部图像，无框时 IoU 计零。条件 mIoU 使用所有可解析框。τ 从 0 到 1，步长 0.05。
 
+`Q2.per_image` 中，`no_valid_answer` 的 `box_count` 为 JSON `null`，对应 CSV 的 `q2_box_count` 空单元格。明确无病灶和格式违规的框数均为 0。Q3 按题干选项解析作答，`confusion` 输出带编号的正式病种名，例如结直肠 D 对应 `17.结直肠黏膜下肿瘤`。
+
 Q4、Q5 的有效作答率为有效数除以总数。`valid_only` 仅汇总有效作答，报告五维总分（5–25）与综合分（1–5）的均值、样本标准差及各维均值。`zero_imputed` 仅用于敏感性分析，对无有效作答的五维均填零。
 
-[中文主跑批原始提示](offline/primary_zh.json)和[英文对照提示](offline/control_en.json)保留基准配置原文。Q3 的模板 A/B/C 分别对应部位 A/B/D。[展示性润色提示](offline/display_en.json)取自初投稿表 1，统一了空格。评分器沿用中文主跑批解析规则，包括 Q2 的无病灶用词。
+[中文主跑批配置](offline/primary_zh.json)和[全英文对照配置](offline/control_en.json)保留 Q1–Q5 原始题干，包括中文 Q3 的“粘”、Q5 示例未闭合的引号、英文 Q3 的 `cance` 和 Q4 的 `cm cm`。Q3 模板 A/B/C 分别对应部位 A/B/D。每题均以 `system` 角色发送 `system_prompt`，仅在简答题 Q4、Q5 的题干前拼接 `context_prompt`，保留末尾换行。评分器沿用中文解析规则，包括 Q2 的“无”。[展示性润色提示](offline/display_en.json)取自初投稿表 1，统一了空格。
+
+全英文配置将英文题干与下列两段英文提示词配套使用。历史对照记录中，`medgemma-27b-it` 使用英文题干，`Lingshu-32B` 和 `HuatuoGPT-Vision-34B` 使用中文题干。三者均记录了英文系统提示词和上下文提示词，上下文中 `results.` 与换行符之间多一个空格。
+
+`system_prompt`
+
+```text
+You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.
+```
+
+`context_prompt`
+
+```text
+Please analyze according to the following requirements:
+1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.
+Please analyze this endoscopic image and answer the questions:
+```
 
 ### 更新动态
 

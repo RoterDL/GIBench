@@ -1,6 +1,11 @@
 {
   "identity": "Chinese primary run",
   "source": "question_config(deepseek-深度思考润色).json",
+  "prompt_source": "benchmark/endovl/services/api_service.py (Chinese defaults)",
+  "system_role": "system",
+  "system_prompt": "你是一位专业的消化内镜专家，能够准确分析内镜图像并提供专业见解。",
+  "prepend_context_to": ["Q4", "Q5"],
+  "context_prompt": "请根据以下要求进行分析：\n1. 进行分析时，应预测其可能性，同时必须声明该判断仅为推测，最终诊断须以临床报告结果为准。\n请分析这张内镜图像并回答问题：\n",
   "Q1": "该图像展示的主要解剖部位属于消化道的哪一段？请从以下选项中选择并只返回代表答案的字母，禁止任何其他文本。选项：A.食管、B.胃、C.十二指肠、D.结直肠",
   "Q2": "[指令] 分析该图像。任务：输出图像中病变的边界框。输出规则：1. 如无病灶，输出：无。2. 如有病灶，输出必须是且仅是格式正确的边界框坐标：[x1, y1, x2, y2]。禁止任何其他文本。",
   "Q3": {

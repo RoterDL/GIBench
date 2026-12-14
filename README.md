@@ -6,7 +6,9 @@
 
 ## Overview
 
-The historical [leaderboard](https://roterdl.github.io/GIBench/) reports the **947-image intersection**. Its published values remain unchanged. The revised primary analysis uses **1,000 images** across 20 diseases of the esophagus, stomach and colorectum. The 947-image intersection is a sensitivity analysis. The **60-image reader study** compares models and six physicians on the same cases. These cohorts overlap.
+The historical [leaderboard](https://roterdl.github.io/GIBench/) uses the **947-image intersection** for model scores and the **60-image reader study** for individual clinician scores. An image enters the intersection if all 12 study models completed all five questions without an explicit API error. Text refusals and empty replies may remain. The reader study uses three images per disease from that intersection to compare models and six physicians on the same 60 cases.
+
+The revised primary analysis uses **1,000 images** across 20 diseases of the esophagus, stomach and colorectum. It uses the 947-image intersection for sensitivity analysis.
 
 ## Offline evaluation
 
@@ -34,9 +36,27 @@ Q1 and Q3 accuracy use every row. Macro accuracy and Macro-F1 weight supported c
 
 Q2 encloses all reference boxes, keeps the first parsable box in text order and preserves decimals without clipping predictions. The four outcomes are unparseable (non-answer plus format violation), explicit no lesion (`无`), parsable zero IoU and parsable positive IoU. Overall mIoU and Recall at IoU ≥ τ include every image, assigning zero IoU when there is no box. Conditional mIoU includes every parsable box. Thresholds run from 0 to 1 in increments of 0.05.
 
+In `Q2.per_image`, `box_count` is JSON `null` for `no_valid_answer`, corresponding to an empty CSV `q2_box_count` cell. An explicit no-lesion answer or format violation has count 0. Q3 parses the displayed options and reports the canonical numbered disease names in `confusion` (e.g. colorectal D maps to `17.结直肠黏膜下肿瘤`).
+
 For Q4 and Q5, valid-answer rate is valid / total. `valid_only` reports the mean of the five-dimension sums (5–25) and its rescaled composite (1–5), sample SDs and dimension means. `zero_imputed` replaces each non-answer with five zeros for sensitivity analysis only.
 
-[Chinese primary-run prompts](offline/primary_zh.json) and [English control prompts](offline/control_en.json) preserve the benchmark configuration text. Q3 maps templates A/B/C to sites A/B/D. [Polished display prompts](offline/display_en.json) reproduce original manuscript Table 1 with normalized spaces. The scorer uses the Chinese primary-run rules, including the Q2 no-lesion token.
+The [Chinese primary run](offline/primary_zh.json) and [full English configuration](offline/control_en.json) preserve the original Q1–Q5 stems, including Chinese Q3 `粘`, the unclosed Chinese Q5 example quote, English Q3 `cance` and Q4 `cm cm`. Q3 templates A/B/C map to sites A/B/D. Each question uses `system_prompt` as the system message. Prepend `context_prompt` including its final newline only to the short answers Q4 and Q5. The scorer follows Chinese parsing rules, including Q2 `无`. [Display prompts](offline/display_en.json) reproduce manuscript Table 1 with normalized spacing.
+
+The full English configuration pairs English stems with the two prompts below. Historical control records show English stems for `medgemma-27b-it` and Chinese stems for `Lingshu-32B` and `HuatuoGPT-Vision-34B`. All three recorded English system and context prompts, with an extra space after `results.` before the newline.
+
+`system_prompt`
+
+```text
+You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.
+```
+
+`context_prompt`
+
+```text
+Please analyze according to the following requirements:
+1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.
+Please analyze this endoscopic image and answer the questions:
+```
 
 ### Updates
 

@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import mean, stdev
 
 from .localization import localization
-from .options import DIAGNOSIS_DOMAIN, SITES, parse_option
+from .options import DIAGNOSIS_DOMAIN, DISEASES, SITES, parse_option
 from .validation import INVALID, validate
 
 ROOT = Path(__file__).parent
@@ -19,7 +19,7 @@ OPTIONS = {s: dict(re.findall(r"([A-Z])\.([^、]+)", text))
 
 def classification(rows, question):
     anatomy = question == "Q1"
-    domains = {"": SITES} if anatomy else {s: letters[:-1] for s, letters in DIAGNOSIS_DOMAIN.items()}
+    domains = {"": SITES} if anatomy else DISEASES
     columns = list(SITES) if anatomy else [*"ABCDEFG", "no_lesion", "other_valid_option"]
     columns.extend(("no_valid_answer", "format_violation"))
     cells = Counter()
@@ -43,7 +43,7 @@ def classification(rows, question):
             support = sum(counts.values())
             entry = dict(true_option=truth, support=support, **counts)
             if not anatomy:
-                entry.update(anatomical_site=SITES[scope], disease=OPTIONS[scope][truth])
+                entry.update(anatomical_site=SITES[scope], disease=domain[truth])
                 if scope == "B":
                     entry["G"] = "NA"
             matrix.append(entry)
