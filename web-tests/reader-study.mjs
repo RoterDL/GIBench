@@ -1,0 +1,101 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import data from "../assets/data/leaderboard.json" with { type: "json" };
+import { readerStudy } from "../assets/js/human_vs_model.js";
+
+const questions = ["Q1", "Q2", "Q3", "Q4", "Q5"];
+
+test("同一图集包含 15 个模型和按论文顺序排列的八行临床参照", () => {
+  const { records, label } = readerStudy(data, "zh");
+  const diseases = new Set(records.map(row => row.disease));
+  assert.equal(diseases.size, 21);
+  for (const disease of diseases) {
+    const rows = records.filter(row => row.disease === disease);
+    assert.equal(rows.length, 23);
+    assert.deepEqual(rows.slice(15).map(label), [
+      "Junior 1", "Junior 2", "Junior 3", "Trainee 1", "Trainee 2", "Trainee 3",
+      "Junior Mean", "Trainee Mean",
+    ]);
+    for (const row of rows) {
+      assert.equal(row.image_set, "reader_study");
+      if (row.respondent_type === "model") assert.equal(label(row), row.respondent);
+      for (const q of questions) {
+        if (row.source === "additional" && ["Q4", "Q5"].includes(q)) {
+          assert.deepEqual(row[q], { status: "not_evaluated" });
+        } else {
+          assert.equal(row[q].n_images, disease === "ALL" ? 60 : 3);
+        }
+      }
+    }
+  }
+});
+
+test("拒绝缺失、重复、未知临床参照及错误分母", () => {
+  const row = data.records.find(r => r.respondent === "Junior-01" && r.disease !== "ALL");
+  const rest = data.records.filter(r => r !== row);
+  for (const records of [rest, [...data.records, row], [...rest, { ...row, respondent: "Unknown" }],
+    [...rest, { ...row, Q2: { ...row.Q2, n_images: 60 } }]]) {
+    assert.throws(() => readerStudy({ ...data, records }, "en"));
+  }
+});
+
+test("仅论文总体主指标采用原 120 项判断，显示精度不改变标记", () => {
+  const { records, marks } = readerStudy(data, "en");
+  let count = 0;
+  for (const row of records) {
+    for (const q of questions) {
+      const symbols = marks(row, q);
+      if (row.disease !== "ALL" || row.source !== "paper-v1" || row.respondent_type !== "model") {
+        assert.equal(symbols, "");
+      } else {
+        count += symbols.length;
+      }
+    }
+  }
+  assert.equal(count, 57);
+  const ernie = records.find(r => r.disease === "ALL" && r.respondent === "ERNIE-4.5-Turbo-VL-32K");
+  assert.deepEqual(questions.map(q => marks(ernie, q)), ["†", "*†", "†", "", ""]);
+  const rounded = data.comparisons.map(c => ({ ...c, p_holm: 0.05 }));
+  assert.equal(readerStudy({ ...data, comparisons: rounded }, "zh").marks(ernie, "Q1"), "†");
+  assert.throws(() => readerStudy({ ...data, comparisons: data.comparisons.slice(1) }, "zh"));
+});
+
+test("切换语言保留逐有效作答统计和临床参照，只改变说明", () => {
+  const en = readerStudy(data, "en");
+  const zh = readerStudy(data, "zh");
+  assert.deepEqual(en.records, zh.records);
+  const model = en.records.find(r => r.respondent === "gpt-4o" && r.disease === "ALL");
+  assert.equal(model.Q4.n_valid, 57);
+  assert.equal(model.Q4.composite_mean.toFixed(6), "2.319298");
+  assert.equal(model.Q4.composite_sd.toFixed(6), "0.589018");
+  for (const view of [en, zh]) {
+    const notes = view.notes.join(" ");
+    for (const term of ["60", "gpt-5", "120", "Holm", "*", "†", "SD", "NA"]) {
+      assert.ok(notes.includes(term));
+    }
+  }
+  assert.match(en.notes.join(" "), /no lesion/);
+  assert.match(zh.notes.join(" "), /无病灶/);
+});
+
+test("各病种及总体的组均值和组 SD 使用三名医师的个人指标", () => {
+  const { records } = readerStudy(data, "zh");
+  for (const group of records.filter(r => r.respondent_type === "group_mean")) {
+    const readers = records.filter(r => r.disease === group.disease && r.respondent_type === "reader" &&
+      r.respondent.startsWith(group.respondent.split("-")[0]));
+    assert.equal(readers.length, 3);
+    for (const q of questions) {
+      for (const [key, value] of Object.entries(group[q])) {
+        if (typeof value !== "number" || key.endsWith("_sd")) continue;
+        const values = readers.map(r => r[q][key]);
+        const mean = values.reduce((a, b) => a + b) / 3;
+        assert.ok(Math.abs(value - mean) < 1e-12);
+        if (key.endsWith("_mean")) {
+          const sd = Math.sqrt(values.reduce((s, v) => s + (v - mean) ** 2, 0) / 2);
+          assert.ok(Math.abs(group[q][key.replace("_mean", "_sd")] - sd) < 1e-12);
+          assert.equal(group[q].valid_answer_rate, "NA");
+        }
+      }
+    }
+  }
+});
