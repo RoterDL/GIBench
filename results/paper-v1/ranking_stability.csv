@@ -1,0 +1,1155 @@
+Q,Analysis,Board,Row type,Source,Respondent,Other,Metric or scope,Estimate,95% CI,Rank or bootstrap median,Reversal rate,Ties,n
+Q4,Common valid,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.218,NA,NA,0.021,36,20000
+Q4,Common valid,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.074,NA,NA,0.232,222,20000
+Q4,Common valid,Study models,Adjacent pair,K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.039,NA,NA,0.321,288,20000
+Q4,Common valid,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.074,NA,NA,0.317,149,20000
+Q4,Common valid,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.074,NA,NA,0.234,202,20000
+Q4,Common valid,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.133,NA,NA,0.052,116,20000
+Q4,Common valid,Study models,Adjacent pair,K,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.004,NA,NA,0.485,264,20000
+Q4,Common valid,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.004,NA,NA,0.473,297,20000
+Q4,Common valid,Study models,Adjacent pair,K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.032,NA,NA,0.378,269,20000
+Q4,Common valid,Study models,Adjacent pair,K,Lingshu-32B,claude-sonnet-4-5,Within source,0.025,NA,NA,0.322,458,20000
+Q4,Common valid,Study models,Adjacent pair,K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.074,NA,NA,0.198,255,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.218,NA,NA,0.061,150,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.074,NA,NA,0.132,442,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.039,NA,NA,0.372,621,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.074,NA,NA,0.147,297,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.074,NA,NA,0.228,435,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.133,NA,NA,0.167,335,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.004,NA,NA,0.474,297,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.004,NA,NA,0.248,585,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.032,NA,NA,0.177,598,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,Lingshu-32B,claude-sonnet-4-5,Cross source,0.025,NA,NA,0.283,890,20000
+Q4,Common valid,Study models,Adjacent pair,K vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.074,NA,NA,0.228,616,20000
+Q4,Common valid,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.081,NA,NA,0.159,74,20000
+Q4,Common valid,Study models,Adjacent pair,E,gpt-4o,GLM-4.5V,Within source,0.050,NA,NA,0.235,102,20000
+Q4,Common valid,Study models,Adjacent pair,E,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.021,NA,NA,0.393,124,20000
+Q4,Common valid,Study models,Adjacent pair,E,gemini-2.5-pro,gemini-3-pro,Within source,0.026,NA,NA,0.410,108,20000
+Q4,Common valid,Study models,Adjacent pair,E,gemini-3-pro,gpt-5,Within source,0.119,NA,NA,0.126,45,20000
+Q4,Common valid,Study models,Adjacent pair,E,Qwen3-VL-plus,claude-sonnet-4-5,Within source,0.026,NA,NA,0.372,127,20000
+Q4,Common valid,Study models,Adjacent pair,E,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.087,NA,NA,0.155,59,20000
+Q4,Common valid,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.002,NA,NA,0.463,120,20000
+Q4,Common valid,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.049,NA,NA,0.275,94,20000
+Q4,Common valid,Study models,Adjacent pair,E,medgemma-27b-it,Lingshu-32B,Within source,0.043,NA,NA,0.261,119,20000
+Q4,Common valid,Study models,Adjacent pair,E,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.043,NA,NA,0.279,107,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.081,NA,NA,0.144,109,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,gpt-4o,GLM-4.5V,Cross source,0.050,NA,NA,0.155,321,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.021,NA,NA,0.238,411,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gemini-3-pro,Cross source,0.026,NA,NA,0.354,310,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,gemini-3-pro,gpt-5,Cross source,0.119,NA,NA,0.133,158,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.026,NA,NA,0.334,198,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.087,NA,NA,0.359,322,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.002,NA,NA,0.287,416,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.049,NA,NA,0.211,360,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,medgemma-27b-it,Lingshu-32B,Cross source,0.043,NA,NA,0.597,359,20000
+Q4,Common valid,Study models,Adjacent pair,E vs K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.043,NA,NA,0.229,360,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.081,NA,NA,0.097,191,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,gpt-4o,GLM-4.5V,Cross source,0.050,NA,NA,0.123,320,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.021,NA,NA,0.290,459,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gemini-3-pro,Cross source,0.026,NA,NA,0.141,344,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,gemini-3-pro,gpt-5,Cross source,0.119,NA,NA,0.082,201,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.026,NA,NA,0.212,355,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.087,NA,NA,0.144,92,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.002,NA,NA,0.212,408,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.049,NA,NA,0.197,426,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,medgemma-27b-it,Lingshu-32B,Cross source,0.043,NA,NA,0.294,574,20000
+Q4,Common valid,Study models,Adjacent pair,E vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.043,NA,NA,0.150,476,20000
+Q4,Common valid,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.116,NA,NA,0.072,117,20000
+Q4,Common valid,Study models,Adjacent pair,J,gpt-4o,GLM-4.5V,Within source,0.070,NA,NA,0.172,221,20000
+Q4,Common valid,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.004,NA,NA,0.457,347,20000
+Q4,Common valid,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.102,NA,NA,0.261,149,20000
+Q4,Common valid,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.011,NA,NA,0.447,238,20000
+Q4,Common valid,Study models,Adjacent pair,J,Qwen3-VL-plus,ERNIE-4.5-Turbo-VL-32K,Within source,0.042,NA,NA,0.324,300,20000
+Q4,Common valid,Study models,Adjacent pair,J,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.161,NA,NA,0.009,33,20000
+Q4,Common valid,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Lingshu-32B,Within source,0.035,NA,NA,0.310,362,20000
+Q4,Common valid,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.004,NA,NA,0.466,332,20000
+Q4,Common valid,Study models,Adjacent pair,J,Lingshu-32B,claude-sonnet-4-5,Within source,0.004,NA,NA,0.471,445,20000
+Q4,Common valid,Study models,Adjacent pair,J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.025,NA,NA,0.373,374,20000
+Q4,Common valid,Study models,Rank,K,gpt-5,NA,Mean score,2.249,NA,3.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,gpt-4o,NA,Mean score,2.032,NA,4.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.765,NA,9.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.323,NA,2.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.396,NA,1.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.649,NA,12.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,1.923,NA,7.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,GLM-4.5V,NA,Mean score,1.958,NA,5.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.726,NA,10.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.954,NA,6.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,Lingshu-32B,NA,Mean score,1.789,NA,8.000,NA,NA,57
+Q4,Common valid,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.723,NA,11.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,gpt-5,NA,Mean score,2.492,NA,3.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,gpt-4o,NA,Mean score,2.412,NA,4.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.200,NA,8.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.637,NA,1.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.612,NA,2.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.133,NA,11.500,NA,NA,57
+Q4,Common valid,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.226,NA,7.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.361,NA,5.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.179,NA,9.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.275,NA,6.000,NA,NA,57
+Q4,Common valid,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.133,NA,11.500,NA,NA,57
+Q4,Common valid,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.177,NA,10.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,gpt-5,NA,Mean score,2.435,NA,3.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,gpt-4o,NA,Mean score,2.319,NA,4.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,2.004,NA,10.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.537,NA,2.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.547,NA,1.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.975,NA,12.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.084,NA,7.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.249,NA,5.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.042,NA,8.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,2.088,NA,6.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.007,NA,9.000,NA,NA,57
+Q4,Common valid,Study models,Rank,J,medgemma-27b-it,NA,Mean score,2.000,NA,11.000,NA,NA,57
+Q4,Common valid,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.979,"[0.781, 0.986]",0.923,NA,NA,20000
+Q4,Common valid,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.939,"[0.626, 0.939]",0.809,NA,NA,20000
+Q4,Common valid,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.939,"[0.748, 0.972]",0.909,NA,NA,20000
+Q4,Common valid,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.870,"[0.595, 0.909]",0.779,NA,NA,20000
+Q4,Common valid,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.949,"[0.862, 0.993]",0.958,NA,NA,20000
+Q4,Common valid,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.870,"[0.727, 0.970]",0.870,NA,NA,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.243,NA,NA,0.008,15,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.030,NA,NA,0.377,237,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.043,NA,NA,0.306,286,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.100,NA,NA,0.257,113,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.083,NA,NA,0.200,190,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.130,NA,NA,0.046,91,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.434,199,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.017,NA,NA,0.418,283,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.023,NA,NA,0.404,249,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,Lingshu-32B,claude-sonnet-4-5,Within source,0.020,NA,NA,0.351,412,20000
+Q4,Unfiltered,Study models,Adjacent pair,K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.067,NA,NA,0.217,235,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.243,NA,NA,0.076,158,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.030,NA,NA,0.221,471,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.043,NA,NA,0.357,593,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.100,NA,NA,0.130,251,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.083,NA,NA,0.207,402,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.130,NA,NA,0.152,296,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.020,NA,NA,0.427,216,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.017,NA,NA,0.235,552,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.023,NA,NA,0.242,540,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,Lingshu-32B,claude-sonnet-4-5,Cross source,0.020,NA,NA,0.257,852,20000
+Q4,Unfiltered,Study models,Adjacent pair,K vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.067,NA,NA,0.232,614,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.080,NA,NA,0.153,53,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,gpt-4o,GLM-4.5V,Within source,0.037,NA,NA,0.288,103,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.029,NA,NA,0.349,128,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,gemini-2.5-pro,gemini-3-pro,Within source,0.014,NA,NA,0.451,97,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,gemini-3-pro,gpt-5,Within source,0.136,NA,NA,0.079,29,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,Qwen3-VL-plus,claude-sonnet-4-5,Within source,0.024,NA,NA,0.369,133,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.108,NA,NA,0.112,52,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.008,NA,NA,0.434,121,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.038,NA,NA,0.316,90,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.018,NA,NA,0.346,184,20000
+Q4,Unfiltered,Study models,Adjacent pair,E,medgemma-27b-it,Lingshu-32B,Within source,0.032,NA,NA,0.311,135,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.080,NA,NA,0.147,68,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,gpt-4o,GLM-4.5V,Cross source,0.037,NA,NA,0.210,339,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.220,411,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.345,287,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.093,123,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.328,213,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.342,251,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.287,402,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.229,337,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.328,227,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs K,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.587,317,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.080,NA,NA,0.086,195,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,gpt-4o,GLM-4.5V,Cross source,0.037,NA,NA,0.140,339,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.308,438,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.150,315,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.055,180,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.229,304,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.105,69,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.215,391,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.265,385,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.179,504,20000
+Q4,Unfiltered,Study models,Adjacent pair,E vs J,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.353,546,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.107,NA,NA,0.082,144,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,gpt-4o,GLM-4.5V,Within source,0.060,NA,NA,0.197,239,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.017,NA,NA,0.399,306,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.113,NA,NA,0.231,139,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.027,NA,NA,0.393,219,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,Qwen3-VL-plus,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.403,295,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.163,NA,NA,0.034,40,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Lingshu-32B,Within source,0.027,NA,NA,0.350,370,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,ERNIE-4.5-Turbo-VL-32K,Within source,0.033,NA,NA,0.328,300,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,Lingshu-32B,claude-sonnet-4-5,Within source,0.007,NA,NA,0.446,450,20000
+Q4,Unfiltered,Study models,Adjacent pair,J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.391,390,20000
+Q4,Unfiltered,Study models,Rank,K,gpt-5,NA,Mean score,2.233,NA,3.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,gpt-4o,NA,Mean score,1.990,NA,4.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.767,NA,9.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.333,NA,2.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.417,NA,1.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.640,NA,12.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,1.917,NA,7.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,GLM-4.5V,NA,Mean score,1.960,NA,5.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.723,NA,10.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.940,NA,6.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,Lingshu-32B,NA,Mean score,1.787,NA,8.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.707,NA,11.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,gpt-5,NA,Mean score,2.486,NA,3.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,gpt-4o,NA,Mean score,2.406,NA,4.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.199,NA,8.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.636,NA,1.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.621,NA,2.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.112,NA,12.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.223,NA,7.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.369,NA,5.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.170,NA,9.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.261,NA,6.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.130,NA,11.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.162,NA,10.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,gpt-5,NA,Mean score,2.417,NA,3.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,gpt-4o,NA,Mean score,2.310,NA,4.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,2.000,NA,10.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.530,NA,2.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.557,NA,1.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.963,NA,12.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.087,NA,6.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.250,NA,5.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.033,NA,8.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,2.067,NA,7.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.007,NA,9.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank,J,medgemma-27b-it,NA,Mean score,1.983,NA,11.000,NA,NA,60
+Q4,Unfiltered,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.972,"[0.788, 0.986]",0.923,NA,NA,20000
+Q4,Unfiltered,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.909,"[0.636, 0.939]",0.809,NA,NA,20000
+Q4,Unfiltered,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.951,"[0.762, 0.977]",0.916,NA,NA,20000
+Q4,Unfiltered,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.879,"[0.606, 0.909]",0.788,NA,NA,20000
+Q4,Unfiltered,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.951,"[0.860, 0.993]",0.956,NA,NA,20000
+Q4,Unfiltered,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.848,"[0.727, 0.970]",0.870,NA,NA,20000
+Q4,Valid only,All respondents,Adjacent pair,K,gpt-5,Trainee 2,Within source,0.057,NA,NA,0.342,198,20000
+Q4,Valid only,All respondents,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.072,NA,NA,0.240,20,20000
+Q4,Valid only,All respondents,Adjacent pair,K,claude-sonnet-4-5,Trainee 1,Within source,0.037,NA,NA,0.332,267,20000
+Q4,Valid only,All respondents,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.100,NA,NA,0.257,113,20000
+Q4,Valid only,All respondents,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.083,NA,NA,0.200,190,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,Junior 3,Within source,0.093,NA,NA,0.152,176,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.130,NA,NA,0.046,91,20000
+Q4,Valid only,All respondents,Adjacent pair,K,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.434,199,20000
+Q4,Valid only,All respondents,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.017,NA,NA,0.418,283,20000
+Q4,Valid only,All respondents,Adjacent pair,K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.023,NA,NA,0.404,249,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Lingshu-32B,claude-sonnet-4-5,Within source,0.020,NA,NA,0.351,412,20000
+Q4,Valid only,All respondents,Adjacent pair,K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.067,NA,NA,0.217,235,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Junior 1,gemini-3-pro,Within source,0.030,NA,NA,0.416,145,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Junior 2,Trainee 3,Within source,0.127,NA,NA,0.123,133,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Trainee 1,ERNIE-4.5-Turbo-VL-32K,Within source,0.007,NA,NA,0.463,334,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Trainee 2,gpt-4o,Within source,0.145,NA,NA,0.056,16,20000
+Q4,Valid only,All respondents,Adjacent pair,K,Trainee 3,Junior 1,Within source,0.010,NA,NA,0.460,298,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,gpt-5,Trainee 2,Cross source,0.057,NA,NA,0.296,410,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.072,NA,NA,0.142,34,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,claude-sonnet-4-5,Trainee 1,Cross source,0.037,NA,NA,0.191,516,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.100,NA,NA,0.130,251,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.083,NA,NA,0.207,402,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,Junior 3,Cross source,0.093,NA,NA,0.167,324,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.130,NA,NA,0.152,296,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.020,NA,NA,0.427,216,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.017,NA,NA,0.235,552,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.023,NA,NA,0.242,540,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Lingshu-32B,claude-sonnet-4-5,Cross source,0.020,NA,NA,0.257,852,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.067,NA,NA,0.232,614,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Junior 1,gemini-3-pro,Cross source,0.030,NA,NA,0.214,260,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Junior 2,Trainee 3,Cross source,0.127,NA,NA,0.182,290,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Trainee 1,ERNIE-4.5-Turbo-VL-32K,Cross source,0.007,NA,NA,0.286,560,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Trainee 2,gpt-4o,Cross source,0.145,NA,NA,0.067,31,20000
+Q4,Valid only,All respondents,Adjacent pair,K vs J,Trainee 3,Junior 1,Cross source,0.010,NA,NA,0.210,524,20000
+Q4,Valid only,All respondents,Adjacent pair,E,gpt-5,Trainee 2,Within source,0.007,NA,NA,0.476,79,20000
+Q4,Valid only,All respondents,Adjacent pair,E,gpt-4o,GLM-4.5V,Within source,0.043,NA,NA,0.266,9,20000
+Q4,Valid only,All respondents,Adjacent pair,E,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.029,NA,NA,0.349,128,20000
+Q4,Valid only,All respondents,Adjacent pair,E,gemini-2.5-pro,gemini-3-pro,Within source,0.014,NA,NA,0.451,97,20000
+Q4,Valid only,All respondents,Adjacent pair,E,gemini-3-pro,gpt-5,Within source,0.136,NA,NA,0.079,29,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,Trainee 1,Within source,0.028,NA,NA,0.334,115,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Qwen3-VL-plus,claude-sonnet-4-5,Within source,0.024,NA,NA,0.369,133,20000
+Q4,Valid only,All respondents,Adjacent pair,E,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.108,NA,NA,0.112,52,20000
+Q4,Valid only,All respondents,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.008,NA,NA,0.434,121,20000
+Q4,Valid only,All respondents,Adjacent pair,E,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.038,NA,NA,0.316,90,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.018,NA,NA,0.346,184,20000
+Q4,Valid only,All respondents,Adjacent pair,E,medgemma-27b-it,Lingshu-32B,Within source,0.032,NA,NA,0.311,135,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Junior 1,gemini-2.5-pro,Within source,0.077,NA,NA,0.299,50,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Junior 2,Trainee 3,Within source,0.099,NA,NA,0.188,48,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Trainee 1,Junior 3,Within source,0.050,NA,NA,0.295,75,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Trainee 2,gpt-4o,Within source,0.067,NA,NA,0.211,8,20000
+Q4,Valid only,All respondents,Adjacent pair,E,Trainee 3,Junior 1,Within source,0.007,NA,NA,0.482,78,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,gpt-5,Trainee 2,Cross source,0.007,NA,NA,0.251,277,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,gpt-4o,GLM-4.5V,Cross source,0.043,NA,NA,0.165,29,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.220,411,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.345,287,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.093,123,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,Trainee 1,Cross source,0.028,NA,NA,0.525,264,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.328,213,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.342,251,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.287,402,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.229,337,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.328,227,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.587,317,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Junior 1,gemini-2.5-pro,Cross source,0.077,NA,NA,0.147,168,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Junior 2,Trainee 3,Cross source,0.099,NA,NA,0.162,179,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Trainee 1,Junior 3,Cross source,0.050,NA,NA,0.289,91,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Trainee 2,gpt-4o,Cross source,0.067,NA,NA,0.182,24,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs K,Trainee 3,Junior 1,Cross source,0.007,NA,NA,0.192,374,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,gpt-5,Trainee 2,Cross source,0.007,NA,NA,0.147,295,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,gpt-4o,GLM-4.5V,Cross source,0.043,NA,NA,0.146,23,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.308,438,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.150,315,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.055,180,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,Trainee 1,Cross source,0.028,NA,NA,0.208,440,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.229,304,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.105,69,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.215,391,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.265,385,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.179,504,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.353,546,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Junior 1,gemini-2.5-pro,Cross source,0.077,NA,NA,0.093,146,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Junior 2,Trainee 3,Cross source,0.099,NA,NA,0.073,205,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Trainee 1,Junior 3,Cross source,0.050,NA,NA,0.130,220,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Trainee 2,gpt-4o,Cross source,0.067,NA,NA,0.155,23,20000
+Q4,Valid only,All respondents,Adjacent pair,E vs J,Trainee 3,Junior 1,Cross source,0.007,NA,NA,0.111,306,20000
+Q4,Valid only,All respondents,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.097,NA,NA,0.102,19,20000
+Q4,Valid only,All respondents,Adjacent pair,J,gpt-4o,GLM-4.5V,Within source,0.069,NA,NA,0.172,14,20000
+Q4,Valid only,All respondents,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.017,NA,NA,0.399,306,20000
+Q4,Valid only,All respondents,Adjacent pair,J,gemini-2.5-pro,Trainee 2,Within source,0.080,NA,NA,0.294,169,20000
+Q4,Valid only,All respondents,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.027,NA,NA,0.393,219,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,Junior 3,Within source,0.100,NA,NA,0.163,149,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Qwen3-VL-plus,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.403,295,20000
+Q4,Valid only,All respondents,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.163,NA,NA,0.034,40,20000
+Q4,Valid only,All respondents,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Lingshu-32B,Within source,0.027,NA,NA,0.350,370,20000
+Q4,Valid only,All respondents,Adjacent pair,J,HuatuoGPT-Vision-34B,ERNIE-4.5-Turbo-VL-32K,Within source,0.033,NA,NA,0.328,300,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Lingshu-32B,claude-sonnet-4-5,Within source,0.007,NA,NA,0.446,450,20000
+Q4,Valid only,All respondents,Adjacent pair,J,medgemma-27b-it,Trainee 1,Within source,0.013,NA,NA,0.426,313,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Junior 1,gemini-3-pro,Within source,0.123,NA,NA,0.225,115,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Junior 2,Trainee 3,Within source,0.090,NA,NA,0.221,158,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Trainee 1,Qwen2.5-VL-72B-Instruct,Within source,0.007,NA,NA,0.464,330,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Trainee 2,gpt-5,Within source,0.033,NA,NA,0.380,216,20000
+Q4,Valid only,All respondents,Adjacent pair,J,Trainee 3,Junior 1,Within source,0.013,NA,NA,0.456,230,20000
+Q4,Valid only,All respondents,Rank,K,gpt-5,NA,Mean score,2.233,NA,6.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,gpt-4o,NA,Mean score,2.032,NA,8.000,NA,NA,57
+Q4,Valid only,All respondents,Rank,K,claude-sonnet-4-5,NA,Mean score,1.767,NA,13.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,gemini-2.5-pro,NA,Mean score,2.333,NA,5.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,gemini-3-pro,NA,Mean score,2.417,NA,4.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.640,NA,17.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Qwen3-VL-plus,NA,Mean score,1.917,NA,11.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,GLM-4.5V,NA,Mean score,1.960,NA,9.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.723,NA,15.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.940,NA,10.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Lingshu-32B,NA,Mean score,1.787,NA,12.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,medgemma-27b-it,NA,Mean score,1.707,NA,16.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Junior 1,NA,Mean score,2.447,NA,3.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Junior 2,NA,Mean score,2.583,NA,1.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Junior 3,NA,Mean score,1.547,NA,18.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Trainee 1,NA,Mean score,1.730,NA,14.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Trainee 2,NA,Mean score,2.177,NA,7.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,K,Trainee 3,NA,Mean score,2.457,NA,2.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,gpt-5,NA,Mean score,2.486,NA,6.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,gpt-4o,NA,Mean score,2.412,NA,8.000,NA,NA,57
+Q4,Valid only,All respondents,Rank,E,claude-sonnet-4-5,NA,Mean score,2.199,NA,12.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,gemini-2.5-pro,NA,Mean score,2.636,NA,4.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,gemini-3-pro,NA,Mean score,2.621,NA,5.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.112,NA,16.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Qwen3-VL-plus,NA,Mean score,2.223,NA,11.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,GLM-4.5V,NA,Mean score,2.369,NA,9.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.170,NA,13.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.261,NA,10.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Lingshu-32B,NA,Mean score,2.130,NA,15.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,medgemma-27b-it,NA,Mean score,2.162,NA,14.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Junior 1,NA,Mean score,2.712,NA,3.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Junior 2,NA,Mean score,2.818,NA,1.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Junior 3,NA,Mean score,2.034,NA,18.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Trainee 1,NA,Mean score,2.084,NA,17.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Trainee 2,NA,Mean score,2.479,NA,7.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,E,Trainee 3,NA,Mean score,2.719,NA,2.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,gpt-5,NA,Mean score,2.417,NA,7.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,gpt-4o,NA,Mean score,2.319,NA,8.000,NA,NA,57
+Q4,Valid only,All respondents,Rank,J,claude-sonnet-4-5,NA,Mean score,2.000,NA,14.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,gemini-2.5-pro,NA,Mean score,2.530,NA,5.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,gemini-3-pro,NA,Mean score,2.557,NA,4.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.963,NA,17.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Qwen3-VL-plus,NA,Mean score,2.087,NA,10.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,GLM-4.5V,NA,Mean score,2.250,NA,9.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.033,NA,12.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,2.067,NA,11.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Lingshu-32B,NA,Mean score,2.007,NA,13.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,medgemma-27b-it,NA,Mean score,1.983,NA,15.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Junior 1,NA,Mean score,2.680,NA,3.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Junior 2,NA,Mean score,2.783,NA,1.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Junior 3,NA,Mean score,1.863,NA,18.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Trainee 1,NA,Mean score,1.970,NA,16.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Trainee 2,NA,Mean score,2.450,NA,6.000,NA,NA,60
+Q4,Valid only,All respondents,Rank,J,Trainee 3,NA,Mean score,2.693,NA,2.000,NA,NA,60
+Q4,Valid only,All respondents,Rank correlation,K vs J,NA,NA,Spearman ρ,0.979,"[0.899, 0.989]",0.960,NA,NA,20000
+Q4,Valid only,All respondents,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.922,"[0.757, 0.944]",0.862,NA,NA,20000
+Q4,Valid only,All respondents,Rank correlation,E vs K,NA,NA,Spearman ρ,0.969,"[0.887, 0.983]",0.953,NA,NA,20000
+Q4,Valid only,All respondents,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.908,"[0.739, 0.922]",0.843,NA,NA,20000
+Q4,Valid only,All respondents,Rank correlation,E vs J,NA,NA,Spearman ρ,0.981,"[0.933, 0.993]",0.975,NA,NA,20000
+Q4,Valid only,All respondents,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.908,"[0.817, 0.961]",0.905,NA,NA,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.043,NA,NA,0.306,286,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,gemini-2.5-pro,GLM-4.5V,Within source,0.373,NA,NA,0.004,6,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.083,NA,NA,0.200,190,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.130,NA,NA,0.046,91,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.434,199,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.017,NA,NA,0.418,283,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.023,NA,NA,0.404,249,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,Lingshu-32B,claude-sonnet-4-5,Within source,0.020,NA,NA,0.351,412,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.067,NA,NA,0.217,235,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.043,NA,NA,0.357,593,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,gemini-2.5-pro,GLM-4.5V,Cross source,0.373,NA,NA,0.020,29,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.083,NA,NA,0.207,402,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.130,NA,NA,0.152,296,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.020,NA,NA,0.427,216,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.017,NA,NA,0.235,552,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.023,NA,NA,0.242,540,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,Lingshu-32B,claude-sonnet-4-5,Cross source,0.020,NA,NA,0.257,852,20000
+Q4,Valid only,Without GPT family,Adjacent pair,K vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.067,NA,NA,0.232,614,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.029,NA,NA,0.349,128,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,gemini-2.5-pro,gemini-3-pro,Within source,0.014,NA,NA,0.451,97,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,gemini-3-pro,GLM-4.5V,Within source,0.252,NA,NA,0.004,4,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,Qwen3-VL-plus,claude-sonnet-4-5,Within source,0.024,NA,NA,0.369,133,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.108,NA,NA,0.112,52,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.008,NA,NA,0.434,121,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.038,NA,NA,0.316,90,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.018,NA,NA,0.346,184,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E,medgemma-27b-it,Lingshu-32B,Within source,0.032,NA,NA,0.311,135,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.220,411,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.345,287,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,gemini-3-pro,GLM-4.5V,Cross source,0.252,NA,NA,0.004,5,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.328,213,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.342,251,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.287,402,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.229,337,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.328,227,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs K,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.587,317,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.308,438,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.150,315,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,gemini-3-pro,GLM-4.5V,Cross source,0.252,NA,NA,0.004,7,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.229,304,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.105,69,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.215,391,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.265,385,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.179,504,20000
+Q4,Valid only,Without GPT family,Adjacent pair,E vs J,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.353,546,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.017,NA,NA,0.399,306,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,gemini-2.5-pro,GLM-4.5V,Within source,0.280,NA,NA,0.025,23,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.027,NA,NA,0.393,219,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,Qwen3-VL-plus,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.403,295,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.163,NA,NA,0.034,40,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Lingshu-32B,Within source,0.027,NA,NA,0.350,370,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,HuatuoGPT-Vision-34B,ERNIE-4.5-Turbo-VL-32K,Within source,0.033,NA,NA,0.328,300,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,Lingshu-32B,claude-sonnet-4-5,Within source,0.007,NA,NA,0.446,450,20000
+Q4,Valid only,Without GPT family,Adjacent pair,J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.391,390,20000
+Q4,Valid only,Without GPT family,Rank,K,claude-sonnet-4-5,NA,Mean score,1.767,NA,7.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,gemini-2.5-pro,NA,Mean score,2.333,NA,2.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,gemini-3-pro,NA,Mean score,2.417,NA,1.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.640,NA,10.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,Qwen3-VL-plus,NA,Mean score,1.917,NA,5.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,GLM-4.5V,NA,Mean score,1.960,NA,3.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.723,NA,8.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.940,NA,4.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,Lingshu-32B,NA,Mean score,1.787,NA,6.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,K,medgemma-27b-it,NA,Mean score,1.707,NA,9.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,claude-sonnet-4-5,NA,Mean score,2.199,NA,6.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,gemini-2.5-pro,NA,Mean score,2.636,NA,1.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,gemini-3-pro,NA,Mean score,2.621,NA,2.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.112,NA,10.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,Qwen3-VL-plus,NA,Mean score,2.223,NA,5.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,GLM-4.5V,NA,Mean score,2.369,NA,3.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.170,NA,7.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.261,NA,4.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,Lingshu-32B,NA,Mean score,2.130,NA,9.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,E,medgemma-27b-it,NA,Mean score,2.162,NA,8.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,claude-sonnet-4-5,NA,Mean score,2.000,NA,8.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,gemini-2.5-pro,NA,Mean score,2.530,NA,2.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,gemini-3-pro,NA,Mean score,2.557,NA,1.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.963,NA,10.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,Qwen3-VL-plus,NA,Mean score,2.087,NA,4.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,GLM-4.5V,NA,Mean score,2.250,NA,3.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.033,NA,6.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,2.067,NA,5.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,Lingshu-32B,NA,Mean score,2.007,NA,7.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank,J,medgemma-27b-it,NA,Mean score,1.983,NA,9.000,NA,NA,60
+Q4,Valid only,Without GPT family,Rank correlation,K vs J,NA,NA,Spearman ρ,0.952,"[0.650, 0.988]",0.891,NA,NA,20000
+Q4,Valid only,Without GPT family,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.867,"[0.511, 0.956]",0.764,NA,NA,20000
+Q4,Valid only,Without GPT family,Rank correlation,E vs K,NA,NA,Spearman ρ,0.915,"[0.613, 0.976]",0.879,NA,NA,20000
+Q4,Valid only,Without GPT family,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.822,"[0.467, 0.911]",0.733,NA,NA,20000
+Q4,Valid only,Without GPT family,Rank correlation,E vs J,NA,NA,Spearman ρ,0.915,"[0.766, 0.988]",0.927,NA,NA,20000
+Q4,Valid only,Without GPT family,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.778,"[0.629, 0.956]",0.822,NA,NA,20000
+Q4,Valid only,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.202,NA,NA,0.027,2,20000
+Q4,Valid only,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.072,NA,NA,0.240,20,20000
+Q4,Valid only,Study models,Adjacent pair,K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.043,NA,NA,0.306,286,20000
+Q4,Valid only,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.100,NA,NA,0.257,113,20000
+Q4,Valid only,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.083,NA,NA,0.200,190,20000
+Q4,Valid only,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.130,NA,NA,0.046,91,20000
+Q4,Valid only,Study models,Adjacent pair,K,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.434,199,20000
+Q4,Valid only,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.017,NA,NA,0.418,283,20000
+Q4,Valid only,Study models,Adjacent pair,K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.023,NA,NA,0.404,249,20000
+Q4,Valid only,Study models,Adjacent pair,K,Lingshu-32B,claude-sonnet-4-5,Within source,0.020,NA,NA,0.351,412,20000
+Q4,Valid only,Study models,Adjacent pair,K,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.067,NA,NA,0.217,235,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.202,NA,NA,0.087,20,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.072,NA,NA,0.142,34,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.043,NA,NA,0.357,593,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.100,NA,NA,0.130,251,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.083,NA,NA,0.207,402,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.130,NA,NA,0.152,296,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.020,NA,NA,0.427,216,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.017,NA,NA,0.235,552,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.023,NA,NA,0.242,540,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,Lingshu-32B,claude-sonnet-4-5,Cross source,0.020,NA,NA,0.257,852,20000
+Q4,Valid only,Study models,Adjacent pair,K vs J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Cross source,0.067,NA,NA,0.232,614,20000
+Q4,Valid only,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.074,NA,NA,0.166,5,20000
+Q4,Valid only,Study models,Adjacent pair,E,gpt-4o,GLM-4.5V,Within source,0.043,NA,NA,0.266,9,20000
+Q4,Valid only,Study models,Adjacent pair,E,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.029,NA,NA,0.349,128,20000
+Q4,Valid only,Study models,Adjacent pair,E,gemini-2.5-pro,gemini-3-pro,Within source,0.014,NA,NA,0.451,97,20000
+Q4,Valid only,Study models,Adjacent pair,E,gemini-3-pro,gpt-5,Within source,0.136,NA,NA,0.079,29,20000
+Q4,Valid only,Study models,Adjacent pair,E,Qwen3-VL-plus,claude-sonnet-4-5,Within source,0.024,NA,NA,0.369,133,20000
+Q4,Valid only,Study models,Adjacent pair,E,GLM-4.5V,HuatuoGPT-Vision-34B,Within source,0.108,NA,NA,0.112,52,20000
+Q4,Valid only,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.008,NA,NA,0.434,121,20000
+Q4,Valid only,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Within source,0.038,NA,NA,0.316,90,20000
+Q4,Valid only,Study models,Adjacent pair,E,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.018,NA,NA,0.346,184,20000
+Q4,Valid only,Study models,Adjacent pair,E,medgemma-27b-it,Lingshu-32B,Within source,0.032,NA,NA,0.311,135,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.074,NA,NA,0.152,7,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,gpt-4o,GLM-4.5V,Cross source,0.043,NA,NA,0.165,29,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.220,411,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.345,287,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.093,123,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.328,213,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.342,251,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.287,402,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.229,337,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.328,227,20000
+Q4,Valid only,Study models,Adjacent pair,E vs K,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.587,317,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.074,NA,NA,0.098,24,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,gpt-4o,GLM-4.5V,Cross source,0.043,NA,NA,0.146,23,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.029,NA,NA,0.308,438,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gemini-3-pro,Cross source,0.014,NA,NA,0.150,315,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,gemini-3-pro,gpt-5,Cross source,0.136,NA,NA,0.055,180,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,claude-sonnet-4-5,Cross source,0.024,NA,NA,0.229,304,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,GLM-4.5V,HuatuoGPT-Vision-34B,Cross source,0.108,NA,NA,0.105,69,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.008,NA,NA,0.215,391,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,Qwen3-VL-plus,Cross source,0.038,NA,NA,0.265,385,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.018,NA,NA,0.179,504,20000
+Q4,Valid only,Study models,Adjacent pair,E vs J,medgemma-27b-it,Lingshu-32B,Cross source,0.032,NA,NA,0.353,546,20000
+Q4,Valid only,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.097,NA,NA,0.102,19,20000
+Q4,Valid only,Study models,Adjacent pair,J,gpt-4o,GLM-4.5V,Within source,0.069,NA,NA,0.172,14,20000
+Q4,Valid only,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.017,NA,NA,0.399,306,20000
+Q4,Valid only,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.113,NA,NA,0.231,139,20000
+Q4,Valid only,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.027,NA,NA,0.393,219,20000
+Q4,Valid only,Study models,Adjacent pair,J,Qwen3-VL-plus,HuatuoGPT-Vision-34B,Within source,0.020,NA,NA,0.403,295,20000
+Q4,Valid only,Study models,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.163,NA,NA,0.034,40,20000
+Q4,Valid only,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Lingshu-32B,Within source,0.027,NA,NA,0.350,370,20000
+Q4,Valid only,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,ERNIE-4.5-Turbo-VL-32K,Within source,0.033,NA,NA,0.328,300,20000
+Q4,Valid only,Study models,Adjacent pair,J,Lingshu-32B,claude-sonnet-4-5,Within source,0.007,NA,NA,0.446,450,20000
+Q4,Valid only,Study models,Adjacent pair,J,medgemma-27b-it,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.391,390,20000
+Q4,Valid only,Study models,Rank,K,gpt-5,NA,Mean score,2.233,NA,3.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,gpt-4o,NA,Mean score,2.032,NA,4.000,NA,NA,57
+Q4,Valid only,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.767,NA,9.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.333,NA,2.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.417,NA,1.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.640,NA,12.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,1.917,NA,7.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,GLM-4.5V,NA,Mean score,1.960,NA,5.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.723,NA,10.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.940,NA,6.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,Lingshu-32B,NA,Mean score,1.787,NA,8.000,NA,NA,60
+Q4,Valid only,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.707,NA,11.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,gpt-5,NA,Mean score,2.486,NA,3.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,gpt-4o,NA,Mean score,2.412,NA,4.000,NA,NA,57
+Q4,Valid only,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.199,NA,8.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.636,NA,1.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.621,NA,2.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.112,NA,12.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.223,NA,7.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.369,NA,5.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.170,NA,9.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.261,NA,6.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.130,NA,11.000,NA,NA,60
+Q4,Valid only,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.162,NA,10.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,gpt-5,NA,Mean score,2.417,NA,3.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,gpt-4o,NA,Mean score,2.319,NA,4.000,NA,NA,57
+Q4,Valid only,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,2.000,NA,10.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.530,NA,2.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.557,NA,1.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.963,NA,12.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.087,NA,6.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.250,NA,5.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.033,NA,8.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,2.067,NA,7.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.007,NA,9.000,NA,NA,60
+Q4,Valid only,Study models,Rank,J,medgemma-27b-it,NA,Mean score,1.983,NA,11.000,NA,NA,60
+Q4,Valid only,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.972,"[0.790, 0.986]",0.930,NA,NA,20000
+Q4,Valid only,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.909,"[0.636, 0.939]",0.818,NA,NA,20000
+Q4,Valid only,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.951,"[0.769, 0.979]",0.916,NA,NA,20000
+Q4,Valid only,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.879,"[0.606, 0.909]",0.788,NA,NA,20000
+Q4,Valid only,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.951,"[0.860, 0.993]",0.956,NA,NA,20000
+Q4,Valid only,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.848,"[0.727, 0.970]",0.870,NA,NA,20000
+Q5,Common valid,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.028,NA,NA,0.354,361,20000
+Q5,Common valid,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.100,NA,NA,0.134,167,20000
+Q5,Common valid,Study models,Adjacent pair,K,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Within source,0.014,NA,NA,0.441,318,20000
+Q5,Common valid,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.252,NA,NA,0.090,50,20000
+Q5,Common valid,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.138,NA,NA,0.140,126,20000
+Q5,Common valid,Study models,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,claude-sonnet-4-5,Within source,0.062,NA,NA,0.332,187,20000
+Q5,Common valid,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.059,NA,NA,0.227,259,20000
+Q5,Common valid,Study models,Adjacent pair,K,GLM-4.5V,Qwen3-VL-plus,Within source,0.003,NA,NA,0.474,252,20000
+Q5,Common valid,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Within source,0.076,NA,NA,0.285,151,20000
+Q5,Common valid,Study models,Adjacent pair,K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.100,NA,NA,0.100,163,20000
+Q5,Common valid,Study models,Adjacent pair,K,medgemma-27b-it,HuatuoGPT-Vision-34B,Within source,0.021,NA,NA,0.427,214,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.028,NA,NA,0.164,656,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.100,NA,NA,0.088,260,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,ERNIE-4.5-Turbo-VL-32K,Cross source,0.014,NA,NA,0.533,341,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.252,NA,NA,0.070,106,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.138,NA,NA,0.127,159,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,claude-sonnet-4-5,Cross source,0.062,NA,NA,0.242,294,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.059,NA,NA,0.630,437,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,GLM-4.5V,Qwen3-VL-plus,Cross source,0.003,NA,NA,0.308,495,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,medgemma-27b-it,Cross source,0.076,NA,NA,0.260,186,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.100,NA,NA,0.097,182,20000
+Q5,Common valid,Study models,Adjacent pair,K vs J,medgemma-27b-it,HuatuoGPT-Vision-34B,Cross source,0.021,NA,NA,0.347,392,20000
+Q5,Common valid,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.074,NA,NA,0.180,84,20000
+Q5,Common valid,Study models,Adjacent pair,E,gpt-4o,Lingshu-32B,Within source,0.074,NA,NA,0.271,65,20000
+Q5,Common valid,Study models,Adjacent pair,E,claude-sonnet-4-5,medgemma-27b-it,Within source,0.030,NA,NA,0.377,96,20000
+Q5,Common valid,Study models,Adjacent pair,E,gemini-2.5-pro,gpt-5,Within source,0.174,NA,NA,0.093,40,20000
+Q5,Common valid,Study models,Adjacent pair,E,gemini-3-pro,gemini-2.5-pro,Within source,0.176,NA,NA,0.043,18,20000
+Q5,Common valid,Study models,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.028,NA,NA,0.256,186,20000
+Q5,Common valid,Study models,Adjacent pair,E,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Within source,0.043,NA,NA,0.270,94,20000
+Q5,Common valid,Study models,Adjacent pair,E,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Within source,0.056,NA,NA,0.151,119,20000
+Q5,Common valid,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Within source,0.007,NA,NA,0.457,107,20000
+Q5,Common valid,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.079,NA,NA,0.233,77,20000
+Q5,Common valid,Study models,Adjacent pair,E,Lingshu-32B,GLM-4.5V,Within source,0.051,NA,NA,0.299,96,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.074,NA,NA,0.233,444,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,gpt-4o,Lingshu-32B,Cross source,0.074,NA,NA,0.175,172,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.030,NA,NA,0.197,251,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gpt-5,Cross source,0.174,NA,NA,0.080,90,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,gemini-3-pro,gemini-2.5-pro,Cross source,0.176,NA,NA,0.111,144,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.028,NA,NA,0.258,203,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.043,NA,NA,0.264,126,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.056,NA,NA,0.149,128,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.007,NA,NA,0.496,153,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.079,NA,NA,0.582,232,20000
+Q5,Common valid,Study models,Adjacent pair,E vs K,Lingshu-32B,GLM-4.5V,Cross source,0.051,NA,NA,0.424,347,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.074,NA,NA,0.240,380,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,gpt-4o,Lingshu-32B,Cross source,0.074,NA,NA,0.078,208,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.030,NA,NA,0.104,276,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gpt-5,Cross source,0.174,NA,NA,0.052,95,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.176,NA,NA,0.030,51,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.028,NA,NA,0.246,231,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.043,NA,NA,0.175,277,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.056,NA,NA,0.130,183,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.007,NA,NA,0.319,347,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.079,NA,NA,0.114,270,20000
+Q5,Common valid,Study models,Adjacent pair,E vs J,Lingshu-32B,GLM-4.5V,Cross source,0.051,NA,NA,0.096,377,20000
+Q5,Common valid,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.017,NA,NA,0.421,298,20000
+Q5,Common valid,Study models,Adjacent pair,J,gpt-4o,Lingshu-32B,Within source,0.114,NA,NA,0.207,146,20000
+Q5,Common valid,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.031,NA,NA,0.379,186,20000
+Q5,Common valid,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.238,NA,NA,0.046,56,20000
+Q5,Common valid,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.221,NA,NA,0.013,33,20000
+Q5,Common valid,Study models,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.093,NA,NA,0.012,45,20000
+Q5,Common valid,Study models,Adjacent pair,J,Qwen3-VL-plus,ERNIE-4.5-Turbo-VL-32K,Within source,0.066,NA,NA,0.206,240,20000
+Q5,Common valid,Study models,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.066,NA,NA,0.188,245,20000
+Q5,Common valid,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Qwen2.5-VL-72B-Instruct,Within source,0.021,NA,NA,0.387,326,20000
+Q5,Common valid,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.059,NA,NA,0.326,194,20000
+Q5,Common valid,Study models,Adjacent pair,J,Lingshu-32B,GLM-4.5V,Within source,0.034,NA,NA,0.348,284,20000
+Q5,Common valid,Study models,Rank,K,gpt-5,NA,Mean score,2.303,NA,3.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,gpt-4o,NA,Mean score,2.276,NA,4.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.952,NA,9.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.555,NA,2.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.693,NA,1.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.014,NA,8.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,2.172,NA,6.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,GLM-4.5V,NA,Mean score,2.176,NA,5.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.938,NA,10.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.841,NA,12.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,Lingshu-32B,NA,Mean score,2.114,NA,7.000,NA,NA,58
+Q5,Common valid,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.862,NA,11.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,gpt-5,NA,Mean score,2.507,NA,3.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,gpt-4o,NA,Mean score,2.433,NA,4.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.097,NA,11.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.680,NA,2.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.856,NA,1.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.203,NA,9.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.246,NA,8.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.309,NA,6.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.253,NA,7.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.176,NA,10.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.360,NA,5.000,NA,NA,58
+Q5,Common valid,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.067,NA,12.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,gpt-5,NA,Mean score,2.379,NA,3.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,gpt-4o,NA,Mean score,2.362,NA,4.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,1.910,NA,11.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.617,NA,2.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.838,NA,1.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.062,NA,9.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.148,NA,7.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.214,NA,6.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.083,NA,8.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,1.969,NA,10.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.248,NA,5.000,NA,NA,58
+Q5,Common valid,Study models,Rank,J,medgemma-27b-it,NA,Mean score,1.879,NA,12.000,NA,NA,58
+Q5,Common valid,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.930,"[0.834, 0.986]",0.932,NA,NA,20000
+Q5,Common valid,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.818,"[0.667, 0.939]",0.818,NA,NA,20000
+Q5,Common valid,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.902,"[0.762, 0.965]",0.902,NA,NA,20000
+Q5,Common valid,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.788,"[0.606, 0.879]",0.769,NA,NA,20000
+Q5,Common valid,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.993,"[0.916, 1.000]",0.979,NA,NA,20000
+Q5,Common valid,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.970,"[0.800, 1.000]",0.909,NA,NA,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.070,NA,NA,0.188,246,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.053,NA,NA,0.296,208,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Within source,0.093,NA,NA,0.202,157,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,claude-sonnet-4-5,medgemma-27b-it,Within source,0.093,NA,NA,0.216,171,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.300,NA,NA,0.058,31,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.133,NA,NA,0.142,130,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.317,230,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.053,NA,NA,0.248,260,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,GLM-4.5V,Qwen3-VL-plus,Within source,0.013,NA,NA,0.438,273,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Within source,0.003,NA,NA,0.465,302,20000
+Q5,Unfiltered,Study models,Adjacent pair,K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.120,NA,NA,0.053,83,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.070,NA,NA,0.247,543,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.053,NA,NA,0.225,297,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Cross source,0.093,NA,NA,0.494,329,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.093,NA,NA,0.204,388,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.300,NA,NA,0.047,57,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.133,NA,NA,0.133,141,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.322,553,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.053,NA,NA,0.603,448,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,GLM-4.5V,Qwen3-VL-plus,Cross source,0.013,NA,NA,0.279,527,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Cross source,0.003,NA,NA,0.459,320,20000
+Q5,Unfiltered,Study models,Adjacent pair,K vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.120,NA,NA,0.051,102,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.079,NA,NA,0.158,76,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,gpt-4o,Lingshu-32B,Within source,0.066,NA,NA,0.293,73,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,claude-sonnet-4-5,medgemma-27b-it,Within source,0.023,NA,NA,0.398,81,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,gemini-2.5-pro,gpt-5,Within source,0.212,NA,NA,0.048,21,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,gemini-3-pro,gemini-2.5-pro,Within source,0.180,NA,NA,0.033,20,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.023,NA,NA,0.285,198,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Within source,0.041,NA,NA,0.271,98,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.156,119,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Within source,0.009,NA,NA,0.446,97,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.088,NA,NA,0.197,66,20000
+Q5,Unfiltered,Study models,Adjacent pair,E,Lingshu-32B,GLM-4.5V,Within source,0.047,NA,NA,0.308,95,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.079,NA,NA,0.142,321,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,gpt-4o,Lingshu-32B,Cross source,0.066,NA,NA,0.142,217,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.216,251,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.050,51,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.117,149,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.289,227,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.269,111,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.155,122,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.509,145,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.590,223,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs K,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.419,309,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.079,NA,NA,0.259,373,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,gpt-4o,Lingshu-32B,Cross source,0.066,NA,NA,0.094,211,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.101,296,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.028,47,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.024,30,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.274,243,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.185,278,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.135,184,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.344,332,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.109,237,20000
+Q5,Unfiltered,Study models,Adjacent pair,E vs J,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.099,374,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.017,NA,NA,0.419,298,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,gpt-4o,Lingshu-32B,Within source,0.113,NA,NA,0.206,140,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.020,NA,NA,0.416,219,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.277,NA,NA,0.023,26,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.223,NA,NA,0.009,11,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.090,NA,NA,0.012,45,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,Qwen3-VL-plus,ERNIE-4.5-Turbo-VL-32K,Within source,0.067,NA,NA,0.194,235,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.063,NA,NA,0.187,255,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.387,326,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.070,NA,NA,0.288,172,20000
+Q5,Unfiltered,Study models,Adjacent pair,J,Lingshu-32B,GLM-4.5V,Within source,0.030,NA,NA,0.362,283,20000
+Q5,Unfiltered,Study models,Rank,K,gpt-5,NA,Mean score,2.303,NA,3.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,gpt-4o,NA,Mean score,2.233,NA,4.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.937,NA,10.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.603,NA,2.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.737,NA,1.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.993,NA,8.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,2.167,NA,6.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,GLM-4.5V,NA,Mean score,2.180,NA,5.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.940,NA,9.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.843,NA,11.500,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,Lingshu-32B,NA,Mean score,2.113,NA,7.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.843,NA,11.500,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,gpt-5,NA,Mean score,2.493,NA,3.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,gpt-4o,NA,Mean score,2.414,NA,4.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.088,NA,11.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.706,NA,2.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.886,NA,1.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.199,NA,9.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.240,NA,8.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.302,NA,6.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.249,NA,7.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.176,NA,10.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.349,NA,5.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.064,NA,12.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,gpt-5,NA,Mean score,2.367,NA,3.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,gpt-4o,NA,Mean score,2.350,NA,4.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,1.897,NA,11.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.643,NA,2.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.867,NA,1.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.057,NA,9.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.143,NA,7.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.207,NA,6.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.077,NA,8.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,1.967,NA,10.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.237,NA,5.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank,J,medgemma-27b-it,NA,Mean score,1.877,NA,12.000,NA,NA,60
+Q5,Unfiltered,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.960,"[0.846, 0.986]",0.937,NA,NA,20000
+Q5,Unfiltered,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.870,"[0.687, 0.939]",0.818,NA,NA,20000
+Q5,Unfiltered,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.939,"[0.769, 0.972]",0.902,NA,NA,20000
+Q5,Unfiltered,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.840,"[0.626, 0.909]",0.788,NA,NA,20000
+Q5,Unfiltered,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.993,"[0.916, 1.000]",0.977,NA,NA,20000
+Q5,Unfiltered,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.970,"[0.788, 1.000]",0.909,NA,NA,20000
+Q5,Valid only,All respondents,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.027,NA,NA,0.358,62,20000
+Q5,Valid only,All respondents,Adjacent pair,K,gpt-4o,Trainee 2,Within source,0.023,NA,NA,0.438,34,20000
+Q5,Valid only,All respondents,Adjacent pair,K,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Within source,0.093,NA,NA,0.202,157,20000
+Q5,Valid only,All respondents,Adjacent pair,K,claude-sonnet-4-5,medgemma-27b-it,Within source,0.093,NA,NA,0.216,171,20000
+Q5,Valid only,All respondents,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.300,NA,NA,0.058,31,20000
+Q5,Valid only,All respondents,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.133,NA,NA,0.142,130,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.317,230,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.053,NA,NA,0.248,260,20000
+Q5,Valid only,All respondents,Adjacent pair,K,GLM-4.5V,Qwen3-VL-plus,Within source,0.013,NA,NA,0.438,273,20000
+Q5,Valid only,All respondents,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Within source,0.003,NA,NA,0.465,302,20000
+Q5,Valid only,All respondents,Adjacent pair,K,HuatuoGPT-Vision-34B,Junior 3,Within source,0.150,NA,NA,0.111,124,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Lingshu-32B,Junior 1,Within source,0.060,NA,NA,0.331,186,20000
+Q5,Valid only,All respondents,Adjacent pair,K,medgemma-27b-it,Junior 3,Within source,0.150,NA,NA,0.124,97,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Junior 1,Junior 2,Within source,0.020,NA,NA,0.413,235,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Junior 2,Qwen2.5-VL-72B-Instruct,Within source,0.040,NA,NA,0.348,189,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Junior 3,Trainee 1,Within source,0.247,NA,NA,0.003,7,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Trainee 2,GLM-4.5V,Within source,0.073,NA,NA,0.300,162,20000
+Q5,Valid only,All respondents,Adjacent pair,K,Trainee 3,gemini-3-pro,Within source,0.007,NA,NA,0.467,189,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.027,NA,NA,0.201,115,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,gpt-4o,Trainee 2,Cross source,0.023,NA,NA,0.360,44,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Cross source,0.093,NA,NA,0.494,329,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.093,NA,NA,0.204,388,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.300,NA,NA,0.047,57,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.133,NA,NA,0.133,141,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.322,553,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.053,NA,NA,0.603,448,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,GLM-4.5V,Qwen3-VL-plus,Cross source,0.013,NA,NA,0.279,527,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Cross source,0.003,NA,NA,0.459,320,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,HuatuoGPT-Vision-34B,Junior 3,Cross source,0.150,NA,NA,0.110,128,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Lingshu-32B,Junior 1,Cross source,0.060,NA,NA,0.128,317,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,medgemma-27b-it,Junior 3,Cross source,0.150,NA,NA,0.103,128,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Junior 1,Junior 2,Cross source,0.020,NA,NA,0.195,487,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Junior 2,Qwen2.5-VL-72B-Instruct,Cross source,0.040,NA,NA,0.196,447,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Junior 3,Trainee 1,Cross source,0.247,NA,NA,0.003,11,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Trainee 2,GLM-4.5V,Cross source,0.073,NA,NA,0.383,337,20000
+Q5,Valid only,All respondents,Adjacent pair,K vs J,Trainee 3,gemini-3-pro,Cross source,0.007,NA,NA,0.245,391,20000
+Q5,Valid only,All respondents,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.060,NA,NA,0.228,13,20000
+Q5,Valid only,All respondents,Adjacent pair,E,gpt-4o,Lingshu-32B,Within source,0.084,NA,NA,0.241,14,20000
+Q5,Valid only,All respondents,Adjacent pair,E,claude-sonnet-4-5,medgemma-27b-it,Within source,0.023,NA,NA,0.398,81,20000
+Q5,Valid only,All respondents,Adjacent pair,E,gemini-2.5-pro,gpt-5,Within source,0.212,NA,NA,0.048,21,20000
+Q5,Valid only,All respondents,Adjacent pair,E,gemini-3-pro,Trainee 3,Within source,0.034,NA,NA,0.356,81,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,Junior 2,Within source,0.011,NA,NA,0.472,78,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Within source,0.041,NA,NA,0.271,98,20000
+Q5,Valid only,All respondents,Adjacent pair,E,GLM-4.5V,Trainee 2,Within source,0.010,NA,NA,0.463,80,20000
+Q5,Valid only,All respondents,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,Junior 1,Within source,0.001,NA,NA,0.499,80,20000
+Q5,Valid only,All respondents,Adjacent pair,E,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.088,NA,NA,0.197,66,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Lingshu-32B,GLM-4.5V,Within source,0.047,NA,NA,0.308,95,20000
+Q5,Valid only,All respondents,Adjacent pair,E,medgemma-27b-it,Junior 3,Within source,0.193,NA,NA,0.031,21,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Junior 1,Qwen3-VL-plus,Within source,0.008,NA,NA,0.460,84,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Junior 2,HuatuoGPT-Vision-34B,Within source,0.012,NA,NA,0.438,96,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Junior 3,Trainee 1,Within source,0.153,NA,NA,0.001,3,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Trainee 2,ERNIE-4.5-Turbo-VL-32K,Within source,0.043,NA,NA,0.344,76,20000
+Q5,Valid only,All respondents,Adjacent pair,E,Trainee 3,gemini-2.5-pro,Within source,0.146,NA,NA,0.119,30,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.060,NA,NA,0.226,75,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,gpt-4o,Lingshu-32B,Cross source,0.084,NA,NA,0.150,28,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.216,251,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.050,51,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,gemini-3-pro,Trainee 3,Cross source,0.034,NA,NA,0.213,268,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,Junior 2,Cross source,0.011,NA,NA,0.258,267,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.269,111,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,GLM-4.5V,Trainee 2,Cross source,0.010,NA,NA,0.255,242,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,Junior 1,Cross source,0.001,NA,NA,0.345,231,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.590,223,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.419,309,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,medgemma-27b-it,Junior 3,Cross source,0.193,NA,NA,0.108,118,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Junior 1,Qwen3-VL-plus,Cross source,0.008,NA,NA,0.295,215,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Junior 2,HuatuoGPT-Vision-34B,Cross source,0.012,NA,NA,0.384,153,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Junior 3,Trainee 1,Cross source,0.153,NA,NA,0.003,10,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Trainee 2,ERNIE-4.5-Turbo-VL-32K,Cross source,0.043,NA,NA,0.332,95,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs K,Trainee 3,gemini-2.5-pro,Cross source,0.146,NA,NA,0.112,134,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.060,NA,NA,0.259,65,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,gpt-4o,Lingshu-32B,Cross source,0.084,NA,NA,0.073,38,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.101,296,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.028,47,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,gemini-3-pro,Trainee 3,Cross source,0.034,NA,NA,0.111,281,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,Junior 2,Cross source,0.011,NA,NA,0.155,340,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.185,278,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,GLM-4.5V,Trainee 2,Cross source,0.010,NA,NA,0.152,255,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,Junior 1,Cross source,0.001,NA,NA,0.209,313,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.109,237,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.099,374,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,medgemma-27b-it,Junior 3,Cross source,0.193,NA,NA,0.018,51,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Junior 1,Qwen3-VL-plus,Cross source,0.008,NA,NA,0.135,323,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Junior 2,HuatuoGPT-Vision-34B,Cross source,0.012,NA,NA,0.317,222,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Junior 3,Trainee 1,Cross source,0.153,NA,NA,0.002,7,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Trainee 2,ERNIE-4.5-Turbo-VL-32K,Cross source,0.043,NA,NA,0.089,258,20000
+Q5,Valid only,All respondents,Adjacent pair,E vs J,Trainee 3,gemini-2.5-pro,Cross source,0.146,NA,NA,0.050,124,20000
+Q5,Valid only,All respondents,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.005,NA,NA,0.485,53,20000
+Q5,Valid only,All respondents,Adjacent pair,J,gpt-4o,Lingshu-32B,Within source,0.125,NA,NA,0.186,24,20000
+Q5,Valid only,All respondents,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.020,NA,NA,0.416,219,20000
+Q5,Valid only,All respondents,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.277,NA,NA,0.023,26,20000
+Q5,Valid only,All respondents,Adjacent pair,J,gemini-3-pro,Trainee 3,Within source,0.067,NA,NA,0.278,202,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.090,NA,NA,0.012,45,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Qwen3-VL-plus,Trainee 2,Within source,0.003,NA,NA,0.473,232,20000
+Q5,Valid only,All respondents,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.063,NA,NA,0.187,255,20000
+Q5,Valid only,All respondents,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.387,326,20000
+Q5,Valid only,All respondents,Adjacent pair,J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.070,NA,NA,0.288,172,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Lingshu-32B,GLM-4.5V,Within source,0.030,NA,NA,0.362,283,20000
+Q5,Valid only,All respondents,Adjacent pair,J,medgemma-27b-it,Junior 3,Within source,0.230,NA,NA,0.028,32,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Junior 1,Junior 2,Within source,0.043,NA,NA,0.293,259,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Junior 2,ERNIE-4.5-Turbo-VL-32K,Within source,0.003,NA,NA,0.466,272,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Junior 3,Trainee 1,Within source,0.210,NA,NA,0.001,4,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Trainee 2,Junior 1,Within source,0.017,NA,NA,0.417,262,20000
+Q5,Valid only,All respondents,Adjacent pair,J,Trainee 3,gemini-2.5-pro,Within source,0.157,NA,NA,0.131,95,20000
+Q5,Valid only,All respondents,Rank,K,gpt-5,NA,Mean score,2.303,NA,4.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,gpt-4o,NA,Mean score,2.276,NA,5.000,NA,NA,58
+Q5,Valid only,All respondents,Rank,K,claude-sonnet-4-5,NA,Mean score,1.937,NA,14.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,gemini-2.5-pro,NA,Mean score,2.603,NA,3.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,gemini-3-pro,NA,Mean score,2.737,NA,2.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.993,NA,12.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Qwen3-VL-plus,NA,Mean score,2.167,NA,8.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,GLM-4.5V,NA,Mean score,2.180,NA,7.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.940,NA,13.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.843,NA,15.500,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Lingshu-32B,NA,Mean score,2.113,NA,9.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,medgemma-27b-it,NA,Mean score,1.843,NA,15.500,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Junior 1,NA,Mean score,2.053,NA,10.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Junior 2,NA,Mean score,2.033,NA,11.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Junior 3,NA,Mean score,1.693,NA,17.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Trainee 1,NA,Mean score,1.447,NA,18.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Trainee 2,NA,Mean score,2.253,NA,6.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,K,Trainee 3,NA,Mean score,2.743,NA,1.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,gpt-5,NA,Mean score,2.493,NA,4.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,gpt-4o,NA,Mean score,2.433,NA,5.000,NA,NA,58
+Q5,Valid only,All respondents,Rank,E,claude-sonnet-4-5,NA,Mean score,2.088,NA,15.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,gemini-2.5-pro,NA,Mean score,2.706,NA,3.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,gemini-3-pro,NA,Mean score,2.886,NA,1.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.199,NA,12.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Qwen3-VL-plus,NA,Mean score,2.240,NA,11.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,GLM-4.5V,NA,Mean score,2.302,NA,7.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.249,NA,9.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.176,NA,14.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Lingshu-32B,NA,Mean score,2.349,NA,6.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,medgemma-27b-it,NA,Mean score,2.064,NA,16.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Junior 1,NA,Mean score,2.248,NA,10.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Junior 2,NA,Mean score,2.188,NA,13.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Junior 3,NA,Mean score,1.871,NA,17.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Trainee 1,NA,Mean score,1.718,NA,18.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Trainee 2,NA,Mean score,2.292,NA,8.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,E,Trainee 3,NA,Mean score,2.851,NA,2.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,gpt-5,NA,Mean score,2.367,NA,4.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,gpt-4o,NA,Mean score,2.362,NA,5.000,NA,NA,58
+Q5,Valid only,All respondents,Rank,J,claude-sonnet-4-5,NA,Mean score,1.897,NA,15.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,gemini-2.5-pro,NA,Mean score,2.643,NA,3.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,gemini-3-pro,NA,Mean score,2.867,NA,1.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.057,NA,13.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Qwen3-VL-plus,NA,Mean score,2.143,NA,8.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,GLM-4.5V,NA,Mean score,2.207,NA,7.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.077,NA,12.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,1.967,NA,14.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Lingshu-32B,NA,Mean score,2.237,NA,6.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,medgemma-27b-it,NA,Mean score,1.877,NA,16.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Junior 1,NA,Mean score,2.123,NA,10.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Junior 2,NA,Mean score,2.080,NA,11.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Junior 3,NA,Mean score,1.647,NA,17.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Trainee 1,NA,Mean score,1.437,NA,18.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Trainee 2,NA,Mean score,2.140,NA,9.000,NA,NA,60
+Q5,Valid only,All respondents,Rank,J,Trainee 3,NA,Mean score,2.800,NA,2.000,NA,NA,60
+Q5,Valid only,All respondents,Rank correlation,K vs J,NA,NA,Spearman ρ,0.974,"[0.878, 0.981]",0.948,NA,NA,20000
+Q5,Valid only,All respondents,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.892,"[0.748, 0.922]",0.843,NA,NA,20000
+Q5,Valid only,All respondents,Rank correlation,E vs K,NA,NA,Spearman ρ,0.951,"[0.843, 0.973]",0.930,NA,NA,20000
+Q5,Valid only,All respondents,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.839,"[0.699, 0.895]",0.813,NA,NA,20000
+Q5,Valid only,All respondents,Rank correlation,E vs J,NA,NA,Spearman ρ,0.975,"[0.942, 0.995]",0.981,NA,NA,20000
+Q5,Valid only,All respondents,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.922,"[0.843, 0.974]",0.922,NA,NA,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Within source,0.093,NA,NA,0.202,157,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,claude-sonnet-4-5,medgemma-27b-it,Within source,0.093,NA,NA,0.216,171,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,gemini-2.5-pro,GLM-4.5V,Within source,0.423,NA,NA,0.006,8,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.133,NA,NA,0.142,130,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.317,230,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.053,NA,NA,0.248,260,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,GLM-4.5V,Qwen3-VL-plus,Within source,0.013,NA,NA,0.438,273,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Within source,0.003,NA,NA,0.465,302,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.120,NA,NA,0.053,83,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Cross source,0.093,NA,NA,0.494,329,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.093,NA,NA,0.204,388,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,gemini-2.5-pro,GLM-4.5V,Cross source,0.423,NA,NA,0.006,8,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.133,NA,NA,0.133,141,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.322,553,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.053,NA,NA,0.603,448,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,GLM-4.5V,Qwen3-VL-plus,Cross source,0.013,NA,NA,0.279,527,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Cross source,0.003,NA,NA,0.459,320,20000
+Q5,Valid only,Without GPT family,Adjacent pair,K vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.120,NA,NA,0.051,102,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,claude-sonnet-4-5,medgemma-27b-it,Within source,0.023,NA,NA,0.398,81,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,gemini-2.5-pro,Lingshu-32B,Within source,0.357,NA,NA,0.018,10,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,gemini-3-pro,gemini-2.5-pro,Within source,0.180,NA,NA,0.033,20,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.023,NA,NA,0.285,198,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Within source,0.041,NA,NA,0.271,98,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.156,119,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Within source,0.009,NA,NA,0.446,97,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.088,NA,NA,0.197,66,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E,Lingshu-32B,GLM-4.5V,Within source,0.047,NA,NA,0.308,95,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.216,251,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,gemini-2.5-pro,Lingshu-32B,Cross source,0.357,NA,NA,0.012,13,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.117,149,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.289,227,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.269,111,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.155,122,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.509,145,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.590,223,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs K,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.419,309,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.101,296,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,gemini-2.5-pro,Lingshu-32B,Cross source,0.357,NA,NA,0.006,22,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.024,30,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.274,243,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.185,278,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.135,184,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.344,332,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.109,237,20000
+Q5,Valid only,Without GPT family,Adjacent pair,E vs J,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.099,374,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.020,NA,NA,0.416,219,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,gemini-2.5-pro,Lingshu-32B,Within source,0.407,NA,NA,0.012,12,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.223,NA,NA,0.009,11,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.090,NA,NA,0.012,45,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,Qwen3-VL-plus,ERNIE-4.5-Turbo-VL-32K,Within source,0.067,NA,NA,0.194,235,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.063,NA,NA,0.187,255,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.387,326,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.070,NA,NA,0.288,172,20000
+Q5,Valid only,Without GPT family,Adjacent pair,J,Lingshu-32B,GLM-4.5V,Within source,0.030,NA,NA,0.362,283,20000
+Q5,Valid only,Without GPT family,Rank,K,claude-sonnet-4-5,NA,Mean score,1.937,NA,8.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,gemini-2.5-pro,NA,Mean score,2.603,NA,2.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,gemini-3-pro,NA,Mean score,2.737,NA,1.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.993,NA,6.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,Qwen3-VL-plus,NA,Mean score,2.167,NA,4.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,GLM-4.5V,NA,Mean score,2.180,NA,3.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.940,NA,7.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.843,NA,9.500,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,Lingshu-32B,NA,Mean score,2.113,NA,5.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,K,medgemma-27b-it,NA,Mean score,1.843,NA,9.500,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,claude-sonnet-4-5,NA,Mean score,2.088,NA,9.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,gemini-2.5-pro,NA,Mean score,2.706,NA,2.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,gemini-3-pro,NA,Mean score,2.886,NA,1.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.199,NA,7.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,Qwen3-VL-plus,NA,Mean score,2.240,NA,6.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,GLM-4.5V,NA,Mean score,2.302,NA,4.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.249,NA,5.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.176,NA,8.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,Lingshu-32B,NA,Mean score,2.349,NA,3.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,E,medgemma-27b-it,NA,Mean score,2.064,NA,10.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,claude-sonnet-4-5,NA,Mean score,1.897,NA,9.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,gemini-2.5-pro,NA,Mean score,2.643,NA,2.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,gemini-3-pro,NA,Mean score,2.867,NA,1.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.057,NA,7.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,Qwen3-VL-plus,NA,Mean score,2.143,NA,5.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,GLM-4.5V,NA,Mean score,2.207,NA,4.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.077,NA,6.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,1.967,NA,8.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,Lingshu-32B,NA,Mean score,2.237,NA,3.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank,J,medgemma-27b-it,NA,Mean score,1.877,NA,10.000,NA,NA,60
+Q5,Valid only,Without GPT family,Rank correlation,K vs J,NA,NA,Spearman ρ,0.930,"[0.784, 0.985]",0.918,NA,NA,20000
+Q5,Valid only,Without GPT family,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.809,"[0.644, 0.944]",0.809,NA,NA,20000
+Q5,Valid only,Without GPT family,Rank correlation,E vs K,NA,NA,Spearman ρ,0.894,"[0.685, 0.964]",0.867,NA,NA,20000
+Q5,Valid only,Without GPT family,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.764,"[0.539, 0.867]",0.733,NA,NA,20000
+Q5,Valid only,Without GPT family,Rank correlation,E vs J,NA,NA,Spearman ρ,0.988,"[0.869, 1.000]",0.964,NA,NA,20000
+Q5,Valid only,Without GPT family,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.956,"[0.733, 1.000]",0.911,NA,NA,20000
+Q5,Valid only,Study models,Adjacent pair,K,gpt-5,gpt-4o,Within source,0.027,NA,NA,0.358,62,20000
+Q5,Valid only,Study models,Adjacent pair,K,gpt-4o,GLM-4.5V,Within source,0.096,NA,NA,0.143,12,20000
+Q5,Valid only,Study models,Adjacent pair,K,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Within source,0.093,NA,NA,0.202,157,20000
+Q5,Valid only,Study models,Adjacent pair,K,claude-sonnet-4-5,medgemma-27b-it,Within source,0.093,NA,NA,0.216,171,20000
+Q5,Valid only,Study models,Adjacent pair,K,gemini-2.5-pro,gpt-5,Within source,0.300,NA,NA,0.058,31,20000
+Q5,Valid only,Study models,Adjacent pair,K,gemini-3-pro,gemini-2.5-pro,Within source,0.133,NA,NA,0.142,130,20000
+Q5,Valid only,Study models,Adjacent pair,K,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.317,230,20000
+Q5,Valid only,Study models,Adjacent pair,K,Qwen3-VL-plus,Lingshu-32B,Within source,0.053,NA,NA,0.248,260,20000
+Q5,Valid only,Study models,Adjacent pair,K,GLM-4.5V,Qwen3-VL-plus,Within source,0.013,NA,NA,0.438,273,20000
+Q5,Valid only,Study models,Adjacent pair,K,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Within source,0.003,NA,NA,0.465,302,20000
+Q5,Valid only,Study models,Adjacent pair,K,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Within source,0.120,NA,NA,0.053,83,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,gpt-5,gpt-4o,Cross source,0.027,NA,NA,0.201,115,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,gpt-4o,GLM-4.5V,Cross source,0.096,NA,NA,0.108,21,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,HuatuoGPT-Vision-34B,Cross source,0.093,NA,NA,0.494,329,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.093,NA,NA,0.204,388,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,gemini-2.5-pro,gpt-5,Cross source,0.300,NA,NA,0.047,57,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.133,NA,NA,0.133,141,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,Qwen2.5-VL-72B-Instruct,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.322,553,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,Qwen3-VL-plus,Lingshu-32B,Cross source,0.053,NA,NA,0.603,448,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,GLM-4.5V,Qwen3-VL-plus,Cross source,0.013,NA,NA,0.279,527,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,ERNIE-4.5-Turbo-VL-32K,claude-sonnet-4-5,Cross source,0.003,NA,NA,0.459,320,20000
+Q5,Valid only,Study models,Adjacent pair,K vs J,Lingshu-32B,Qwen2.5-VL-72B-Instruct,Cross source,0.120,NA,NA,0.051,102,20000
+Q5,Valid only,Study models,Adjacent pair,E,gpt-5,gpt-4o,Within source,0.060,NA,NA,0.228,13,20000
+Q5,Valid only,Study models,Adjacent pair,E,gpt-4o,Lingshu-32B,Within source,0.084,NA,NA,0.241,14,20000
+Q5,Valid only,Study models,Adjacent pair,E,claude-sonnet-4-5,medgemma-27b-it,Within source,0.023,NA,NA,0.398,81,20000
+Q5,Valid only,Study models,Adjacent pair,E,gemini-2.5-pro,gpt-5,Within source,0.212,NA,NA,0.048,21,20000
+Q5,Valid only,Study models,Adjacent pair,E,gemini-3-pro,gemini-2.5-pro,Within source,0.180,NA,NA,0.033,20,20000
+Q5,Valid only,Study models,Adjacent pair,E,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.023,NA,NA,0.285,198,20000
+Q5,Valid only,Study models,Adjacent pair,E,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Within source,0.041,NA,NA,0.271,98,20000
+Q5,Valid only,Study models,Adjacent pair,E,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Within source,0.053,NA,NA,0.156,119,20000
+Q5,Valid only,Study models,Adjacent pair,E,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Within source,0.009,NA,NA,0.446,97,20000
+Q5,Valid only,Study models,Adjacent pair,E,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.088,NA,NA,0.197,66,20000
+Q5,Valid only,Study models,Adjacent pair,E,Lingshu-32B,GLM-4.5V,Within source,0.047,NA,NA,0.308,95,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,gpt-5,gpt-4o,Cross source,0.060,NA,NA,0.226,75,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,gpt-4o,Lingshu-32B,Cross source,0.084,NA,NA,0.150,28,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.216,251,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.050,51,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.117,149,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.289,227,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.269,111,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.155,122,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.509,145,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.590,223,20000
+Q5,Valid only,Study models,Adjacent pair,E vs K,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.419,309,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,gpt-5,gpt-4o,Cross source,0.060,NA,NA,0.259,65,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,gpt-4o,Lingshu-32B,Cross source,0.084,NA,NA,0.073,38,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,claude-sonnet-4-5,medgemma-27b-it,Cross source,0.023,NA,NA,0.101,296,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,gemini-2.5-pro,gpt-5,Cross source,0.212,NA,NA,0.028,47,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,gemini-3-pro,gemini-2.5-pro,Cross source,0.180,NA,NA,0.024,30,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Cross source,0.023,NA,NA,0.274,243,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,Qwen3-VL-plus,Qwen2.5-VL-72B-Instruct,Cross source,0.041,NA,NA,0.185,278,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,GLM-4.5V,ERNIE-4.5-Turbo-VL-32K,Cross source,0.053,NA,NA,0.135,184,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,ERNIE-4.5-Turbo-VL-32K,Qwen3-VL-plus,Cross source,0.009,NA,NA,0.344,332,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Cross source,0.088,NA,NA,0.109,237,20000
+Q5,Valid only,Study models,Adjacent pair,E vs J,Lingshu-32B,GLM-4.5V,Cross source,0.047,NA,NA,0.099,374,20000
+Q5,Valid only,Study models,Adjacent pair,J,gpt-5,gpt-4o,Within source,0.005,NA,NA,0.485,53,20000
+Q5,Valid only,Study models,Adjacent pair,J,gpt-4o,Lingshu-32B,Within source,0.125,NA,NA,0.186,24,20000
+Q5,Valid only,Study models,Adjacent pair,J,claude-sonnet-4-5,medgemma-27b-it,Within source,0.020,NA,NA,0.416,219,20000
+Q5,Valid only,Study models,Adjacent pair,J,gemini-2.5-pro,gpt-5,Within source,0.277,NA,NA,0.023,26,20000
+Q5,Valid only,Study models,Adjacent pair,J,gemini-3-pro,gemini-2.5-pro,Within source,0.223,NA,NA,0.009,11,20000
+Q5,Valid only,Study models,Adjacent pair,J,Qwen2.5-VL-72B-Instruct,HuatuoGPT-Vision-34B,Within source,0.090,NA,NA,0.012,45,20000
+Q5,Valid only,Study models,Adjacent pair,J,Qwen3-VL-plus,ERNIE-4.5-Turbo-VL-32K,Within source,0.067,NA,NA,0.194,235,20000
+Q5,Valid only,Study models,Adjacent pair,J,GLM-4.5V,Qwen3-VL-plus,Within source,0.063,NA,NA,0.187,255,20000
+Q5,Valid only,Study models,Adjacent pair,J,ERNIE-4.5-Turbo-VL-32K,Qwen2.5-VL-72B-Instruct,Within source,0.020,NA,NA,0.387,326,20000
+Q5,Valid only,Study models,Adjacent pair,J,HuatuoGPT-Vision-34B,claude-sonnet-4-5,Within source,0.070,NA,NA,0.288,172,20000
+Q5,Valid only,Study models,Adjacent pair,J,Lingshu-32B,GLM-4.5V,Within source,0.030,NA,NA,0.362,283,20000
+Q5,Valid only,Study models,Rank,K,gpt-5,NA,Mean score,2.303,NA,3.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,gpt-4o,NA,Mean score,2.276,NA,4.000,NA,NA,58
+Q5,Valid only,Study models,Rank,K,claude-sonnet-4-5,NA,Mean score,1.937,NA,10.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,gemini-2.5-pro,NA,Mean score,2.603,NA,2.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,gemini-3-pro,NA,Mean score,2.737,NA,1.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,Qwen2.5-VL-72B-Instruct,NA,Mean score,1.993,NA,8.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,Qwen3-VL-plus,NA,Mean score,2.167,NA,6.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,GLM-4.5V,NA,Mean score,2.180,NA,5.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,1.940,NA,9.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,HuatuoGPT-Vision-34B,NA,Mean score,1.843,NA,11.500,NA,NA,60
+Q5,Valid only,Study models,Rank,K,Lingshu-32B,NA,Mean score,2.113,NA,7.000,NA,NA,60
+Q5,Valid only,Study models,Rank,K,medgemma-27b-it,NA,Mean score,1.843,NA,11.500,NA,NA,60
+Q5,Valid only,Study models,Rank,E,gpt-5,NA,Mean score,2.493,NA,3.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,gpt-4o,NA,Mean score,2.433,NA,4.000,NA,NA,58
+Q5,Valid only,Study models,Rank,E,claude-sonnet-4-5,NA,Mean score,2.088,NA,11.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,gemini-2.5-pro,NA,Mean score,2.706,NA,2.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,gemini-3-pro,NA,Mean score,2.886,NA,1.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.199,NA,9.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,Qwen3-VL-plus,NA,Mean score,2.240,NA,8.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,GLM-4.5V,NA,Mean score,2.302,NA,6.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.249,NA,7.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,HuatuoGPT-Vision-34B,NA,Mean score,2.176,NA,10.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,Lingshu-32B,NA,Mean score,2.349,NA,5.000,NA,NA,60
+Q5,Valid only,Study models,Rank,E,medgemma-27b-it,NA,Mean score,2.064,NA,12.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,gpt-5,NA,Mean score,2.367,NA,3.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,gpt-4o,NA,Mean score,2.362,NA,4.000,NA,NA,58
+Q5,Valid only,Study models,Rank,J,claude-sonnet-4-5,NA,Mean score,1.897,NA,11.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,gemini-2.5-pro,NA,Mean score,2.643,NA,2.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,gemini-3-pro,NA,Mean score,2.867,NA,1.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,Qwen2.5-VL-72B-Instruct,NA,Mean score,2.057,NA,9.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,Qwen3-VL-plus,NA,Mean score,2.143,NA,7.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,GLM-4.5V,NA,Mean score,2.207,NA,6.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,ERNIE-4.5-Turbo-VL-32K,NA,Mean score,2.077,NA,8.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,HuatuoGPT-Vision-34B,NA,Mean score,1.967,NA,10.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,Lingshu-32B,NA,Mean score,2.237,NA,5.000,NA,NA,60
+Q5,Valid only,Study models,Rank,J,medgemma-27b-it,NA,Mean score,1.877,NA,12.000,NA,NA,60
+Q5,Valid only,Study models,Rank correlation,K vs J,NA,NA,Spearman ρ,0.960,"[0.853, 0.986]",0.939,NA,NA,20000
+Q5,Valid only,Study models,Rank correlation,K vs J,NA,NA,Kendall τ-b,0.870,"[0.697, 0.939]",0.840,NA,NA,20000
+Q5,Valid only,Study models,Rank correlation,E vs K,NA,NA,Spearman ρ,0.939,"[0.776, 0.972]",0.909,NA,NA,20000
+Q5,Valid only,Study models,Rank correlation,E vs K,NA,NA,Kendall τ-b,0.840,"[0.626, 0.909]",0.788,NA,NA,20000
+Q5,Valid only,Study models,Rank correlation,E vs J,NA,NA,Spearman ρ,0.993,"[0.916, 1.000]",0.979,NA,NA,20000
+Q5,Valid only,Study models,Rank correlation,E vs J,NA,NA,Kendall τ-b,0.970,"[0.788, 1.000]",0.909,NA,NA,20000

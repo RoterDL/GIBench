@@ -38,7 +38,9 @@ pixel adjustment). Model rows also report caller `status` and parsed `outcome`.
 | --- | --- |
 | `valid` (default) | Parse the raw text. A box gives `parsable_box`. A standalone 无, optionally fenced or followed by a period, gives `explicit_no_lesion`. Blank text gives `no_valid_answer`. Other text gives `format_violation`. |
 | `provider_rejection`, `technical_failure`, `text_refusal` | Override text with `no_valid_answer`. Mark refusals only after adjudication. No keywords trigger this override. |
-| `pending`, `missing` | Preserve the status as the outcome. The score and box count are unavailable (`None`). |
+| `pending`, `missing` | Preserve the status. Outcome, score and box count are unavailable (`None`). |
+
+Blank text and text containing only whitespace and literal `\n`, `\r` or `\t` escapes default to `technical_failure`.
 
 ## Evaluate an image set
 

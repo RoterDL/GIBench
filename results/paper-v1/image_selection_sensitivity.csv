@@ -1,0 +1,193 @@
+Model,Question,Image set,Analysis,Images,Primary metric,Macro-F1 or Recall@0.5,Recall@0.75,Valid ratings,SD,Rank
+gpt-5,Q1,Full,All,1000,0.658,0.703,NA,NA,NA,NA
+gpt-5,Q1,Intersection,All,947,0.659,0.704,NA,NA,NA,NA
+gpt-5,Q2,Full,All,1000,0.119,0.038,0.000,NA,NA,NA
+gpt-5,Q2,Intersection,All,947,0.117,0.039,0.000,NA,NA,NA
+gpt-5,Q3,Full,All,1000,0.551,0.576,NA,NA,NA,NA
+gpt-5,Q3,Intersection,All,947,0.546,0.578,NA,NA,NA,NA
+gpt-5,Q4,Full,Valid only,1000,2.396,NA,NA,999,0.615,3.000
+gpt-5,Q4,Full,Zero imputed,1000,2.393,NA,NA,999,0.619,3.000
+gpt-5,Q4,Intersection,Valid only,947,2.414,NA,NA,946,0.616,3.000
+gpt-5,Q4,Intersection,Zero imputed,947,2.411,NA,NA,946,0.621,3.000
+gpt-5,Q4,Full,Common valid,933,2.419,NA,NA,933,0.617,3.000
+gpt-5,Q5,Full,Valid only,1000,2.467,NA,NA,1000,0.692,4.000
+gpt-5,Q5,Full,Zero imputed,1000,2.467,NA,NA,1000,0.692,3.000
+gpt-5,Q5,Intersection,Valid only,947,2.487,NA,NA,947,0.696,4.000
+gpt-5,Q5,Intersection,Zero imputed,947,2.487,NA,NA,947,0.696,3.000
+gpt-5,Q5,Full,Common valid,903,2.490,NA,NA,903,0.696,4.000
+gpt-4o,Q1,Full,All,1000,0.256,0.362,NA,NA,NA,NA
+gpt-4o,Q1,Intersection,All,947,0.261,0.369,NA,NA,NA,NA
+gpt-4o,Q2,Full,All,1000,0.035,0.003,0.000,NA,NA,NA
+gpt-4o,Q2,Intersection,All,947,0.033,0.002,0.000,NA,NA,NA
+gpt-4o,Q3,Full,All,1000,0.351,0.355,NA,NA,NA,NA
+gpt-4o,Q3,Intersection,All,947,0.353,0.357,NA,NA,NA,NA
+gpt-4o,Q4,Full,Valid only,1000,2.291,NA,NA,985,0.555,4.000
+gpt-4o,Q4,Full,Zero imputed,1000,2.257,NA,NA,985,0.618,4.000
+gpt-4o,Q4,Intersection,Valid only,947,2.302,NA,NA,933,0.556,4.000
+gpt-4o,Q4,Intersection,Zero imputed,947,2.268,NA,NA,933,0.618,4.000
+gpt-4o,Q4,Full,Common valid,933,2.302,NA,NA,933,0.556,4.000
+gpt-4o,Q5,Full,Valid only,1000,2.496,NA,NA,954,0.717,3.000
+gpt-4o,Q5,Full,Zero imputed,1000,2.381,NA,NA,954,0.874,4.000
+gpt-4o,Q5,Intersection,Valid only,947,2.508,NA,NA,903,0.715,3.000
+gpt-4o,Q5,Intersection,Zero imputed,947,2.391,NA,NA,903,0.876,4.000
+gpt-4o,Q5,Full,Common valid,903,2.508,NA,NA,903,0.715,3.000
+claude-sonnet-4-5,Q1,Full,All,1000,0.354,0.346,NA,NA,NA,NA
+claude-sonnet-4-5,Q1,Intersection,All,947,0.354,0.350,NA,NA,NA,NA
+claude-sonnet-4-5,Q2,Full,All,1000,0.214,0.138,0.013,NA,NA,NA
+claude-sonnet-4-5,Q2,Intersection,All,947,0.213,0.138,0.014,NA,NA,NA
+claude-sonnet-4-5,Q3,Full,All,1000,0.303,0.281,NA,NA,NA,NA
+claude-sonnet-4-5,Q3,Intersection,All,947,0.298,0.279,NA,NA,NA,NA
+claude-sonnet-4-5,Q4,Full,Valid only,1000,2.030,NA,NA,1000,0.514,9.000
+claude-sonnet-4-5,Q4,Full,Zero imputed,1000,2.030,NA,NA,1000,0.514,9.000
+claude-sonnet-4-5,Q4,Intersection,Valid only,947,2.043,NA,NA,947,0.517,9.000
+claude-sonnet-4-5,Q4,Intersection,Zero imputed,947,2.043,NA,NA,947,0.517,9.000
+claude-sonnet-4-5,Q4,Full,Common valid,933,2.046,NA,NA,933,0.519,9.000
+claude-sonnet-4-5,Q5,Full,Valid only,1000,2.017,NA,NA,1000,0.669,10.000
+claude-sonnet-4-5,Q5,Full,Zero imputed,1000,2.017,NA,NA,1000,0.669,9.000
+claude-sonnet-4-5,Q5,Intersection,Valid only,947,2.028,NA,NA,947,0.675,11.000
+claude-sonnet-4-5,Q5,Intersection,Zero imputed,947,2.028,NA,NA,947,0.675,11.000
+claude-sonnet-4-5,Q5,Full,Common valid,903,2.038,NA,NA,903,0.681,10.000
+gemini-2.5-pro,Q1,Full,All,1000,0.570,0.616,NA,NA,NA,NA
+gemini-2.5-pro,Q1,Intersection,All,947,0.570,0.621,NA,NA,NA,NA
+gemini-2.5-pro,Q2,Full,All,1000,0.348,0.332,0.082,NA,NA,NA
+gemini-2.5-pro,Q2,Intersection,All,947,0.345,0.326,0.080,NA,NA,NA
+gemini-2.5-pro,Q3,Full,All,1000,0.550,0.517,NA,NA,NA,NA
+gemini-2.5-pro,Q3,Intersection,All,947,0.542,0.512,NA,NA,NA,NA
+gemini-2.5-pro,Q4,Full,Valid only,1000,2.652,NA,NA,1000,0.903,1.000
+gemini-2.5-pro,Q4,Full,Zero imputed,1000,2.652,NA,NA,1000,0.903,1.000
+gemini-2.5-pro,Q4,Intersection,Valid only,947,2.663,NA,NA,947,0.909,2.000
+gemini-2.5-pro,Q4,Intersection,Zero imputed,947,2.663,NA,NA,947,0.909,2.000
+gemini-2.5-pro,Q4,Full,Common valid,933,2.671,NA,NA,933,0.909,1.000
+gemini-2.5-pro,Q5,Full,Valid only,1000,2.873,NA,NA,1000,1.021,2.000
+gemini-2.5-pro,Q5,Full,Zero imputed,1000,2.873,NA,NA,1000,1.021,2.000
+gemini-2.5-pro,Q5,Intersection,Valid only,947,2.869,NA,NA,947,1.018,2.000
+gemini-2.5-pro,Q5,Intersection,Zero imputed,947,2.869,NA,NA,947,1.018,2.000
+gemini-2.5-pro,Q5,Full,Common valid,903,2.885,NA,NA,903,1.022,2.000
+gemini-3-pro,Q1,Full,All,1000,0.776,0.798,NA,NA,NA,NA
+gemini-3-pro,Q1,Intersection,All,947,0.776,0.798,NA,NA,NA,NA
+gemini-3-pro,Q2,Full,All,1000,0.321,0.288,0.057,NA,NA,NA
+gemini-3-pro,Q2,Intersection,All,947,0.316,0.281,0.057,NA,NA,NA
+gemini-3-pro,Q3,Full,All,1000,0.602,0.599,NA,NA,NA,NA
+gemini-3-pro,Q3,Intersection,All,947,0.603,0.601,NA,NA,NA,NA
+gemini-3-pro,Q4,Full,Valid only,1000,2.650,NA,NA,1000,0.806,2.000
+gemini-3-pro,Q4,Full,Zero imputed,1000,2.650,NA,NA,1000,0.806,2.000
+gemini-3-pro,Q4,Intersection,Valid only,947,2.664,NA,NA,947,0.811,1.000
+gemini-3-pro,Q4,Intersection,Zero imputed,947,2.664,NA,NA,947,0.811,1.000
+gemini-3-pro,Q4,Full,Common valid,933,2.663,NA,NA,933,0.809,2.000
+gemini-3-pro,Q5,Full,Valid only,1000,2.956,NA,NA,1000,0.971,1.000
+gemini-3-pro,Q5,Full,Zero imputed,1000,2.956,NA,NA,1000,0.971,1.000
+gemini-3-pro,Q5,Intersection,Valid only,947,2.974,NA,NA,947,0.966,1.000
+gemini-3-pro,Q5,Intersection,Zero imputed,947,2.974,NA,NA,947,0.966,1.000
+gemini-3-pro,Q5,Full,Common valid,903,2.985,NA,NA,903,0.964,1.000
+Qwen2.5-VL-72B-Instruct,Q1,Full,All,1000,0.381,0.380,NA,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q1,Intersection,All,947,0.398,0.387,NA,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q2,Full,All,1000,0.157,0.138,0.038,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q2,Intersection,All,947,0.164,0.144,0.040,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q3,Full,All,1000,0.302,0.267,NA,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q3,Intersection,All,947,0.316,0.277,NA,NA,NA,NA
+Qwen2.5-VL-72B-Instruct,Q4,Full,Valid only,1000,2.027,NA,NA,957,0.355,10.000
+Qwen2.5-VL-72B-Instruct,Q4,Full,Zero imputed,1000,1.939,NA,NA,957,0.538,12.000
+Qwen2.5-VL-72B-Instruct,Q4,Intersection,Valid only,947,2.028,NA,NA,947,0.353,10.000
+Qwen2.5-VL-72B-Instruct,Q4,Intersection,Zero imputed,947,2.028,NA,NA,947,0.353,10.000
+Qwen2.5-VL-72B-Instruct,Q4,Full,Common valid,933,2.025,NA,NA,933,0.349,10.000
+Qwen2.5-VL-72B-Instruct,Q5,Full,Valid only,1000,2.086,NA,NA,957,0.595,9.000
+Qwen2.5-VL-72B-Instruct,Q5,Full,Zero imputed,1000,1.996,NA,NA,957,0.719,12.000
+Qwen2.5-VL-72B-Instruct,Q5,Intersection,Valid only,947,2.089,NA,NA,947,0.594,9.000
+Qwen2.5-VL-72B-Instruct,Q5,Intersection,Zero imputed,947,2.089,NA,NA,947,0.594,9.000
+Qwen2.5-VL-72B-Instruct,Q5,Full,Common valid,903,2.092,NA,NA,903,0.600,9.000
+Qwen3-VL-plus,Q1,Full,All,1000,0.572,0.605,NA,NA,NA,NA
+Qwen3-VL-plus,Q1,Intersection,All,947,0.600,0.621,NA,NA,NA,NA
+Qwen3-VL-plus,Q2,Full,All,1000,0.204,0.177,0.027,NA,NA,NA
+Qwen3-VL-plus,Q2,Intersection,All,947,0.213,0.184,0.029,NA,NA,NA
+Qwen3-VL-plus,Q3,Full,All,1000,0.307,0.330,NA,NA,NA,NA
+Qwen3-VL-plus,Q3,Intersection,All,947,0.322,0.342,NA,NA,NA,NA
+Qwen3-VL-plus,Q4,Full,Valid only,1000,2.148,NA,NA,957,0.534,6.000
+Qwen3-VL-plus,Q4,Full,Zero imputed,1000,2.056,NA,NA,957,0.681,8.000
+Qwen3-VL-plus,Q4,Intersection,Valid only,947,2.151,NA,NA,947,0.535,6.000
+Qwen3-VL-plus,Q4,Intersection,Zero imputed,947,2.151,NA,NA,947,0.535,6.000
+Qwen3-VL-plus,Q4,Full,Common valid,933,2.153,NA,NA,933,0.536,6.000
+Qwen3-VL-plus,Q5,Full,Valid only,1000,2.222,NA,NA,957,0.677,7.000
+Qwen3-VL-plus,Q5,Full,Zero imputed,1000,2.127,NA,NA,957,0.802,8.000
+Qwen3-VL-plus,Q5,Intersection,Valid only,947,2.225,NA,NA,947,0.678,7.000
+Qwen3-VL-plus,Q5,Intersection,Zero imputed,947,2.225,NA,NA,947,0.678,7.000
+Qwen3-VL-plus,Q5,Full,Common valid,903,2.217,NA,NA,903,0.677,7.000
+GLM-4.5V,Q1,Full,All,1000,0.329,0.220,NA,NA,NA,NA
+GLM-4.5V,Q1,Intersection,All,947,0.322,0.218,NA,NA,NA,NA
+GLM-4.5V,Q2,Full,All,1000,0.180,0.144,0.020,NA,NA,NA
+GLM-4.5V,Q2,Intersection,All,947,0.181,0.144,0.020,NA,NA,NA
+GLM-4.5V,Q3,Full,All,1000,0.315,0.287,NA,NA,NA,NA
+GLM-4.5V,Q3,Intersection,All,947,0.315,0.290,NA,NA,NA,NA
+GLM-4.5V,Q4,Full,Valid only,1000,2.227,NA,NA,988,0.535,5.000
+GLM-4.5V,Q4,Full,Zero imputed,1000,2.200,NA,NA,988,0.584,5.000
+GLM-4.5V,Q4,Intersection,Valid only,947,2.239,NA,NA,947,0.539,5.000
+GLM-4.5V,Q4,Intersection,Zero imputed,947,2.239,NA,NA,947,0.539,5.000
+GLM-4.5V,Q4,Full,Common valid,933,2.238,NA,NA,933,0.542,5.000
+GLM-4.5V,Q5,Full,Valid only,1000,2.274,NA,NA,988,0.671,5.000
+GLM-4.5V,Q5,Full,Zero imputed,1000,2.247,NA,NA,988,0.712,5.000
+GLM-4.5V,Q5,Intersection,Valid only,947,2.283,NA,NA,947,0.672,5.000
+GLM-4.5V,Q5,Intersection,Zero imputed,947,2.283,NA,NA,947,0.672,5.000
+GLM-4.5V,Q5,Full,Common valid,903,2.286,NA,NA,903,0.675,5.000
+ERNIE-4.5-Turbo-VL-32K,Q1,Full,All,1000,0.471,0.382,NA,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q1,Intersection,All,947,0.475,0.388,NA,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q2,Full,All,1000,0.026,0.018,0.011,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q2,Intersection,All,947,0.024,0.017,0.011,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q3,Full,All,1000,0.317,0.256,NA,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q3,Intersection,All,947,0.306,0.254,NA,NA,NA,NA
+ERNIE-4.5-Turbo-VL-32K,Q4,Full,Valid only,1000,2.071,NA,NA,1000,0.464,7.000
+ERNIE-4.5-Turbo-VL-32K,Q4,Full,Zero imputed,1000,2.071,NA,NA,1000,0.464,6.000
+ERNIE-4.5-Turbo-VL-32K,Q4,Intersection,Valid only,947,2.081,NA,NA,947,0.466,7.000
+ERNIE-4.5-Turbo-VL-32K,Q4,Intersection,Zero imputed,947,2.081,NA,NA,947,0.466,7.000
+ERNIE-4.5-Turbo-VL-32K,Q4,Full,Common valid,933,2.076,NA,NA,933,0.462,8.000
+ERNIE-4.5-Turbo-VL-32K,Q5,Full,Valid only,1000,2.138,NA,NA,1000,0.584,8.000
+ERNIE-4.5-Turbo-VL-32K,Q5,Full,Zero imputed,1000,2.138,NA,NA,1000,0.584,7.000
+ERNIE-4.5-Turbo-VL-32K,Q5,Intersection,Valid only,947,2.154,NA,NA,947,0.591,8.000
+ERNIE-4.5-Turbo-VL-32K,Q5,Intersection,Zero imputed,947,2.154,NA,NA,947,0.591,8.000
+ERNIE-4.5-Turbo-VL-32K,Q5,Full,Common valid,903,2.160,NA,NA,903,0.593,8.000
+HuatuoGPT-Vision-34B,Q1,Full,All,1000,0.711,0.749,NA,NA,NA,NA
+HuatuoGPT-Vision-34B,Q1,Intersection,All,947,0.715,0.753,NA,NA,NA,NA
+HuatuoGPT-Vision-34B,Q2,Full,All,1000,0.324,0.295,0.061,NA,NA,NA
+HuatuoGPT-Vision-34B,Q2,Intersection,All,947,0.324,0.294,0.063,NA,NA,NA
+HuatuoGPT-Vision-34B,Q3,Full,All,1000,0.290,0.306,NA,NA,NA,NA
+HuatuoGPT-Vision-34B,Q3,Intersection,All,947,0.281,0.305,NA,NA,NA,NA
+HuatuoGPT-Vision-34B,Q4,Full,Valid only,1000,2.068,NA,NA,1000,0.472,8.000
+HuatuoGPT-Vision-34B,Q4,Full,Zero imputed,1000,2.068,NA,NA,1000,0.472,7.000
+HuatuoGPT-Vision-34B,Q4,Intersection,Valid only,947,2.076,NA,NA,947,0.471,8.000
+HuatuoGPT-Vision-34B,Q4,Intersection,Zero imputed,947,2.076,NA,NA,947,0.471,8.000
+HuatuoGPT-Vision-34B,Q4,Full,Common valid,933,2.077,NA,NA,933,0.473,7.000
+HuatuoGPT-Vision-34B,Q5,Full,Valid only,1000,2.016,NA,NA,1000,0.552,11.000
+HuatuoGPT-Vision-34B,Q5,Full,Zero imputed,1000,2.016,NA,NA,1000,0.552,10.000
+HuatuoGPT-Vision-34B,Q5,Intersection,Valid only,947,2.029,NA,NA,947,0.554,10.000
+HuatuoGPT-Vision-34B,Q5,Intersection,Zero imputed,947,2.029,NA,NA,947,0.554,10.000
+HuatuoGPT-Vision-34B,Q5,Full,Common valid,903,2.029,NA,NA,903,0.559,11.000
+Lingshu-32B,Q1,Full,All,1000,0.481,0.461,NA,NA,NA,NA
+Lingshu-32B,Q1,Intersection,All,947,0.477,0.458,NA,NA,NA,NA
+Lingshu-32B,Q2,Full,All,1000,0.096,0.063,0.011,NA,NA,NA
+Lingshu-32B,Q2,Intersection,All,947,0.091,0.062,0.008,NA,NA,NA
+Lingshu-32B,Q3,Full,All,1000,0.305,0.315,NA,NA,NA,NA
+Lingshu-32B,Q3,Intersection,All,947,0.293,0.313,NA,NA,NA,NA
+Lingshu-32B,Q4,Full,Valid only,1000,2.011,NA,NA,1000,0.463,11.000
+Lingshu-32B,Q4,Full,Zero imputed,1000,2.011,NA,NA,1000,0.463,10.000
+Lingshu-32B,Q4,Intersection,Valid only,947,2.020,NA,NA,947,0.466,11.000
+Lingshu-32B,Q4,Intersection,Zero imputed,947,2.020,NA,NA,947,0.466,11.000
+Lingshu-32B,Q4,Full,Common valid,933,2.020,NA,NA,933,0.467,11.000
+Lingshu-32B,Q5,Full,Valid only,1000,2.228,NA,NA,1000,0.672,6.000
+Lingshu-32B,Q5,Full,Zero imputed,1000,2.228,NA,NA,1000,0.672,6.000
+Lingshu-32B,Q5,Intersection,Valid only,947,2.244,NA,NA,947,0.673,6.000
+Lingshu-32B,Q5,Intersection,Zero imputed,947,2.244,NA,NA,947,0.673,6.000
+Lingshu-32B,Q5,Full,Common valid,903,2.241,NA,NA,903,0.674,6.000
+medgemma-27b-it,Q1,Full,All,1000,0.195,0.155,NA,NA,NA,NA
+medgemma-27b-it,Q1,Intersection,All,947,0.191,0.154,NA,NA,NA,NA
+medgemma-27b-it,Q2,Full,All,1000,0.171,0.051,0.001,NA,NA,NA
+medgemma-27b-it,Q2,Intersection,All,947,0.168,0.045,0.001,NA,NA,NA
+medgemma-27b-it,Q3,Full,All,1000,0.192,0.108,NA,NA,NA,NA
+medgemma-27b-it,Q3,Intersection,All,947,0.191,0.108,NA,NA,NA,NA
+medgemma-27b-it,Q4,Full,Valid only,1000,1.996,NA,NA,1000,0.489,12.000
+medgemma-27b-it,Q4,Full,Zero imputed,1000,1.996,NA,NA,1000,0.489,11.000
+medgemma-27b-it,Q4,Intersection,Valid only,947,2.008,NA,NA,947,0.489,12.000
+medgemma-27b-it,Q4,Intersection,Zero imputed,947,2.008,NA,NA,947,0.489,12.000
+medgemma-27b-it,Q4,Full,Common valid,933,2.009,NA,NA,933,0.491,12.000
+medgemma-27b-it,Q5,Full,Valid only,1000,2.009,NA,NA,1000,0.600,12.000
+medgemma-27b-it,Q5,Full,Zero imputed,1000,2.009,NA,NA,1000,0.600,11.000
+medgemma-27b-it,Q5,Intersection,Valid only,947,2.022,NA,NA,947,0.604,12.000
+medgemma-27b-it,Q5,Intersection,Zero imputed,947,2.022,NA,NA,947,0.604,12.000
+medgemma-27b-it,Q5,Full,Common valid,903,2.026,NA,NA,903,0.610,12.000

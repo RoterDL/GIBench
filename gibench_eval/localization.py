@@ -35,15 +35,20 @@ _NO_LESION = re.compile(r"无[。.]?|```(?:[A-Za-z0-9_+-]+\r?\n)?\s*无[。.]?\s
 def score_q2(text, truth, width, height, *, status="valid"):
     """Score one raw answer against an original-pixel rectangle."""
     if status in {"pending", "missing"}:
-        return dict(status=status, outcome=status, box_count=None,
+        return dict(status=status, outcome=None, box_count=None,
                     raw_box=None, pixel_box=None, iou=None)
     if status not in {"valid", "provider_rejection", "technical_failure", "text_refusal"}:
         raise ValueError(f"Unknown status: {status}")
     if width <= 0 or height <= 0:
         raise ValueError("Expected positive image dimensions")
+    if status == "valid":
+        if not isinstance(text, str):
+            raise ValueError("Supply response text or an explicit status")
+        if not re.sub(r"\\[nrt]", "", text).strip():
+            status = "technical_failure"
     row = dict(status=status, outcome="no_valid_answer", box_count=0,
                raw_box=None, pixel_box=None, iou=0.0)
-    if status != "valid" or not text.strip():
+    if status != "valid":
         return row
     boxes = list(_boxes(text))
     if not boxes:

@@ -1,0 +1,217 @@
+Q,Analysis,Board,Row type,Source,Respondent,Other,Metric or scope,Estimate,95% CI,Rank or bootstrap median,Reversal rate,Ties,n
+Q4,Valid only,All respondents,Bias,J−E,gpt-5,NA,Composite Score,-0.069,"[-0.139, 0.001]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gpt-5,NA,Composite Score,-0.252,"[-0.411, -0.094]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gpt-5,NA,Composite Score,-0.183,"[-0.340, -0.027]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gpt-5,NA,dim2 Image Evidence,-0.156,"[-0.281, -0.030]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gpt-5,NA,dim2 Image Evidence,-0.272,"[-0.451, -0.093]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gpt-5,NA,dim2 Image Evidence,-0.117,"[-0.262, 0.029]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gpt-4o,NA,Composite Score,-0.092,"[-0.159, -0.026]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,K−E,gpt-4o,NA,Composite Score,-0.380,"[-0.492, -0.268]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,K−J,gpt-4o,NA,Composite Score,-0.288,"[-0.392, -0.183]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,J−E,gpt-4o,NA,dim2 Image Evidence,-0.275,"[-0.395, -0.155]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,K−E,gpt-4o,NA,dim2 Image Evidence,-0.591,"[-0.781, -0.400]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,K−J,gpt-4o,NA,dim2 Image Evidence,-0.316,"[-0.471, -0.161]",NA,NA,NA,57
+Q4,Valid only,All respondents,Bias,J−E,claude-sonnet-4-5,NA,Composite Score,-0.199,"[-0.255, -0.142]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,claude-sonnet-4-5,NA,Composite Score,-0.432,"[-0.538, -0.327]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,claude-sonnet-4-5,NA,Composite Score,-0.233,"[-0.325, -0.141]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,claude-sonnet-4-5,NA,dim2 Image Evidence,-0.400,"[-0.562, -0.238]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,claude-sonnet-4-5,NA,dim2 Image Evidence,-0.667,"[-0.858, -0.475]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,claude-sonnet-4-5,NA,dim2 Image Evidence,-0.267,"[-0.423, -0.110]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gemini-2.5-pro,NA,Composite Score,-0.106,"[-0.176, -0.036]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gemini-2.5-pro,NA,Composite Score,-0.302,"[-0.436, -0.168]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gemini-2.5-pro,NA,Composite Score,-0.197,"[-0.311, -0.082]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gemini-2.5-pro,NA,dim2 Image Evidence,-0.244,"[-0.330, -0.159]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gemini-2.5-pro,NA,dim2 Image Evidence,-0.444,"[-0.576, -0.313]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gemini-2.5-pro,NA,dim2 Image Evidence,-0.200,"[-0.363, -0.037]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gemini-3-pro,NA,Composite Score,-0.064,"[-0.134, 0.005]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gemini-3-pro,NA,Composite Score,-0.204,"[-0.313, -0.096]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gemini-3-pro,NA,Composite Score,-0.140,"[-0.221, -0.059]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,gemini-3-pro,NA,dim2 Image Evidence,-0.111,"[-0.245, 0.023]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,gemini-3-pro,NA,dim2 Image Evidence,-0.428,"[-0.597, -0.259]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,gemini-3-pro,NA,dim2 Image Evidence,-0.317,"[-0.464, -0.169]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.149,"[-0.214, -0.084]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.472,"[-0.575, -0.370]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.323,"[-0.424, -0.223]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,-0.233,"[-0.358, -0.108]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,-0.483,"[-0.615, -0.351]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,-0.250,"[-0.392, -0.108]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Qwen3-VL-plus,NA,Composite Score,-0.137,"[-0.197, -0.076]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Qwen3-VL-plus,NA,Composite Score,-0.307,"[-0.421, -0.193]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Qwen3-VL-plus,NA,Composite Score,-0.170,"[-0.269, -0.071]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Qwen3-VL-plus,NA,dim2 Image Evidence,-0.244,"[-0.381, -0.108]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Qwen3-VL-plus,NA,dim2 Image Evidence,-0.461,"[-0.697, -0.225]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Qwen3-VL-plus,NA,dim2 Image Evidence,-0.217,"[-0.379, -0.054]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,GLM-4.5V,NA,Composite Score,-0.119,"[-0.167, -0.071]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,GLM-4.5V,NA,Composite Score,-0.409,"[-0.524, -0.294]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,GLM-4.5V,NA,Composite Score,-0.290,"[-0.402, -0.178]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,GLM-4.5V,NA,dim2 Image Evidence,-0.306,"[-0.419, -0.193]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,GLM-4.5V,NA,dim2 Image Evidence,-0.506,"[-0.652, -0.359]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,GLM-4.5V,NA,dim2 Image Evidence,-0.200,"[-0.338, -0.062]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.137,"[-0.212, -0.061]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.447,"[-0.552, -0.342]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.310,"[-0.405, -0.215]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.222,"[-0.409, -0.036]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.456,"[-0.618, -0.293]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.233,"[-0.402, -0.065]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,HuatuoGPT-Vision-34B,NA,Composite Score,-0.194,"[-0.255, -0.134]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,HuatuoGPT-Vision-34B,NA,Composite Score,-0.321,"[-0.418, -0.224]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,HuatuoGPT-Vision-34B,NA,Composite Score,-0.127,"[-0.212, -0.041]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,-0.350,"[-0.479, -0.221]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,-0.517,"[-0.728, -0.305]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,-0.167,"[-0.314, -0.019]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Lingshu-32B,NA,Composite Score,-0.123,"[-0.182, -0.065]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Lingshu-32B,NA,Composite Score,-0.343,"[-0.402, -0.285]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Lingshu-32B,NA,Composite Score,-0.220,"[-0.296, -0.144]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Lingshu-32B,NA,dim2 Image Evidence,-0.272,"[-0.459, -0.086]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Lingshu-32B,NA,dim2 Image Evidence,-0.539,"[-0.713, -0.365]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Lingshu-32B,NA,dim2 Image Evidence,-0.267,"[-0.439, -0.094]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,medgemma-27b-it,NA,Composite Score,-0.179,"[-0.237, -0.120]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,medgemma-27b-it,NA,Composite Score,-0.456,"[-0.571, -0.340]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,medgemma-27b-it,NA,Composite Score,-0.277,"[-0.369, -0.184]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,medgemma-27b-it,NA,dim2 Image Evidence,-0.267,"[-0.448, -0.085]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,medgemma-27b-it,NA,dim2 Image Evidence,-0.500,"[-0.723, -0.277]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,medgemma-27b-it,NA,dim2 Image Evidence,-0.233,"[-0.402, -0.065]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 1,NA,Composite Score,-0.032,"[-0.100, 0.035]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 1,NA,Composite Score,-0.266,"[-0.377, -0.154]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 1,NA,Composite Score,-0.233,"[-0.365, -0.102]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 1,NA,dim2 Image Evidence,-0.178,"[-0.288, -0.068]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 1,NA,dim2 Image Evidence,-0.194,"[-0.346, -0.043]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 1,NA,dim2 Image Evidence,-0.017,"[-0.172, 0.139]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 2,NA,Composite Score,-0.034,"[-0.103, 0.034]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 2,NA,Composite Score,-0.234,"[-0.371, -0.098]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 2,NA,Composite Score,-0.200,"[-0.350, -0.050]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 2,NA,dim2 Image Evidence,-0.100,"[-0.262, 0.062]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 2,NA,dim2 Image Evidence,-0.167,"[-0.431, 0.098]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 2,NA,dim2 Image Evidence,-0.067,"[-0.246, 0.113]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 3,NA,Composite Score,-0.171,"[-0.215, -0.127]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 3,NA,Composite Score,-0.488,"[-0.611, -0.364]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 3,NA,Composite Score,-0.317,"[-0.447, -0.186]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Junior 3,NA,dim2 Image Evidence,-0.478,"[-0.573, -0.382]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Junior 3,NA,dim2 Image Evidence,-0.528,"[-0.643, -0.412]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Junior 3,NA,dim2 Image Evidence,-0.050,"[-0.126, 0.026]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 1,NA,Composite Score,-0.114,"[-0.177, -0.052]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 1,NA,Composite Score,-0.354,"[-0.449, -0.260]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 1,NA,Composite Score,-0.240,"[-0.341, -0.139]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 1,NA,dim2 Image Evidence,-0.283,"[-0.447, -0.119]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 1,NA,dim2 Image Evidence,-0.450,"[-0.653, -0.247]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 1,NA,dim2 Image Evidence,-0.167,"[-0.305, -0.028]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 2,NA,Composite Score,-0.029,"[-0.110, 0.052]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 2,NA,Composite Score,-0.302,"[-0.419, -0.186]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 2,NA,Composite Score,-0.273,"[-0.375, -0.172]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 2,NA,dim2 Image Evidence,-0.117,"[-0.272, 0.038]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 2,NA,dim2 Image Evidence,-0.350,"[-0.537, -0.163]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 2,NA,dim2 Image Evidence,-0.233,"[-0.348, -0.119]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 3,NA,Composite Score,-0.026,"[-0.088, 0.037]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 3,NA,Composite Score,-0.262,"[-0.358, -0.167]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 3,NA,Composite Score,-0.237,"[-0.323, -0.150]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,J−E,Trainee 3,NA,dim2 Image Evidence,-0.172,"[-0.357, 0.013]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−E,Trainee 3,NA,dim2 Image Evidence,-0.422,"[-0.636, -0.208]",NA,NA,NA,60
+Q4,Valid only,All respondents,Bias,K−J,Trainee 3,NA,dim2 Image Evidence,-0.250,"[-0.392, -0.108]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gpt-5,NA,Composite Score,-0.127,"[-0.184, -0.069]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gpt-5,NA,Composite Score,-0.190,"[-0.306, -0.074]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gpt-5,NA,Composite Score,-0.063,"[-0.185, 0.058]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gpt-5,NA,dim2 Image Evidence,-0.217,"[-0.375, -0.058]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gpt-5,NA,dim2 Image Evidence,-0.233,"[-0.434, -0.033]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gpt-5,NA,dim2 Image Evidence,-0.017,"[-0.135, 0.102]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gpt-4o,NA,Composite Score,-0.071,"[-0.135, -0.008]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,K−E,gpt-4o,NA,Composite Score,-0.157,"[-0.273, -0.042]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,K−J,gpt-4o,NA,Composite Score,-0.086,"[-0.192, 0.019]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,J−E,gpt-4o,NA,dim2 Image Evidence,-0.167,"[-0.333, -0.001]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,K−E,gpt-4o,NA,dim2 Image Evidence,-0.218,"[-0.447, 0.010]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,K−J,gpt-4o,NA,dim2 Image Evidence,-0.052,"[-0.220, 0.117]",NA,NA,NA,58
+Q5,Valid only,All respondents,Bias,J−E,claude-sonnet-4-5,NA,Composite Score,-0.191,"[-0.236, -0.146]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,claude-sonnet-4-5,NA,Composite Score,-0.151,"[-0.235, -0.068]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,claude-sonnet-4-5,NA,Composite Score,0.040,"[-0.033, 0.113]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,claude-sonnet-4-5,NA,dim2 Image Evidence,-0.428,"[-0.567, -0.288]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,claude-sonnet-4-5,NA,dim2 Image Evidence,-0.328,"[-0.493, -0.162]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,claude-sonnet-4-5,NA,dim2 Image Evidence,0.100,"[-0.035, 0.235]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gemini-2.5-pro,NA,Composite Score,-0.062,"[-0.124, 0.000]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gemini-2.5-pro,NA,Composite Score,-0.102,"[-0.254, 0.049]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gemini-2.5-pro,NA,Composite Score,-0.040,"[-0.182, 0.102]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gemini-2.5-pro,NA,dim2 Image Evidence,-0.094,"[-0.212, 0.023]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gemini-2.5-pro,NA,dim2 Image Evidence,-0.211,"[-0.527, 0.105]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gemini-2.5-pro,NA,dim2 Image Evidence,-0.117,"[-0.376, 0.143]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gemini-3-pro,NA,Composite Score,-0.019,"[-0.084, 0.046]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gemini-3-pro,NA,Composite Score,-0.149,"[-0.266, -0.032]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gemini-3-pro,NA,Composite Score,-0.130,"[-0.256, -0.004]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,gemini-3-pro,NA,dim2 Image Evidence,-0.006,"[-0.149, 0.138]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,gemini-3-pro,NA,dim2 Image Evidence,-0.206,"[-0.424, 0.013]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,gemini-3-pro,NA,dim2 Image Evidence,-0.200,"[-0.385, -0.015]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.142,"[-0.218, -0.066]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.206,"[-0.366, -0.045]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Qwen2.5-VL-72B-Instruct,NA,Composite Score,-0.063,"[-0.201, 0.075]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,-0.472,"[-0.580, -0.364]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,-0.406,"[-0.664, -0.147]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Qwen2.5-VL-72B-Instruct,NA,dim2 Image Evidence,0.067,"[-0.174, 0.307]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Qwen3-VL-plus,NA,Composite Score,-0.097,"[-0.167, -0.027]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Qwen3-VL-plus,NA,Composite Score,-0.073,"[-0.249, 0.102]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Qwen3-VL-plus,NA,Composite Score,0.023,"[-0.120, 0.166]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Qwen3-VL-plus,NA,dim2 Image Evidence,-0.322,"[-0.454, -0.191]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Qwen3-VL-plus,NA,dim2 Image Evidence,-0.189,"[-0.446, 0.069]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Qwen3-VL-plus,NA,dim2 Image Evidence,0.133,"[-0.052, 0.319]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,GLM-4.5V,NA,Composite Score,-0.096,"[-0.164, -0.027]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,GLM-4.5V,NA,Composite Score,-0.122,"[-0.235, -0.009]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,GLM-4.5V,NA,Composite Score,-0.027,"[-0.123, 0.070]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,GLM-4.5V,NA,dim2 Image Evidence,-0.283,"[-0.420, -0.147]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,GLM-4.5V,NA,dim2 Image Evidence,-0.117,"[-0.346, 0.113]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,GLM-4.5V,NA,dim2 Image Evidence,0.167,"[0.003, 0.331]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.172,"[-0.231, -0.113]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.309,"[-0.420, -0.198]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,ERNIE-4.5-Turbo-VL-32K,NA,Composite Score,-0.137,"[-0.239, -0.035]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.322,"[-0.459, -0.185]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.406,"[-0.576, -0.235]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,ERNIE-4.5-Turbo-VL-32K,NA,dim2 Image Evidence,-0.083,"[-0.216, 0.049]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,HuatuoGPT-Vision-34B,NA,Composite Score,-0.209,"[-0.285, -0.132]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,HuatuoGPT-Vision-34B,NA,Composite Score,-0.332,"[-0.438, -0.226]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,HuatuoGPT-Vision-34B,NA,Composite Score,-0.123,"[-0.219, -0.028]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,-0.411,"[-0.570, -0.252]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,-0.378,"[-0.588, -0.167]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,HuatuoGPT-Vision-34B,NA,dim2 Image Evidence,0.033,"[-0.126, 0.193]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Lingshu-32B,NA,Composite Score,-0.112,"[-0.184, -0.040]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Lingshu-32B,NA,Composite Score,-0.236,"[-0.335, -0.136]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Lingshu-32B,NA,Composite Score,-0.123,"[-0.201, -0.046]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Lingshu-32B,NA,dim2 Image Evidence,-0.372,"[-0.505, -0.239]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Lingshu-32B,NA,dim2 Image Evidence,-0.339,"[-0.556, -0.122]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Lingshu-32B,NA,dim2 Image Evidence,0.033,"[-0.126, 0.193]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,medgemma-27b-it,NA,Composite Score,-0.188,"[-0.254, -0.122]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,medgemma-27b-it,NA,Composite Score,-0.221,"[-0.347, -0.095]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,medgemma-27b-it,NA,Composite Score,-0.033,"[-0.129, 0.062]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,medgemma-27b-it,NA,dim2 Image Evidence,-0.344,"[-0.544, -0.145]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,medgemma-27b-it,NA,dim2 Image Evidence,-0.294,"[-0.554, -0.035]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,medgemma-27b-it,NA,dim2 Image Evidence,0.050,"[-0.112, 0.212]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 1,NA,Composite Score,-0.124,"[-0.182, -0.066]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 1,NA,Composite Score,-0.194,"[-0.306, -0.083]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 1,NA,Composite Score,-0.070,"[-0.162, 0.022]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 1,NA,dim2 Image Evidence,-0.483,"[-0.570, -0.397]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 1,NA,dim2 Image Evidence,-0.483,"[-0.588, -0.379]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 1,NA,dim2 Image Evidence,0.000,"[-0.051, 0.051]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 2,NA,Composite Score,-0.108,"[-0.168, -0.048]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 2,NA,Composite Score,-0.154,"[-0.251, -0.058]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 2,NA,Composite Score,-0.047,"[-0.130, 0.036]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 2,NA,dim2 Image Evidence,-0.450,"[-0.561, -0.339]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 2,NA,dim2 Image Evidence,-0.500,"[-0.644, -0.356]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 2,NA,dim2 Image Evidence,-0.050,"[-0.126, 0.026]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 3,NA,Composite Score,-0.224,"[-0.282, -0.167]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 3,NA,Composite Score,-0.178,"[-0.288, -0.068]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 3,NA,Composite Score,0.047,"[-0.071, 0.164]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Junior 3,NA,dim2 Image Evidence,-0.478,"[-0.583, -0.372]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Junior 3,NA,dim2 Image Evidence,-0.461,"[-0.573, -0.349]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Junior 3,NA,dim2 Image Evidence,0.017,"[-0.018, 0.052]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 1,NA,Composite Score,-0.281,"[-0.332, -0.230]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 1,NA,Composite Score,-0.271,"[-0.367, -0.175]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 1,NA,Composite Score,0.010,"[-0.092, 0.112]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 1,NA,dim2 Image Evidence,-0.511,"[-0.618, -0.404]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 1,NA,dim2 Image Evidence,-0.528,"[-0.642, -0.414]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 1,NA,dim2 Image Evidence,-0.017,"[-0.124, 0.090]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 2,NA,Composite Score,-0.152,"[-0.218, -0.086]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 2,NA,Composite Score,-0.039,"[-0.195, 0.117]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 2,NA,Composite Score,0.113,"[-0.062, 0.289]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 2,NA,dim2 Image Evidence,-0.500,"[-0.631, -0.369]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 2,NA,dim2 Image Evidence,-0.483,"[-0.680, -0.287]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 2,NA,dim2 Image Evidence,0.017,"[-0.131, 0.164]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 3,NA,Composite Score,-0.051,"[-0.132, 0.029]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 3,NA,Composite Score,-0.108,"[-0.214, -0.001]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 3,NA,Composite Score,-0.057,"[-0.135, 0.021]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,J−E,Trainee 3,NA,dim2 Image Evidence,-0.294,"[-0.469, -0.120]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−E,Trainee 3,NA,dim2 Image Evidence,-0.228,"[-0.441, -0.015]",NA,NA,NA,60
+Q5,Valid only,All respondents,Bias,K−J,Trainee 3,NA,dim2 Image Evidence,0.067,"[-0.073, 0.206]",NA,NA,NA,60

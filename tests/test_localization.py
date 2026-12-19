@@ -110,3 +110,13 @@ def test_incomplete_models_cannot_be_ranked():
     result = q2.sensitivity_q2({"a": IMAGE}, {"one": {}, "two": {"a": {"text": "无"}}})
     assert result["first_box_v1"]["one"]["missing"] == ["a"]
     assert result["first_box_v1"]["two"]["rank"] is None
+
+
+def test_status_matches_classification_for_empty_and_unresolved_answers():
+    for text in ("  ", r"\n \r\t"):
+        row = q2.score_q2(text, *IMAGE)
+        assert (row["status"], row["outcome"], row["iou"]) == (
+            "technical_failure", "no_valid_answer", 0)
+    for status in ("pending", "missing"):
+        row = q2.score_q2(None, *IMAGE, status=status)
+        assert (row["status"], row["outcome"], row["iou"]) == (status, None, None)
