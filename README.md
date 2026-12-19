@@ -8,7 +8,7 @@
 
 GIBench benchmarks **12 AI models** against **6 physicians** across **5 clinical evaluation dimensions**, covering **20 lesion types** and **947 images** from three anatomical regions: esophagus, stomach, and colorectum.
 
-> **Note:** The GIBench dataset will be publicly released upon paper acceptance. Please stay tuned.
+> To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.
 
 ### Updates
 
