@@ -3,41 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GI-Bench · Model leaderboard</title>
+  <title>GI-Bench | Model Leaderboard</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("gibench-theme");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch {}
+    })();
+  </script>
   <link rel="stylesheet" href="assets/css/gibench.css">
   <script type="module" src="assets/js/app.js"></script>
 </head>
 <body>
-  <header>
-    <strong>GI-Bench</strong>
-    <a href="https://arxiv.org/abs/2601.08183" id="paper">Paper</a>
-    <a href="https://github.com/roterdl/GIBench">GitHub</a>
-    <button id="language">中文</button>
-  </header>
-  <main>
-    <h1 id="title">Endoscopy model leaderboard</h1>
-    <p id="overview">1,000 images across 20 diseases · 12 study models and 3 additional models</p>
-    <nav>
-      <button value="full" aria-pressed="true">Full set · 1,000</button>
-      <button value="intersection">Intersection · 947</button>
-      <button value="reader_study">Reader study · 60</button>
-    </nav>
-    <p id="scope"></p>
-    <section>
-      <div class="filters">
-        <label><span id="task">Task</span><select id="question"></select></label>
-        <label><span id="category">Disease</span><select id="disease"></select></label>
-        <strong id="summary" role="status">Loading…</strong>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">GI</span>
+        <strong class="brand-name">GI-Bench</strong>
       </div>
-      <div id="scroll" tabindex="0"><table></table></div>
-      <div id="notes"></div>
+      <div class="topbar-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/></svg>
+        </button>
+        <button type="button" id="language" class="lang-btn">中文</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="hero-eyebrow" id="eyebrow">Gastrointestinal Endoscopy VQA Benchmark</p>
+        <h1 id="title">GI-Bench Model Leaderboard</h1>
+        <p id="overview" class="hero-overview">1,000 endoscopy images across 20 diseases, benchmarking 12 study models and 3 additional models.</p>
+        <div class="hero-actions">
+          <a class="action-link action-link--primary" href="https://arxiv.org/abs/2601.08183" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/><path d="M9 9l1 0"/><path d="M9 13l6 0"/><path d="M9 17l6 0"/></svg>
+            <span id="paper">Paper</span>
+          </a>
+          <a class="action-link" href="https://github.com/roterdl/GIBench" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stats" aria-label="Benchmark overview">
+        <div class="stat-card">
+          <div class="stat-label" id="statImagesLabel">Full image set</div>
+          <div class="stat-value">1,000</div>
+          <div class="stat-sub" id="statImagesSub">50 per disease, plus 947 intersection &amp; 60 reader</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label" id="statDiseasesLabel">Disease classes</div>
+          <div class="stat-value">20</div>
+          <div class="stat-sub" id="statDiseasesSub">Esophagus 7, Stomach 6, Colorectum 7</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label" id="statModelsLabel">Evaluated models</div>
+          <div class="stat-value" id="stat-models-value">15</div>
+          <div class="stat-sub" id="statModelsSub">12 study models + 3 additional models</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label" id="statReadersLabel">Clinical readers</div>
+          <div class="stat-value">6</div>
+          <div class="stat-sub" id="statReadersSub">3 junior + 3 trainee on 60 images</div>
+        </div>
+      </div>
     </section>
-    <footer>
-      <a id="guide" href="PAPER.md">Offline evaluation</a>
-      <a id="results" href="results/paper-v1/README.md">paper-v1 results</a>
+
+    <main class="main-stack">
+      <section class="surface board-surface" aria-label="Leaderboard table">
+        <div class="surface-head">
+          <nav class="set-tabs" aria-label="Image sets">
+            <button type="button" value="full" aria-pressed="true"><span class="set-name">Full set</span><span class="set-count">1,000</span></button>
+            <button type="button" value="intersection" aria-pressed="false"><span class="set-name">Intersection</span><span class="set-count">947</span></button>
+            <button type="button" value="reader_study" aria-pressed="false"><span class="set-name">Reader study</span><span class="set-count">60</span></button>
+          </nav>
+          <p id="scope" class="scope-note"></p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="task-tabs" id="task-tabs" role="tablist" aria-label="Evaluation tasks"></div>
+          <div class="filters">
+            <label class="filter-field filter-field--task">
+              <span id="task">Task</span>
+              <select id="question"></select>
+            </label>
+            <label class="filter-field filter-field--disease">
+              <span id="category">Disease</span>
+              <select id="disease"></select>
+            </label>
+            <div class="summary-status">
+              <strong id="summary" role="status">Loading...</strong>
+            </div>
+          </div>
+        </div>
+
+        <div id="legend" class="group-legend" aria-label="Respondent groups"></div>
+
+        <div id="scroll" class="table-scroll" tabindex="0">
+          <div id="skeleton" class="table-skeleton" aria-hidden="true">
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+          </div>
+          <table></table>
+        </div>
+
+        <div class="notes-block">
+          <h2 id="notesHeading" class="notes-heading">Methodology &amp; scoring notes</h2>
+          <div id="notes" class="notes-body"></div>
+        </div>
+      </section>
+
+      <section class="surface chart-surface" id="chart-section" aria-labelledby="chartHeading">
+        <div class="section-head">
+          <h2 id="chartHeading">Visual comparison</h2>
+        </div>
+        <div id="bar-chart" class="bar-chart"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a id="guide" href="PAPER.md">Offline evaluation</a>
+        <a id="results" href="results/paper-v1/README.md">paper-v1 results</a>
+      </div>
       <p id="updates"></p>
       <p id="access">To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.</p>
     </footer>
-  </main>
+  </div>
 </body>
 </html>
