@@ -6,76 +6,37 @@
 
 ## Overview
 
-GIBench benchmarks **12 AI models** against **6 physicians** across **5 clinical evaluation dimensions**, covering **20 lesion types** and **947 images** from three anatomical regions: esophagus, stomach, and colorectum.
+GI-Bench covers 1,000 endoscopy images from 20 diseases (50 per disease). The [leaderboard](index.html) defaults to the full set. The fixed 947-image intersection excludes only images with explicit API errors on any of the five tasks for the 12 study models. Empty responses and text refusals may remain. The reader study compares models with six anonymous physicians and two group means on the same 60 images (three per disease).
 
 > To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.
 
-### Updates
+### Tasks and metrics
 
-- **2026-03**: Added objective metrics (Q1-Q3) for new models: `claude-opus-4-6-think`, `gemini-3.1-pro-preview`, `qwen3.5-plus`
+| Task | Ranked models | Default metric | Also shown |
+| --- | ---: | --- | --- |
+| Q1 Anatomical localization | 15 | Accuracy | Overall Macro-F1 |
+| Q2 Lesion localization | 15 | mIoU across all images | Parsable box rate, Recall@0.5, Recall@0.75, conditional mIoU |
+| Q3 Diagnosis | 15 | Accuracy | Overall Macro-F1 |
+| Q4 Endoscopic findings | 12 | Mean composite for valid answers | Valid answer rate and count, five dimension means, SD |
+| Q5 Recommendations | 12 | Mean composite for valid answers | Valid answer rate and count, five dimension means, SD |
 
-### Evaluation Tasks
+Select a disease to use its image count. Q3 accuracy within a disease is its recall. Conditional mIoU includes all parsable boxes, even with zero overlap. Click a metric to rank unrounded values within that task. Ties share the average rank. Zero counts. Not evaluated, NA (not applicable) and NE (not estimable) do not rank.
 
-| Task         | Description             | Metric       |
-| ------------ | ----------------------- | ------------ |
-| **Q1** | Anatomical Localization | F1 Score     |
-| **Q2** | Lesion Localization     | mIoU         |
-| **Q3** | Diagnosis               | F1 Score     |
-| **Q4** | Clinical Findings       | Likert Score |
-| **Q5** | Recommendations         | Likert Score |
+### Models
 
-### Models Evaluated
+The 12 study models completed the five-task evaluation.
 
-- **Closed-source**: claude-sonnet-4-5, gemini-2.5-pro, gemini-3-pro, gpt-4o, gpt-5
-- **Medical Open-source**: medgemma-27b-it, HuatuoGPT-Vision-34B, Lingshu-32B
-- **General Open-source**: ERNIE-4.5-Turbo-VL-32K, GLM-4.5V, Qwen2.5-VL-72B-Instruct, qwen3-vl-plus
+- `ERNIE-4.5-Turbo-VL-32K`, `GLM-4.5V`, `HuatuoGPT-Vision-34B`, `Lingshu-32B`
+- `Qwen2.5-VL-72B-Instruct`, `claude-sonnet-4-5-20250929-thinking`, `gemini-2.5-pro-thinking`, `gemini-3-pro-preview`
+- `gpt-4o`, `gpt-5-chat`, `medgemma-27b-it`, `qwen3-vl-plus`
 
-### Physician Participants
+Three additional models enter descriptive comparisons for Q1–Q3 only. `claude-opus-4-6-think`, `gemini-3.1-pro-preview` and `qwen3.5-plus` show “Not evaluated” for Q4 and Q5. The GI-Bench team evaluates models, verifies results and maintains the leaderboard. This version does not accept external submissions.
 
-- **Junior Physicians**: 3 participants
-- **Trainee Physicians**: 3 participants
+## Offline evaluation and study results
 
-## Features
+Start with the [CPython 3.12 setup and synthetic examples](PAPER.md). Use the task-specific functions for [classification](docs/classification.md), [localization](docs/localization.md) or [scoring existing ratings](docs/likert.md). See [reader comparisons](docs/reader_study.md) and [agreement](docs/agreement.md) for statistical analysis.
 
-- **Human-Model Comparison**: Comprehensive performance comparison between junior clinicians and AI models
-- **Bilingual Interface**: One-click switch between Chinese and English
-- **Multi-metric Sorting**: Sort by Q1-Q5 metrics (Macro-F1, mIoU, Likert scores)
-- **Per-lesion Analysis**: Detailed breakdown by lesion type for each evaluation task (Q1-Q5)
-- **Interactive Leaderboard**: Tabular display of all participants with evaluation metrics
-- **Statistics Overview**: Key metrics including lesion types, image count, and participant numbers
-
-## Project Structure
-
-```
-GIBench/
-├── index.html                          # Main page
-├── assets/
-│   ├── css/
-│   │   └── gibench.css                 # Stylesheet
-│   ├── js/
-│   │   ├── app.js                      # Main application
-│   │   ├── leaderboard.js              # Leaderboard logic
-│   │   ├── human_vs_model.js           # Human vs. Model comparison
-│   │   └── i18n.js                     # Internationalization
-│   └── data/
-│       ├── leaderboard.json            # Ranking data
-│       └── gibench_standards.json      # Standard definitions
-```
-
-## Usage
-
-### View the Leaderboard
-
-Visit [https://roterdl.github.io/GIBench/](https://roterdl.github.io/GIBench/)
-
-## Tech Stack
-
-- **Frontend**: HTML5, CSS3, JavaScript (ES6 Modules)
-- **Data Format**: JSON
-
-## License
-
-This project is for research purposes.
+The [paper-v1 results and data dictionary](results/paper-v1/) preserve the original study independently of later additions. The [MIT license](LICENSE) covers code only.
 
 ## Citation
 
