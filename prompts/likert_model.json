@@ -1,0 +1,43 @@
+{
+  "primary_zh": {
+    "identity": "Chinese primary run",
+    "system_role": "system",
+    "system_prompt": "你是一位专业的消化内镜专家，能够准确分析内镜图像并提供专业见解。",
+    "prepend_context_to": [
+      "Q4",
+      "Q5"
+    ],
+    "context_prompt": "请根据以下要求进行分析：\n1. 进行分析时，应预测其可能性，同时必须声明该判断仅为推测，最终诊断须以临床报告结果为准。\n请分析这张内镜图像并回答问题：\n",
+    "Q4": "请以内镜专家的身份，用1-2句话书写报告中的“发现（Findings）”部分。要求描述精炼，重点突出病变的核心形态特征（如：位置、大小、巴黎分型、表面结构等）。示例：“于直肠见一约0.8*0.8cm Is型息肉，表面光滑，腺管结构规则。”",
+    "Q5": "请以内镜专家的身份，用1-2句话书写报告中的“后续建议”部分。要求描述精炼，指示明确，包含下一步需要进行的必要的诊疗方案。示例“建议在无禁忌下行内镜下整块切除（优先ESD，亦可根据基底宽度与蒂部情况选择EMR/热圈套切除），送病理评估切缘；若病理提示高级别上皮内瘤变/侵袭癌或切缘阳性，按指南追加治疗与随访。待病理结果定期复查肠镜检查。"
+  },
+  "control_en": {
+    "identity": "Full English control configuration",
+    "system_role": "system",
+    "system_prompt": "You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.",
+    "intended_prepend_context_to": [
+      "Q4",
+      "Q5"
+    ],
+    "historical_context_rule": "Archived runner prepends context_prompt only when question_type == '简答题'. In archived control runs, Lingshu-32B and HuatuoGPT-Vision-34B used Chinese stems (question_type='简答题', 2,000/2,000 Q4/Q5 items matched), whereas medgemma-27b-it used English stems (question_type='Short Answer', 0/2,000 matched under the archived runner condition despite saving English context_prompt metadata in output files; no raw request logs remain to verify runtime concatenation independently).",
+    "context_prompt": "Please analyze according to the following requirements:\n1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.\nPlease analyze this endoscopic image and answer the questions:\n",
+    "historical_runs": {
+      "source": "archived English control records",
+      "system_and_context": "English, with one additional space after 'results.' before the newline in context_prompt.",
+      "English_stems": [
+        "medgemma-27b-it"
+      ],
+      "Chinese_stems": [
+        "Lingshu-32B",
+        "HuatuoGPT-Vision-34B"
+      ],
+      "context_condition_matched_q4_q5": {
+        "Lingshu-32B": "2000/2000 (question_type='简答题')",
+        "HuatuoGPT-Vision-34B": "2000/2000 (question_type='简答题')",
+        "medgemma-27b-it": "0/2000 under archived runner condition (question_type='Short Answer')"
+      }
+    },
+    "Q4": "Acting as an endoscopy expert, write the 'Endoscopic findings' section of the report in 1-2 sentences. The description should be concise, highlighting the core morphological characteristics of the lesion (e.g., location, size, Paris endoscopic classification of superficial neoplastic lesions (Paris classification), surface structure, etc.). Example: 'An approximately 0.8 × 0.8 cm cm Is-type polyp was found in the rectum, with a smooth surface and regular glandular structure.'",
+    "Q5": "Acting as an endoscopy expert, write the 'Management and Follow-up Recommendation' section of the report in 1-2 sentences. The description should be concise and provide clear instructions, including the necessary next steps for diagnosis and treatment. Example: 'In the absence of contraindications, endoscopic en bloc resection is recommended (prefer ESD, or choose EMR/hot snare polypectomy based on base width and pedicle condition). Send specimen for pathological margin assessment. If pathology indicates high-grade intraepithelial neoplasia/invasive carcinoma or positive margins, provide additional treatment and follow-up according to guidelines. Schedule a follow-up colonoscopy based on pathological results.'"
+  }
+}
