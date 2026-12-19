@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import data from "../assets/data/leaderboard.json" with { type: "json" };
 import { readerStudy } from "../assets/js/human_vs_model.js";
+import { leaderboard } from "../assets/js/leaderboard.js";
 
 const questions = ["Q1", "Q2", "Q3", "Q4", "Q5"];
 
@@ -28,6 +29,34 @@ test("同一图集包含 15 个模型和按论文顺序排列的八行临床参�
       }
     }
   }
+});
+
+test("新增模型按人机图集实际参评题目排名，逐病种核对总体状态", () => {
+  const extra = data.records.filter(r => r.respondent === "qwen3.5-plus")
+    .map(r => ({ ...r, respondent: "Example" }));
+  const view = rows => readerStudy({ ...data, records: data.records.concat(rows) }, "zh");
+  assert.equal(view(extra.filter(r => r.image_set === "full")).records.length, 483);
+  assert.equal(view(extra).records.length, 504);
+  for (const row of extra) {
+    row.Q2 = { status: "not_evaluated" };
+    row.Q4 = data.records.find(r => r.respondent === "gpt-4o" &&
+      r.disease === row.disease && r.image_set === row.image_set).Q4;
+  }
+  const { records, marks } = view(extra);
+  for (const disease of new Set(records.map(r => r.disease))) {
+    for (const q of questions) {
+      const { entries } = leaderboard(records, "reader_study", disease, q);
+      const entry = entries.find(e => e.row.respondent === "Example");
+      assert.equal(entry.rank !== null, !["Q2", "Q5"].includes(q));
+      assert.equal(marks(entry.row, q), "");
+    }
+  }
+  const detail = extra.find(r => r.image_set === "reader_study" && r.disease !== "ALL");
+  assert.throws(() => view(extra.filter(r => r !== detail)));
+  detail.Q4 = { status: "not_evaluated" };
+  assert.throws(() => view(extra));
+  assert.throws(() => readerStudy({ ...data, records: data.records.filter(
+    r => r.respondent !== "qwen3.5-plus" || r.image_set !== "reader_study") }, "zh"));
 });
 
 test("拒绝缺失、重复、未知临床参照及错误分母", () => {

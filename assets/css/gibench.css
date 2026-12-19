@@ -25,7 +25,7 @@ button, select {
   font: inherit;
 }
 button:hover, select:hover { background: #e0f2ef; }
-[aria-pressed=true] { background: #006963; color: white; border-color: #006963; }
+button[aria-pressed=true] { background: #006963; color: white; border-color: #006963; }
 section { background: white; border: 1px solid #d6e1ea; border-radius: 12px; margin-top: 16px; }
 .filters, #notes { padding: 16px 20px; font-size: 14px; }
 label { font-weight: 600; max-width: 100%; }
@@ -51,6 +51,7 @@ footer a { margin-right: 18px; }
 @media (max-width: 700px) {
   header, .filters { gap: 8px; }
   header, nav, #scope, #overview { font-size: 14px; }
+  nav { align-items: stretch; }
   nav button { flex: 1; padding: 6px; }
   label, #summary { width: 100%; }
   .filters, #notes { padding: 12px; }
@@ -58,4 +59,8 @@ footer a { margin-right: 18px; }
   th:nth-child(2) { min-width: 36vw; max-width: 36vw; font-size: 13px; }
   thead th { padding-block: 0; }
   #scroll { max-height: 68vh; }
+}
+@media (max-width: 420px) {
+  td, th { padding-inline: 4px; font-size: 13px; }
+  th:nth-child(2) { min-width: 32vw; max-width: 32vw; }
 }

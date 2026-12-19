@@ -7,7 +7,13 @@ export function standings(rows, question, metric, ascending = false) {
     else if (row[question].status === "evaluated" && Number.isFinite(score)) ranked.push(entry);
     else missing.push(entry);
   }
-  const value = entry => entry.row[question][metric];
+  const value = entry => {
+    const score = entry.row[question];
+    if (metric !== "composite_mean") return score[metric];
+    // 每条有效作答有五个整数评分，先还原总分，消除两次平均的尾差。
+    const count = 5 * score.n_valid;
+    return Math.round(score.composite_mean * count) / count;
+  };
   ranked.sort((a, b) => (ascending ? 1 : -1) * (value(a) - value(b)));
   for (let i = 0; i < ranked.length;) {
     let end = i + 1;
@@ -28,6 +34,7 @@ export function leaderboard(records, set, disease, question, sort, ascending) {
       "dim3_mean", "dim4_mean", "dim5_mean"];
   }
   const metric = sort ?? metrics[0];
-  return { metrics, metric, images: rows[0].Q1.n_images,
+  const images = rows.find(row => row[question].status === "evaluated")[question].n_images;
+  return { metrics, metric, images,
     entries: standings(rows, question, metric, ascending) };
 }

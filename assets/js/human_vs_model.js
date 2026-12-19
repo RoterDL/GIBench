@@ -7,6 +7,13 @@ export function readerStudy(data, lang) {
   const records = data.records.filter(row => row.image_set === "reader_study");
   const models = records.filter(row => row.disease === "ALL" && row.respondent_type === "model");
   const roster = new Map(models.map(row => [row.respondent, "model"]));
+  const totals = new Map(models.map(row => [row.respondent, row]));
+  const diseases = new Set(data.records.filter(r => r.image_set === "full").map(r => r.disease));
+  // 人机图集是交集的固定子集。只增加全量成绩时，原人机名单仍可使用。
+  const intersection = data.records.filter(r => r.image_set === "intersection" && r.disease === "ALL");
+  if (intersection.some(row => totals.get(row.respondent)?.source !== row.source)) {
+    throw new Error("Missing reader study model");
+  }
   for (const name of references) roster.set(name, name.endsWith("-Mean") ? "group_mean" : "reader");
 
   const sets = new Map();
@@ -14,20 +21,22 @@ export function readerStudy(data, lang) {
     const { disease, respondent, respondent_type } = row;
     if (!sets.has(disease)) sets.set(disease, new Set());
     const seen = sets.get(disease);
-    if (seen.has(respondent) || roster.get(respondent) !== respondent_type ||
+    const total = totals.get(respondent);
+    if (!diseases.has(disease) || seen.has(respondent) || roster.get(respondent) !== respondent_type ||
+        (total && total.source !== row.source) ||
         (respondent_type === "group_mean" && row.n_readers !== 3)) {
       throw new Error("Invalid reader study roster");
     }
     seen.add(respondent);
     for (const q of ["Q1", "Q2", "Q3", "Q4", "Q5"]) {
-      const missing = row.source === "additional" && (q === "Q4" || q === "Q5");
+      const missing = total?.source === "additional" && total[q].status === "not_evaluated";
       if (missing ? row[q].status !== "not_evaluated" :
           row[q].status !== "evaluated" || row[q].n_images !== (disease === "ALL" ? 60 : 3)) {
         throw new Error("Invalid reader study denominator");
       }
     }
   }
-  if (sets.size !== 21 || roster.size !== 23 || [...sets.values()].some(set => set.size !== roster.size)) {
+  if (sets.size !== 21 || [...sets.values()].some(set => set.size !== roster.size)) {
     throw new Error("Incomplete reader study");
   }
   records.sort((a, b) => references.indexOf(a.respondent) - references.indexOf(b.respondent));

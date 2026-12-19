@@ -127,7 +127,7 @@ function render() {
 }
 
 async function changeView() {
-  get("scroll").scrollLeft = 0;
+  get("scroll").scrollTo(0, 0);
   try {
     if (set === "reader_study" && !readerStudy) {
       table.replaceChildren();
