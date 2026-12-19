@@ -59,6 +59,9 @@ Unresolved rows yield `complete=False`, separate `missing` and `pending` key lis
 and null scores. Otherwise the output includes outcome counts, a sparse confusion
 matrix (reference rows, prediction or failure columns, absent cells mean zero),
 and support, TP, FP, FN and F1 for observed classes. Accuracy uses all rows.
+For both Q1 and Q3, a predicted class with no reference cases retains its
+false positives and confusion counts. Its F1 is `"NA"` and it contributes
+to neither Macro-F1 nor its confidence interval.
 Macro-F1 averages only classes with positive support (3 for Q1 and 20 for Q3
 on the full set). The example script gives Q3 accuracy 1/3 and Macro-F1 1/3.
 

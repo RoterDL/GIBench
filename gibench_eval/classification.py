@@ -4,6 +4,8 @@ import re
 from collections import Counter, defaultdict
 from statistics import mean
 
+from ._response import response_status
+
 
 SITES = {"A": "食管", "B": "胃", "C": "十二指肠", "D": "结直肠"}
 DIAGNOSES = {
@@ -63,22 +65,15 @@ def _parse_option(text, options):
 
 
 def _score(text, options, prefix, truth, status):
+    status = response_status(text, status)
     option = None
     if status == "valid":
-        if not isinstance(text, str):
-            raise ValueError("Supply response text or an explicit status")
-        if not re.sub(r"\\[nrt]", "", text).strip():
-            status = "technical_failure"
-        else:
-            option = _parse_option(text, options)
-    if status == "valid":
+        option = _parse_option(text, options)
         outcome = "valid_answer" if option else "format_violation"
-    elif status in ("provider_rejection", "technical_failure", "text_refusal"):
-        outcome = "no_valid_answer"
     elif status in ("pending", "missing"):
         outcome = None
     else:
-        raise ValueError(f"Unknown status: {status}")
+        outcome = "no_valid_answer"
     return {"reference": prefix + truth, "prediction": prefix + option if option else None,
             "status": status, "outcome": outcome, "correct": option == truth if outcome else None}
 
@@ -122,7 +117,7 @@ def summarize_classification(rows, *, diseases=None):
     for key in sorted(support.keys() | predicted.keys()):
         n, p, tp = support[key], predicted[key], hits[key]
         per_class[key] = {"support": n, "tp": tp, "fp": p - tp, "fn": n - tp,
-                          "f1": 2 * tp / (n + p)}
+                          "f1": 2 * tp / (n + p) if n else "NA"}
     interval = _interval(rows, diseases, sorted(support)) if diseases is not None else None
     return {"complete": True, "counts": dict(counts), "confusion": dict(confusion),
             "per_class": per_class, "accuracy": hits.total() / len(rows),

@@ -42,6 +42,17 @@ def test_invalid_inputs_and_empty_response():
         score_q1("A", site="A", status="typo")
 
 
+@pytest.mark.parametrize("prefix", ["", "A:"])
+def test_prediction_without_reference_has_no_f1(prefix):
+    rows = {i: score_q3(text, site="A", diagnosis="A") if prefix else score_q1(text, site="A")
+            for i, text in enumerate(["C", "A"])}
+    result = summarize_classification(rows)
+    assert result["per_class"][prefix + "C"] == {
+        "support": 0, "tp": 0, "fp": 1, "fn": 0, "f1": "NA"}
+    assert result["confusion"][prefix + "A"][prefix + "C"] == 1
+    assert result["macro_f1"] == 2 / 3
+
+
 def test_unknown_model_counts_all_finalized_answers():
     rows = {str(i): score_q1(text, site="A") for i, text in enumerate(["A", "C", "A 或 B"])}
     for status in ("technical_failure", "provider_rejection", "text_refusal"):
