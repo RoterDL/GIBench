@@ -1,350 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-    <title>GIBench 模型榜 | Endoscopy VQA Benchmark</title>
-    <link
-      rel="stylesheet"
-      href="assets/css/gibench.css"
-    />
-  </head>
-  <body>
-    <div class="page">
-      <header class="hero">
-        <div class="hero-main">
-          <div class="hero-kicker">Endoscopy VQA</div>
-          <h1 id="hero-title">GIBench 模型榜</h1>
-          <div class="hero-badges">
-            <a class="hero-badge" href="https://arxiv.org/abs/2601.08183" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M2 1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H2Zm6.5 3.5v5.793l1.146-1.147a.5.5 0 0 1 .708.708l-2 2a.5.5 0 0 1-.708 0l-2-2a.5.5 0 0 1 .708-.708L7.5 10.293V4.5a.5.5 0 0 1 1 0Z"/></svg>
-              Paper
-            </a>
-            <a class="hero-badge" href="https://github.com/roterdl/GIBench" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-              GitHub
-            </a>
-          </div>
-          <p data-lang-visible="zh">如需获取完整 GI-Bench 数据集，请联系论文通信作者。</p>
-          <p data-lang-visible="en">To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.</p>
-          <div class="tags hero-tags">
-            <div class="lang-block" data-lang-visible="zh">
-              <span class="tag">Q1 解剖定位</span>
-              <span class="tag">Q2 病变定位</span>
-              <span class="tag">Q3 诊断</span>
-              <span class="tag">Q4 看图说话</span>
-              <span class="tag">Q5 后续建议</span>
-            </div>
-            <div class="lang-block" data-lang-visible="en">
-              <span class="tag">Q1 ANATOMICAL</span>
-              <span class="tag">Q2 LOCALIZATION</span>
-              <span class="tag">Q3 DIAGNOSIS</span>
-              <span class="tag">Q4 FINDINGS</span>
-              <span class="tag">Q5 RECOMMENDATION</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-card">
-            <div class="stat-label" id="stat-disease-label">病变类型</div>
-            <div class="stat-value">
-              <span id="stat-disease-value">20</span>
-            </div>
-            <div class="stat-sub" id="stat-disease-sub">食管 / 胃 / 结直肠</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label" id="stat-image-label">图像与题目</div>
-            <div class="stat-value">
-              <span id="stat-image-value">947</span>
-            </div>
-            <div class="stat-sub" id="stat-image-sub">20类病变，Q1-Q5 评估</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label" id="stat-eval-label">Likert评估主体</div>
-            <div class="stat-value">
-              <span id="stat-eval-value">1</span>
-            </div>
-            <div class="stat-sub" id="stat-eval-sub">LLM 裁判</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label" id="stat-model-label">参与者数量</div>
-            <div class="stat-value">
-              <span id="stat-model-value">21</span>
-            </div>
-            <div class="stat-sub" id="stat-model-sub">15 模型 + 6 医师</div>
-          </div>
-        </div>
-      </header>
-
-      <div class="header-row">
-        <div
-          class="tabs"
-          role="tablist"
-          aria-label="视图切换"
-        >
-          <button
-            type="button"
-            class="tab-button is-active"
-            data-tab="human"
-          >
-            <span id="tab-label-human">初级临床医生与模型性能对比</span>
-          </button>
-        </div>
-        <div class="lang-toggle" id="lang-toggle">
-          <button type="button" class="lang-btn" data-lang="zh">中文</button>
-          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
-        </div>
-        <div
-          id="load-status"
-          class="load-status"
-        >
-          等待加载数据…
-        </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GI-Bench · Model leaderboard</title>
+  <link rel="stylesheet" href="assets/css/gibench.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <header>
+    <strong>GI-Bench</strong>
+    <a href="https://arxiv.org/abs/2601.08183" id="paper">Paper</a>
+    <a href="https://github.com/roterdl/GIBench">GitHub</a>
+    <button id="language">中文</button>
+  </header>
+  <main>
+    <h1 id="title">Endoscopy model leaderboard</h1>
+    <p id="overview">1,000 images across 20 diseases · 12 study models and 3 additional models</p>
+    <nav>
+      <button value="full" aria-pressed="true">Full set · 1,000</button>
+      <button value="intersection">Intersection · 947</button>
+      <button value="reader_study">Reader study · 60</button>
+    </nav>
+    <p id="scope"></p>
+    <section>
+      <div class="filters">
+        <label><span id="task">Task</span><select id="question"></select></label>
+        <label><span id="category">Disease</span><select id="disease"></select></label>
+        <strong id="summary" role="status">Loading…</strong>
       </div>
-
-      <main class="surface-main">
-        <!-- 模型榜视图 -->
-        <section
-          id="tab-model"
-          class="tab-panel"
-          aria-label="模型榜视图"
-        >
-          <div class="controls">
-            <div class="controls-group">
-              <span class="label" id="label-tasks">任务</span>
-              <button
-                class="pill-toggle is-active"
-                type="button"
-                disabled
-              >
-                <span id="task-pill-q1">Q1 解剖定位</span>
-              </button>
-              <button
-                class="pill-toggle is-active"
-                type="button"
-                disabled
-              >
-                <span id="task-pill-q2">Q2 病变定位</span>
-              </button>
-              <button
-                class="pill-toggle is-active"
-                type="button"
-                disabled
-              >
-                <span id="task-pill-q3">Q3 诊断</span>
-              </button>
-            </div>
-          </div>
-
-          <section class="card card--paired">
-            <div class="paired-grid">
-              <div class="card-pane">
-                <div class="card-header">
-                  <div class="card-title" id="card-title-ranking">模型整体排名</div>
-                  <div class="card-subtitle" id="card-subtitle-ranking">
-                    具体加权方式请参考论文和文档。
-                  </div>
-                </div>
-                <div class="table-wrapper">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>#</th>
-                        <th id="table-col-model">模型</th>
-                        <th data-sort="q1" class="th-sortable is-sorted">Q1 Macro-F1</th>
-                        <th data-sort="q2" class="th-sortable">Q2 mIoU</th>
-                        <th data-sort="q3" class="th-sortable">Q3 Macro-F1</th>
-                      </tr>
-                    </thead>
-                    <tbody id="leaderboard-body"></tbody>
-                  </table>
-                </div>
-              </div>
-              <div class="card-pane card-pane--summary">
-                <div class="card-header">
-                  <div class="card-title" id="card-title-summary">当前模型概览</div>
-                  <div
-                    id="model-summary-name"
-                    class="card-subtitle"
-                  >
-                    尚未选择模型。
-                  </div>
-                </div>
-                <div
-                  id="model-summary-metrics"
-                  class="model-summary-metrics"
-                ></div>
-              </div>
-            </div>
-          </section>
-
-          <section class="card card--detail">
-            <div class="card-header">
-              <div class="card-title" id="card-title-detail">按病变 / 区域细节</div>
-              <div class="card-subtitle" id="card-subtitle-detail">
-                选择子任务与病变，对比所有模型在对应指标下的表现。
-              </div>
-            </div>
-            <div class="subtabs">
-              <button
-                type="button"
-                class="subtab-btn is-active"
-                data-subtab="q1"
-              >
-                <span id="subtab-q1">Q1 按病变</span>
-              </button>
-              <button
-                type="button"
-                class="subtab-btn"
-                data-subtab="q2"
-              >
-                <span id="subtab-q2">Q2 按病变</span>
-              </button>
-              <button
-                type="button"
-                class="subtab-btn"
-                data-subtab="q3"
-              >
-                <span id="subtab-q3">Q3 按区域</span>
-              </button>
-            </div>
-            <div class="detail-controls">
-              <span class="label" id="label-disease-select">病变选择</span>
-              <span class="select-wrap">
-                <select
-                  id="detail-select"
-                  class="select"
-                ></select>
-              </span>
-              <span
-                id="detail-selected-tip"
-                class="detail-selected-tip"
-              ></span>
-            </div>
-            <div
-              id="detail-chart"
-              class="bar-chart"
-            ></div>
-          </section>
-        </section>
-
-        <!-- 人机对比视图 -->
-        <section
-          id="tab-human"
-          class="tab-panel is-active"
-          aria-label="人机对比视图"
-        >
-          <div class="controls">
-            <div class="controls-group">
-              <span class="label" id="label-note">说明：</span>
-              <span class="controls-note" id="note-human-main">
-                仅展示总体层面的人机差异，可在论文/补充材料中查看更细粒度分析。
-              </span>
-            </div>
-          </div>
-
-          <section class="card card--paired">
-            <div class="paired-grid">
-              <div class="card-pane">
-                <div class="card-header">
-                  <div class="card-title" id="card-title-human-ranking">人机对比整体排名</div>
-                  <div class="card-subtitle" id="card-subtitle-human-ranking">
-                    具体加权方式请参考论文和文档。
-                  </div>
-                </div>
-                <!-- 分组图例 -->
-                <div id="human-category-legend" class="category-legend"></div>
-                <div class="table-wrapper">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>#</th>
-                        <th id="table-col-participant-human">参与者</th>
-                        <th id="table-col-q1" data-sort="q1" class="th-sortable is-sorted">Q1<br>解剖定位</th>
-                        <th id="table-col-q2" data-sort="q2" class="th-sortable">Q2<br>病变定位</th>
-                        <th id="table-col-q3" data-sort="q3" class="th-sortable">Q3<br>诊断</th>
-                        <th id="table-col-q4" data-sort="q4" class="th-sortable">Q4<br>看图说话</th>
-                        <th id="table-col-q5" data-sort="q5" class="th-sortable">Q5<br>后续建议</th>
-                      </tr>
-                    </thead>
-                    <tbody id="human-leaderboard-body"></tbody>
-                  </table>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <section class="card card--detail">
-            <div class="card-header">
-              <div>
-                <div class="card-title" id="card-title-human-detail">人机对比按病变 / 题型细分</div>
-                <div class="card-subtitle" id="card-subtitle-human-detail">
-                  选择题型与病变，横向查看参与者（医生/模型）的表现差异。
-                </div>
-              </div>
-            </div>
-            <div class="subtabs">
-              <button
-                type="button"
-                class="hvm-subtab-btn is-active"
-                data-subtab="q1"
-              >
-                <span id="human-subtab-q1">Q1 按病变</span>
-              </button>
-              <button
-                type="button"
-                class="hvm-subtab-btn"
-                data-subtab="q2"
-              >
-                <span id="human-subtab-q2">Q2 按病变</span>
-              </button>
-              <button
-                type="button"
-                class="hvm-subtab-btn"
-                data-subtab="q3"
-              >
-                <span id="human-subtab-q3">Q3 按病变</span>
-              </button>
-              <button
-                type="button"
-                class="hvm-subtab-btn"
-                data-subtab="q4"
-              >
-                <span id="human-subtab-q4">Q4 看图说话</span>
-              </button>
-              <button
-                type="button"
-                class="hvm-subtab-btn"
-                data-subtab="q5"
-              >
-                <span id="human-subtab-q5">Q5 后续建议</span>
-              </button>
-            </div>
-            <div class="detail-controls">
-              <span class="label" id="label-human-disease-select">病变选择</span>
-              <span class="select-wrap">
-                <select
-                  id="human-detail-select"
-                  class="select"
-                ></select>
-              </span>
-            </div>
-            <div
-              id="human-detail-chart"
-              class="bar-chart"
-            ></div>
-          </section>
-        </section>
-      </main>
-
-    </div>
-
-    <script
-      type="module"
-      src="assets/js/app.js"
-    ></script>
-  </body>
+      <div id="scroll" tabindex="0"><table></table></div>
+      <div id="notes"></div>
+    </section>
+    <footer>
+      <a id="guide" href="PAPER.md">Offline evaluation</a>
+      <a id="results" href="results/paper-v1/README.md">paper-v1 results</a>
+      <p id="updates"></p>
+      <p id="access">To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.</p>
+    </footer>
+  </main>
+</body>
 </html>

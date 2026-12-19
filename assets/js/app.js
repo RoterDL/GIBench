@@ -1,329 +1,176 @@
-import { initHumanVsModel } from "./human_vs_model.js";
-import { initI18n, t, setStandards, getLang, onLanguageChange } from "./i18n.js";
+import { leaderboard } from "./leaderboard.js";
+import { diseases, labels } from "./i18n.js";
 
-function initTabs() {
-  const buttons = document.querySelectorAll(".tab-button");
-  const panels = document.querySelectorAll(".tab-panel");
-  buttons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const tab = btn.getAttribute("data-tab");
-      buttons.forEach((b) => b.classList.remove("is-active"));
-      panels.forEach((p) => p.classList.remove("is-active"));
-      btn.classList.add("is-active");
-      const target = document.getElementById(`tab-${tab}`);
-      if (target) target.classList.add("is-active");
-    });
-  });
+const get = id => document.getElementById(id);
+const question = get("question"), disease = get("disease");
+const table = document.querySelector("table");
+const sets = document.querySelectorAll("nav button");
+let lang = "en", set = "full", sort, ascending = false;
+let data, readerStudy;
+const tr = (en, zh) => lang === "zh" ? zh : en;
+const t = key => tr(...labels[key]);
+
+function translate() {
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  document.title = "GI-Bench · " + t("title");
+  for (const key of Object.keys(labels)) {
+    if (get(key)) get(key).textContent = t(key);
+  }
+  get("guide").href = lang === "zh" ? "PAPER_CN.md" : "PAPER.md";
+  for (const button of sets) button.textContent = t(button.value);
+  for (const option of question.options) option.text = option.value + " · " + t(option.value);
+  for (const option of disease.options) {
+    const name = option.value;
+    option.text = name === "ALL" ? t(name) : tr(name.slice(0, 2) + ". " + diseases[Number(name.slice(0, 2)) - 1], name);
+  }
+  const models = data.records.filter(r => r.image_set === "full" && r.disease === "ALL");
+  const extra = models.filter(r => r.source === "additional").length;
+  const study = models.length - extra;
+  get("overview").textContent = tr(
+    `1,000 images across 20 diseases · ${study} study models and ${extra} additional models`,
+    `1,000 张图像，20 个病种 · ${study} 个研究模型与 ${extra} 个扩展模型`);
 }
 
-function setHeroStatValue(id, value, refKey) {
-  const el = document.getElementById(id);
-  if (!el) return;
-  const valid = value !== undefined && value !== null && !(typeof value === "number" && Number.isNaN(value));
-  if (valid) {
-    el.textContent = value;
-    el.removeAttribute("title");
-  } else {
-    el.textContent = "N/A";
-    if (refKey) {
-      el.title = `请在 assets/data/gibench_standards.json 填写 ${refKey}`;
+function cell(parent, tag, text) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  parent.append(element);
+  return element;
+}
+
+function format(key, value) {
+  if (!Number.isFinite(value) || key.startsWith("n_")) return String(value);
+  if (key.endsWith("_mean") || key.endsWith("_sd")) return value.toFixed(3);
+  return (100 * value).toFixed(2) + "%";
+}
+
+function draw(board, study) {
+  const { entries, metrics, metric } = board;
+  const q = question.value;
+  const head = table.createTHead().insertRow();
+  cell(head, "th", tr("Rank", "名次"));
+  cell(head, "th", tr("Model", "模型"));
+  for (const key of metrics) {
+    const th = cell(head, "th", "");
+    const active = key === metric;
+    if (active) th.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+    const button = cell(th, "button", t(key) + (active ? ascending ? " ↑" : " ↓" : " ↕"));
+    button.onclick = () => {
+      ascending = active && !ascending;
+      sort = key;
+      render();
+      table.querySelector("[aria-sort] button").focus({ preventScroll: true });
+    };
+  }
+  const body = table.createTBody();
+  let clinical = false;
+  for (const { row, rank } of entries) {
+    const line = body.insertRow();
+    if (!clinical && row.respondent_type !== "model") {
+      clinical = true;
+      line.className = "reference";
+    }
+    cell(line, "td", rank ?? "");
+    const name = cell(line, "th", study ? study.label(row) : row.respondent);
+    name.scope = "row";
+    if (clinical) cell(name, "small", tr("Clinical reference", "临床参照"));
+    else if (row.source === "additional") cell(name, "small", tr("Additional", "扩展模型"));
+    const scores = row[q];
+    if (scores.status === "not_evaluated") {
+      cell(line, "td", tr("Not evaluated", "未评测")).colSpan = metrics.length;
+      continue;
+    }
+    for (const key of metrics) {
+      const td = cell(line, "td", format(key, scores[key]));
+      if (key === metric) td.className = "selected";
+      if (key === metrics[0] && study) cell(td, "sup", study.marks(row, q));
+      if (key.endsWith("_mean")) {
+        const sd = key.replace("_mean", "_sd");
+        cell(td, "small", "SD " + format(sd, scores[sd]));
+      }
     }
   }
 }
 
-function updateHeroStats(standards = {}) {
-  const diseaseCategories = standards.disease_categories || {};
-  const diseaseCount = Object.values(diseaseCategories).reduce((sum, diseases) => {
-    return sum + Object.keys(diseases || {}).length;
-  }, 0);
-  setHeroStatValue("stat-disease-value", diseaseCount || null, "disease_categories");
-
-  const modelCategories = standards.model_categories || {};
-  const modelSet = new Set();
-  Object.values(modelCategories).forEach((list) => {
-    (list || []).forEach((name) => modelSet.add(name));
-  });
-  // 计算医师数量（排除平均值行）
-  const physicianMap = standards.physician_names_en || standards.physician_en_to_cn || {};
-  const physicianCount = Object.keys(physicianMap).filter(
-    (name) => !name.includes("(平均)") && !name.includes("(Avg)")
-  ).length;
-  // 参与者总数 = 模型数量 + 医师数量
-  const totalParticipants = (modelSet.size || 0) + physicianCount;
-  setHeroStatValue("stat-model-value", totalParticipants || null, "model_categories + physicians");
-  // 动态更新参与者子标题
-  const subEl = document.getElementById("stat-model-sub");
-  if (subEl) {
-    const lang = getLang();
-    subEl.textContent = lang === "zh"
-      ? `${modelSet.size} 模型 + ${physicianCount} 医师`
-      : `${modelSet.size} Models + ${physicianCount} Physicians`;
+function render() {
+  for (const button of sets) button.setAttribute("aria-pressed", button.value === set);
+  table.replaceChildren();
+  get("notes").replaceChildren();
+  get("scope").textContent = {
+    full: tr("Primary analysis · 50 images per disease.", "主分析 · 每个病种 50 张图像。"),
+    intersection: tr(
+      "The fixed intersection excludes only images with explicit API errors on any task for the 12 study models. Empty responses and text refusals may remain.",
+      "固定交集仅排除 12 个研究模型在任一题出现显式 API 错误的图像，仍可能包含空回复或文字拒答。"),
+    reader_study: tr("Same 60 images for models and six readers · 3 per disease.", "模型和 6 名对照医师使用同一批 60 张图像，每病种 3 张。")
+  }[set];
+  const q = question.value;
+  const study = set === "reader_study" ? readerStudy(data, lang) : null;
+  const board = leaderboard(study?.records ?? data.records, set, disease.value, q, sort, ascending);
+  const count = board.entries.filter(e => e.rank !== null).length;
+  const n = board.images.toLocaleString("en-US");
+  get("summary").textContent = tr(`${n} images · ${count} models ranked`, `${n} 张图像 · ${count} 个模型参与排名`);
+  draw(board, study);
+  let explanation = tr("Accuracy counts invalid answers as errors. Macro-F1 averages classes with reference cases.",
+    "准确率将无效作答计错。Macro-F1 对有参考病例的类别取平均。");
+  if (q === "Q3" && disease.value !== "ALL") explanation = tr("Diagnostic accuracy here is recall for this disease.", "该病种的诊断准确率即该类别召回率。");
+  if (q === "Q2") explanation = tr(
+    "Models use the first parsable box. Overall mIoU and recall use all images, scoring missing boxes as zero. Conditional mIoU includes all parsable boxes, even with zero overlap.",
+    "模型取首个可解析框。全量 mIoU 和召回率以所选全部图像为分母，无框计零。条件 mIoU 包括所有可解析框，即使重叠为零。");
+  if (q === "Q4" || q === "Q5") explanation = tr(
+    "Valid answer rate uses all images. Means and SD use valid answers only. Each composite averages five ratings from 1 to 5.",
+    "有效作答率以全部图像为分母。均分和标准差（SD）仅统计有效作答。每条综合分取五维评分（1–5 分）的均值。");
+  for (const note of [explanation, ...(study?.notes ?? []), tr(
+    "Sort by a column to rank unrounded values. Ties share the average rank. NA = not applicable. NE = not estimable.",
+    "点击表头按未舍入值排序，并列取平均名次。NA 表示不适用，NE 表示无法估计。")]) {
+    cell(get("notes"), "p", note);
   }
-
-  // 评估主体固定为 1 LLM
-  setHeroStatValue("stat-eval-value", "1");
-
-  const datasetOverview = standards.dataset_overview || {};
-  setHeroStatValue("stat-image-value", datasetOverview.image_question_count, "dataset_overview.image_question_count");
 }
 
-async function loadData() {
-  const statusEl = document.getElementById("load-status");
-  if (statusEl) {
-    statusEl.textContent = t("load.loading");
-  }
+async function changeView() {
+  get("scroll").scrollLeft = 0;
   try {
-    const resp = await fetch("./assets/data/leaderboard.json", {
-      cache: "no-cache",
-    });
-    if (!resp.ok) {
-      throw new Error(`HTTP ${resp.status}`);
+    if (set === "reader_study" && !readerStudy) {
+      table.replaceChildren();
+      get("notes").replaceChildren();
+      get("scope").textContent = "";
+      get("summary").textContent = tr("Loading…", "加载中…");
+      for (const button of sets) button.setAttribute("aria-pressed", button.value === set);
+      readerStudy = (await import("./human_vs_model.js")).readerStudy;
+      if (set !== "reader_study") return;
     }
-    const data = await resp.json();
-    let standards = data.standards || {};
-    if (!standards.dataset_overview) {
-      try {
-        const stdResp = await fetch("./assets/data/gibench_standards.json", { cache: "no-cache" });
-        if (stdResp.ok) {
-          const stdData = await stdResp.json();
-          standards = { ...stdData, ...standards };
-        }
-      } catch (e) {
-        console.warn("fallback standards fetch failed", e);
-      }
+    render();
+  } catch (error) {
+    if (set === "reader_study") {
+      table.replaceChildren();
+      get("summary").textContent = tr("Reader study unavailable", "人机对比暂不可用");
     }
-    if (statusEl) {
-      statusEl.textContent = t("load.success");
-    }
-    setStandards(standards);
-    updateHeroStats(standards);
-    onLanguageChange(() => updateHeroStats(standards));
-    const humanVsModelData = adaptHumanVsModel(data.human_vs_model || {}, standards);
-    initHumanVsModel(humanVsModelData, { getLang, onLanguageChange, t, standards });
-  } catch (err) {
-    console.error("加载 leaderboard.json 失败：", err);
-    if (statusEl) {
-      statusEl.textContent = t("load.error");
-      statusEl.classList.add("status-error");
-    }
+    console.error(error);
   }
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  initTabs();
-  initI18n();
-  const statusEl = document.getElementById("load-status");
-  if (statusEl) {
-    statusEl.textContent = t("load.waiting");
-  }
-  loadData();
-});
-
-function adaptHumanVsModel(raw = {}, standards = {}) {
-  const num = (v) => (typeof v === "number" && !Number.isNaN(v) ? v : null);
-  const setMap = (map, disease, name, value) => {
-    if (!disease || value == null) return;
-    if (!map[disease]) map[disease] = {};
-    map[disease][name] = value;
+try {
+  const response = await fetch("./assets/data/leaderboard.json");
+  data = await response.json();
+  for (const q of ["Q1", "Q2", "Q3", "Q4", "Q5"]) question.add(new Option(q, q));
+  for (const d of new Set(data.records.map(row => row.disease))) disease.add(new Option(d, d));
+  disease.value = "ALL";
+  translate();
+  render();
+  for (const button of sets) button.onclick = () => {
+    set = button.value;
+    changeView();
   };
-  const avg = (arr) => {
-    const vals = (arr || []).filter((v) => typeof v === "number" && !Number.isNaN(v));
-    if (!vals.length) return null;
-    return vals.reduce((a, b) => a + b, 0) / vals.length;
+  disease.onchange = question.onchange = () => {
+    sort = undefined;
+    ascending = false;
+    changeView();
   };
-
-  const diseasesByRegion = {
-    esophagus: Object.keys(standards?.disease_categories?.Esophagus || {}),
-    stomach: Object.keys(standards?.disease_categories?.Stomach || {}),
-    colo: Object.keys(standards?.disease_categories?.Colorectum || {}),
+  get("language").onclick = () => {
+    lang = tr("zh", "en");
+    translate();
+    changeView();
   };
-
-  const macroAvg = {};
-  const anatomicalMap = {};
-  const diagnosisMap = {};
-  const participantsQ2 = {};
-
-  const ensureMacro = (name) => {
-    if (!macroAvg[name]) macroAvg[name] = {};
-    return macroAvg[name];
-  };
-
-  Object.entries(raw.q1_anatomical_robustness?.models || {}).forEach(([name, info]) => {
-    const entry = ensureMacro(name);
-    const q1 = num(info?.overall?.f1_mean);
-    if (q1 != null) entry.anatomical = q1;
-    (info?.per_disease || []).forEach((d) => {
-      const val = num(d.f1_score);
-      const std = num(d.f1_std_error ?? d.std_error);
-      if (val != null) {
-        setMap(anatomicalMap, d.disease_cn || d.disease || d.disease_en, name, { value: val, std });
-      }
-    });
-  });
-
-  Object.entries(raw.q1_anatomical_robustness?.physicians || {}).forEach(([name, info]) => {
-    const entry = ensureMacro(name);
-    const q1 =
-      num(info?.macro_avg_f1?.["解剖定位"]) ??
-      num(info?.macro_avg_f1?.anatomical) ??
-      num(info?.macro_avg_f1?.overall);
-    if (q1 != null) entry.anatomical = q1;
-    const stdMap = info?.per_disease_std_error || {};
-    Object.entries(info?.per_disease_f1 || {}).forEach(([disease, score]) => {
-      const val = num(score);
-      const stdVal = num(stdMap[disease]);
-      if (val != null) setMap(anatomicalMap, disease, name, { value: val, std: stdVal });
-    });
-  });
-
-  Object.entries(raw.q3_diagnosis_regional_robustness?.models || {}).forEach(([name, info]) => {
-    const entry = ensureMacro(name);
-    const q3 = num(info?.overall?.f1_mean);
-    if (q3 != null) entry.diagnosis = q3;
-    (info?.regions || []).forEach((region) => {
-      const diseaseList = diseasesByRegion[region.region_key] || [];
-      (region?.per_disease || []).forEach((rec, idx) => {
-        const diseaseName = diseaseList[idx] || rec.disease_cn || rec.disease_type || rec.disease_en;
-        const val = num(rec.f1_score);
-        const std = num(rec.f1_std_error ?? region?.f1_std_error);
-        if (val != null) setMap(diagnosisMap, diseaseName, name, { value: val, std });
-      });
-    });
-  });
-
-  Object.entries(raw.q3_diagnosis_regional_robustness?.physicians || {}).forEach(([name, info]) => {
-    const entry = ensureMacro(name);
-    const q3 =
-      num(info?.macro_avg_f1?.["诊断"]) ??
-      num(info?.macro_avg_f1?.diagnosis) ??
-      num(info?.macro_avg_f1?.overall);
-    if (q3 != null) entry.diagnosis = q3;
-    const stdMap = info?.per_disease_std_error || {};
-    Object.entries(info?.per_disease_f1 || {}).forEach(([disease, score]) => {
-      const val = num(score);
-      const stdVal = num(stdMap[disease]);
-      if (val != null) setMap(diagnosisMap, disease, name, { value: val, std: stdVal });
-    });
-  });
-
-  Object.entries(raw.q2_spatial_localization?.models || {}).forEach(([name, info]) => {
-    const participant = {
-      type: info?.type || "AI模型",
-      metrics: {
-        overall: { mean_iou: num(info?.overall?.miou ?? info?.overall?.mean_iou ?? info?.overall?.meanIoU) },
-        by_disease: {},
-      },
-    };
-    (info?.per_disease || []).forEach((d) => {
-      const diseaseName = d.disease_cn || d.disease_type || d.disease_en || d.disease;
-      participant.metrics.by_disease[diseaseName] = {
-        mean_iou: num(d.overall_avg_iou ?? d.mean_iou ?? d.miou),
-        std: num(d.mean_iou_std_error ?? d.overall_avg_iou_std_error ?? d.std_error ?? d.miou_std_error),
-      };
-    });
-    participantsQ2[name] = participant;
-  });
-
-  Object.entries(raw.q2_spatial_localization?.physicians || {}).forEach(([name, info]) => {
-    const participant = {
-      type: info?.type || "人类专家",
-      metrics: {
-        overall: { mean_iou: num(info?.overall?.mean_iou ?? info?.overall?.miou ?? info?.overall?.meanIoU) },
-        by_disease: {},
-      },
-    };
-    Object.entries(info?.by_disease || {}).forEach(([disease, metrics]) => {
-      participant.metrics.by_disease[disease] = {
-        mean_iou: num(metrics?.mean_iou ?? metrics?.miou ?? metrics?.overall_avg_iou),
-        std: num(
-          metrics?.mean_iou_std_error ??
-            metrics?.std_error ??
-            metrics?.miou_std_error ??
-            metrics?.overall_avg_iou_std_error,
-        ),
-      };
-    });
-    participantsQ2[name] = participant;
-  });
-
-  function collectLikert(rawBlock, diseaseMap) {
-    const agg = new Map();
-    (rawBlock?.diseases || []).forEach((disease) => {
-      const diseaseName = disease?.disease_cn || disease?.disease_en || disease?.disease;
-      (disease?.participants || []).forEach((p) => {
-        const name = p?.name;
-        if (!name) return;
-        const dims = p.dimensions || {};
-        const dimMeans = [];
-        const dimStds = [];
-        const bucket = agg.get(name) || {
-          totalMean: [],
-          totalStd: [],
-          dim: {
-            dimension1: [],
-            dimension2: [],
-            dimension3: [],
-            dimension4: [],
-            dimension5: [],
-          },
-        };
-        Object.values(dims).forEach((dim) => {
-          const m = num(dim?.mean);
-          const s = num(dim?.std);
-          if (m != null) {
-            dimMeans.push(m);
-            const key = `dimension${dim?.order || 1}`;
-            if (bucket.dim[key]) bucket.dim[key].push(m);
-          }
-          if (s != null) {
-            dimStds.push(s);
-          }
-        });
-        const meanVal = avg(dimMeans);
-        const stdVal = avg(dimStds);
-        if (meanVal != null) bucket.totalMean.push(meanVal);
-        if (stdVal != null) bucket.totalStd.push(stdVal);
-        agg.set(name, bucket);
-        if (diseaseName && meanVal != null) {
-          if (!diseaseMap[diseaseName]) diseaseMap[diseaseName] = {};
-          diseaseMap[diseaseName][name] = { mean: meanVal, std: stdVal };
-        }
-      });
-    });
-    const stats = {};
-    agg.forEach((bucket, name) => {
-      stats[name] = {
-        total_score: {
-          mean: avg(bucket.totalMean),
-          std: avg(bucket.totalStd),
-        },
-        dimensions: {},
-      };
-      Object.entries(bucket.dim).forEach(([dimKey, arr]) => {
-        const v = avg(arr);
-        if (v != null) stats[name].dimensions[dimKey] = v;
-      });
-    });
-    return stats;
-  }
-
-  const q4DiseaseScores = {};
-  const q5DiseaseScores = {};
-  const q4Stats = collectLikert(raw.q4_findings_likert || {}, q4DiseaseScores);
-  const q5Stats = collectLikert(raw.q5_recommendations_likert || {}, q5DiseaseScores);
-
-  return {
-    q1_q3_multiple_choice: {
-      macro_avg_f1: macroAvg,
-      anatomical_location_disease_f1: anatomicalMap,
-      diagnosis_disease_f1: diagnosisMap,
-    },
-    q2_spatial_localization: { participants: participantsQ2 },
-    q4_q5_likert: {
-      q4: { basic_statistics: q4Stats },
-      q5: { basic_statistics: q5Stats },
-      q4_per_disease: q4DiseaseScores,
-      q5_per_disease: q5DiseaseScores,
-    },
-  };
+} catch (error) {
+  get("summary").textContent = "Leaderboard unavailable · 榜单暂不可用";
+  console.error(error);
 }
