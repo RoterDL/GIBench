@@ -1,0 +1,874 @@
+{
+  "Q1": {
+    "n_images": 20,
+    "valid_answer": 20,
+    "format_violation": 0,
+    "no_valid_answer": 0,
+    "correct": 19,
+    "accuracy": 0.95,
+    "macro_accuracy": 0.9523809523809523,
+    "macro_f1": 0.9743589743589743,
+    "confusion": [
+      {
+        "true_option": "A",
+        "support": 7,
+        "A": 7,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0
+      },
+      {
+        "true_option": "B",
+        "support": 6,
+        "A": 0,
+        "B": 6,
+        "C": 0,
+        "D": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0
+      },
+      {
+        "true_option": "C",
+        "support": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0
+      },
+      {
+        "true_option": "D",
+        "support": 7,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 6,
+        "no_valid_answer": 0,
+        "format_violation": 0
+      }
+    ]
+  },
+  "Q3": {
+    "n_images": 20,
+    "valid_answer": 18,
+    "format_violation": 1,
+    "no_valid_answer": 1,
+    "correct": 17,
+    "accuracy": 0.85,
+    "macro_accuracy": 0.85,
+    "macro_f1": 0.85,
+    "confusion": [
+      {
+        "true_option": "A",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 1,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "01.食管静脉曲张"
+      },
+      {
+        "true_option": "B",
+        "support": 1,
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "02.反流性食管炎"
+      },
+      {
+        "true_option": "C",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "03.Barrett食管"
+      },
+      {
+        "true_option": "D",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "04.食管黏膜下肿瘤"
+      },
+      {
+        "true_option": "E",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 1,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "05.食管异物"
+      },
+      {
+        "true_option": "F",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 1,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "06.食管早期肿瘤"
+      },
+      {
+        "true_option": "G",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 1,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "食管",
+        "disease": "07.食管进展期肿瘤"
+      },
+      {
+        "true_option": "A",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 1,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "08.胃底静脉曲张"
+      },
+      {
+        "true_option": "B",
+        "support": 1,
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "09.胃良性息肉"
+      },
+      {
+        "true_option": "C",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "10.早期胃癌"
+      },
+      {
+        "true_option": "D",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "11.进展期胃癌"
+      },
+      {
+        "true_option": "E",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 1,
+        "F": 0,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "12.胃黏膜下肿瘤"
+      },
+      {
+        "true_option": "F",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 1,
+        "G": "NA",
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "胃",
+        "disease": "13.消化性溃疡"
+      },
+      {
+        "true_option": "A",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 1,
+        "anatomical_site": "结直肠",
+        "disease": "14.增生性息肉"
+      },
+      {
+        "true_option": "B",
+        "support": 1,
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "15.腺瘤性息肉"
+      },
+      {
+        "true_option": "C",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "16.锯齿状病变"
+      },
+      {
+        "true_option": "D",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "17.结直肠黏膜下肿瘤"
+      },
+      {
+        "true_option": "E",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 1,
+        "F": 0,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "18.进展期结直肠癌"
+      },
+      {
+        "true_option": "F",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 1,
+        "G": 0,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "19.结肠憩室"
+      },
+      {
+        "true_option": "G",
+        "support": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 1,
+        "no_lesion": 0,
+        "other_valid_option": 0,
+        "no_valid_answer": 0,
+        "format_violation": 0,
+        "anatomical_site": "结直肠",
+        "disease": "20.炎症性肠病"
+      }
+    ],
+    "by_site": {
+      "食管": {
+        "n_images": 7,
+        "valid_answer": 7,
+        "format_violation": 0,
+        "no_valid_answer": 0,
+        "correct": 6,
+        "accuracy": 0.8571428571428571,
+        "macro_accuracy": 0.8571428571428571,
+        "macro_f1": 0.8571428571428571
+      },
+      "胃": {
+        "n_images": 6,
+        "valid_answer": 5,
+        "format_violation": 0,
+        "no_valid_answer": 1,
+        "correct": 5,
+        "accuracy": 0.8333333333333334,
+        "macro_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8333333333333334
+      },
+      "结直肠": {
+        "n_images": 7,
+        "valid_answer": 6,
+        "format_violation": 1,
+        "no_valid_answer": 0,
+        "correct": 6,
+        "accuracy": 0.8571428571428571,
+        "macro_accuracy": 0.8571428571428571,
+        "macro_f1": 0.8571428571428571
+      }
+    }
+  },
+  "Q2": {
+    "denominator": 20,
+    "mIoU": 0.725,
+    "conditional_mIoU": 0.90625,
+    "recall_at_05": 0.75,
+    "recall_at_075": 0.7,
+    "parsable_box_rate": 0.8,
+    "unparsable": 3,
+    "no_valid_answer": 2,
+    "format_violation": 1,
+    "explicit_no_lesion": 1,
+    "parsable_iou_zero": 1,
+    "parsable_iou_pos": 15,
+    "multi_box_count": 1,
+    "per_image": {
+      "s01": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          -40.5,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 0.5,
+        "box_count": 2
+      },
+      "s02": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          50.0,
+          40.0,
+          60.0,
+          60.0
+        ],
+        "outcome": "parsable_iou_zero",
+        "iou": 0.0,
+        "box_count": 1
+      },
+      "s03": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": null,
+        "outcome": "explicit_no_lesion",
+        "iou": 0.0,
+        "box_count": 0
+      },
+      "s04": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": null,
+        "outcome": "no_valid_answer",
+        "iou": 0.0,
+        "box_count": null
+      },
+      "s05": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": null,
+        "outcome": "no_valid_answer",
+        "iou": 0.0,
+        "box_count": null
+      },
+      "s06": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": null,
+        "outcome": "format_violation",
+        "iou": 0.0,
+        "box_count": 0
+      },
+      "s07": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s08": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s09": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s10": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s11": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s12": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s13": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s14": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s15": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s16": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s17": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s18": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s19": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      },
+      "s20": {
+        "truth": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "prediction": [
+          0.0,
+          0.0,
+          40.5,
+          20.0
+        ],
+        "outcome": "parsable_iou_pos",
+        "iou": 1.0,
+        "box_count": 1
+      }
+    },
+    "recall_at_tau": {
+      "0.00": 1.0,
+      "0.05": 0.75,
+      "0.10": 0.75,
+      "0.15": 0.75,
+      "0.20": 0.75,
+      "0.25": 0.75,
+      "0.30": 0.75,
+      "0.35": 0.75,
+      "0.40": 0.75,
+      "0.45": 0.75,
+      "0.50": 0.75,
+      "0.55": 0.7,
+      "0.60": 0.7,
+      "0.65": 0.7,
+      "0.70": 0.7,
+      "0.75": 0.7,
+      "0.80": 0.7,
+      "0.85": 0.7,
+      "0.90": 0.7,
+      "0.95": 0.7,
+      "1.00": 0.7
+    }
+  },
+  "Q4": {
+    "valid_only": {
+      "n_total": 20,
+      "n_scored": 18,
+      "n_valid": 17,
+      "valid_answer_rate": 0.85,
+      "provider_blocked": 1,
+      "technical_failure": 1,
+      "text_refusal": 1,
+      "composite_mean": 3.0,
+      "composite_sd": 0.0,
+      "sum_mean": 15,
+      "sum_sd": 0.0,
+      "dim1_mean": 1,
+      "dim2_mean": 2,
+      "dim3_mean": 3,
+      "dim4_mean": 4,
+      "dim5_mean": 5
+    },
+    "zero_imputed": {
+      "n_total": 20,
+      "n_scored": 18,
+      "n_valid": 17,
+      "valid_answer_rate": 0.85,
+      "provider_blocked": 1,
+      "technical_failure": 1,
+      "text_refusal": 1,
+      "composite_mean": 2.55,
+      "composite_sd": 1.0990426455975697,
+      "sum_mean": 12.75,
+      "sum_sd": 5.495213227987849,
+      "dim1_mean": 0.85,
+      "dim2_mean": 1.7,
+      "dim3_mean": 2.55,
+      "dim4_mean": 3.4,
+      "dim5_mean": 4.25
+    }
+  },
+  "Q5": {
+    "valid_only": {
+      "n_total": 20,
+      "n_scored": 19,
+      "n_valid": 19,
+      "valid_answer_rate": 0.95,
+      "provider_blocked": 1,
+      "technical_failure": 0,
+      "text_refusal": 0,
+      "composite_mean": 3.4210526315789473,
+      "composite_sd": 0.2820144743496157,
+      "sum_mean": 17.105263157894736,
+      "sum_sd": 1.4100723717480785,
+      "dim1_mean": 3.1052631578947367,
+      "dim2_mean": 5,
+      "dim3_mean": 4,
+      "dim4_mean": 3,
+      "dim5_mean": 2
+    },
+    "zero_imputed": {
+      "n_total": 20,
+      "n_scored": 19,
+      "n_valid": 19,
+      "valid_answer_rate": 0.95,
+      "provider_blocked": 1,
+      "technical_failure": 0,
+      "text_refusal": 0,
+      "composite_mean": 3.25,
+      "composite_sd": 0.812727700887249,
+      "sum_mean": 16.25,
+      "sum_sd": 4.063638504436245,
+      "dim1_mean": 2.95,
+      "dim2_mean": 4.75,
+      "dim3_mean": 3.8,
+      "dim4_mean": 2.85,
+      "dim5_mean": 1.9
+    }
+  }
+}

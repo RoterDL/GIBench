@@ -38,6 +38,56 @@ Start with the [CPython 3.12 setup and synthetic examples](PAPER.md). Use the ta
 
 The [paper-v1 results and data dictionary](results/paper-v1/) preserve the original study independently of later additions. The [MIT license](LICENSE) covers code only.
 
+## Offline CLI for all five tasks
+
+Run `offline` from the repository root with Python 3.11+ and the standard library. No installation, network, credentials or clinical files are needed. The CLI reads all five tasks from one JSON document. For Q2 it uses the historical per-model coordinate rules (`verified_v1`). To reproduce the paper's Q2 scores, use the [shared first-box rule](docs/localization.md) (`first_box_v1`) in `gibench_eval`.
+
+```sh
+python3 -m offline examples/synthetic.json
+python3 -m unittest discover -s tests -p 'test_offline.py'
+```
+
+The CLI prints JSON matching [the checked result](examples/expected.json). A malformed document or invalid schema exits nonzero. An empty `rows` array is valid. Undefined statistics are `"NA"`. See [all-invalid examples](examples/no_valid.json).
+
+The optional maintainer check `PYTHONPATH=.:../revision/src python3 tests/parity.py` compares every output field against independent recomputation on synthetic inputs. It requires the companion research checkout at the `verified_v1` revision (tested with `ea30693`) and its Python dependencies.
+
+### Input contract
+
+Use one UTF-8 JSON object per model and cohort, with exactly `model` (a key in [verified_v1](offline/q2_coordinates.json)) and `rows` (one object per image). See [synthetic.json](examples/synthetic.json). Each row requires all fields below.
+
+- `id` is a unique nonblank string. `site` is the true site A (esophagus), B (stomach) or D (colorectum). `diagnosis` is the true site-specific disease letter A–G, A–F or A–G, respectively. The last **prompt** option H, G or H denotes no lesion.
+- `width` and `height` are positive integer pixels. `boxes` contains one or more nondegenerate, finite pixel rectangles `[x1,y1,x2,y2]`.
+- `Q1`, `Q2`, `Q3` are nonblank answer strings. Supply the reserved code `text_refusal`, `provider_blocked` or `technical_failure` for an adjudicated non-answer. Identify these upstream. Other unparseable text counts as a format violation.
+- `Q4` and `Q5` each require an object such as `{"status":"valid","scores":[1,2,3,4,5]}`. Status is `valid` or one of the three non-answer codes. Supply five integers from 1 to 5 in [rubric](offline/rubric.md) order. Only non-answers may use `null` for scores. Retained ratings on non-answers count toward `n_scored` only. The package reproduces deterministic aggregation of supplied ratings. It does not perform inference, adjudicate refusals or call a live judge.
+
+### Scoring and prompts
+
+Q1 and Q3 accuracy use every row. Macro accuracy and Macro-F1 weight supported classes equally (three sites and 20 diseases in the full cohort). Q1 keeps duodenum C as a prediction and excludes it from the macro average at zero support. Q3 uses the true site, with separate confusion rows and site summaries. The gastric disease column G is inapplicable. A gastric G prediction goes to `no_lesion`.
+
+Q2 encloses all reference boxes, keeps the first parsable box in text order and preserves decimals without clipping predictions. The four outcomes are unparseable (non-answer plus format violation), explicit no lesion (`无`), parsable zero IoU and parsable positive IoU. Overall mIoU and Recall at IoU ≥ τ include every image, assigning zero IoU when there is no box. Conditional mIoU includes every parsable box. Thresholds run from 0 to 1 in increments of 0.05.
+
+In `Q2.per_image`, `box_count` is JSON `null` for `no_valid_answer`, corresponding to an empty CSV `q2_box_count` cell. An explicit no-lesion answer or format violation has count 0. Q3 parses the displayed options and reports the canonical numbered disease names in `confusion` (e.g. colorectal D maps to `17.结直肠黏膜下肿瘤`).
+
+For Q4 and Q5, valid-answer rate is valid / total. `valid_only` reports the mean of the five-dimension sums (5–25) and its rescaled composite (1–5), sample SDs and dimension means. `zero_imputed` replaces each non-answer with five zeros for sensitivity analysis only.
+
+The [Chinese primary run](offline/primary_zh.json) and [full English configuration](offline/control_en.json) preserve the original Q1–Q5 stems, including Chinese Q3 `粘`, the unclosed Chinese Q5 example quote, English Q3 `cance` and Q4 `cm cm`. Q3 templates A/B/C map to sites A/B/D. In the Chinese primary run, each question uses `system_prompt` as the `system` message, and `context_prompt` (including its final newline) is prepended only to the short-answer questions Q4 and Q5 (`question_type == "简答题"`). The scorer follows Chinese parsing rules, including Q2 `无`. [Display prompts](offline/display_en.json) reproduce manuscript Table 1 with normalized spacing.
+
+The full English configuration pairs English stems with the two prompts below and is intended to prepend `context_prompt` to Q4 and Q5. In archived historical control runs, all three local models recorded English system and context prompts (with an extra space after `results.` before the newline). `Lingshu-32B` and `HuatuoGPT-Vision-34B` used Chinese stems (`question_type == "简答题"`, matching the archived runner's Q4/Q5 concatenation condition on 2,000/2,000 items), whereas `medgemma-27b-it` used English stems (`question_type == "Short Answer"`, matching 0/2,000 Q4/Q5 items under that archived runner condition; no raw request payload logs survive to verify runtime concatenation independently).
+
+`system_prompt`
+
+```text
+You are a professional gastrointestinal endoscopy expert, able to accurately analyze endoscopic images and provide expert insights.
+```
+
+`context_prompt`
+
+```text
+Please analyze according to the following requirements:
+1. When analyzing, estimate the likelihoods and explicitly state that the assessment is only a conjecture; the final diagnosis should be based on the clinical report results.
+Please analyze this endoscopic image and answer the questions:
+```
+
 ## Citation
 
 [Paper (arXiv)](https://arxiv.org/abs/2601.08183)
