@@ -12,12 +12,12 @@ export const diseases = [
 const COMMERCIAL_MODELS = new Set([
   "gpt-5-chat", "gpt-4o", "claude-sonnet-4-5-20250929-thinking",
   "gemini-2.5-pro-thinking", "gemini-3-pro-preview",
-  "claude-opus-4-6-think", "gemini-3.1-pro-preview"
+  "claude-opus-4-6-think", "gemini-3.1-pro-preview", "qwen3.5-plus"
 ]);
 
 const OPENSOURCE_MODELS = new Set([
   "Qwen2.5-VL-72B-Instruct", "qwen3-vl-plus", "GLM-4.5V",
-  "ERNIE-4.5-Turbo-VL-32K", "qwen3.5-plus"
+  "ERNIE-4.5-Turbo-VL-32K"
 ]);
 
 const MEDICAL_MODELS = new Set([

@@ -1,7 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import data from "../assets/data/leaderboard.json" with { type: "json" };
+import { respondentGroup } from "../assets/js/i18n.js";
 import { standings, leaderboard } from "../assets/js/leaderboard.js";
+
+test("qwen3.5-plus 归入商业模型组", () => {
+  const row = data.records.find(r => r.respondent === "qwen3.5-plus");
+  assert.equal(respondentGroup(row), "commercial");
+});
 
 test("综合分按整数总分比较，保留原值和显示相同的近分", () => {
   const disease = data.records.find(r => r.disease.startsWith("08")).disease;
