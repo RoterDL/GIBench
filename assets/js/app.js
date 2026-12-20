@@ -1,6 +1,6 @@
-import { leaderboard } from "./leaderboard.js";
-import { diseases, groupLabels, labels, respondentGroup } from "./i18n.js";
-import { renderBarChart } from "./chart.js";
+import { leaderboard } from "./leaderboard.js?v=20261220";
+import { diseases, displayName, groupLabels, groupTagLabels, labels, respondentGroup } from "./i18n.js?v=20261220";
+import { renderBarChart } from "./chart.js?v=20261220";
 
 const QUESTIONS = ["Q1", "Q2", "Q3", "Q4", "Q5"];
 const get = id => document.getElementById(id);
@@ -85,7 +85,6 @@ function translate() {
     const node = get(key);
     if (node) node.textContent = t(key);
   }
-  get("guide").href = lang === "zh" ? "PAPER_CN.md" : "PAPER.md";
   for (const button of sets) {
     const nameEl = button.querySelector(".set-name");
     if (nameEl) nameEl.textContent = t(button.value);
@@ -109,12 +108,12 @@ function translate() {
   const studyCount = models.length - extra;
   get("stat-models-value").textContent = String(models.length);
   get("statModelsSub").textContent = tr(
-    `${studyCount} study models + ${extra} additional models`,
-    `${studyCount} 研究模型 + ${extra} 扩展模型`
+    `${studyCount} paper models + ${extra} post-paper models`,
+    `${studyCount} 论文模型 + ${extra} 后续新增`
   );
   get("overview").textContent = tr(
-    `1,000 endoscopy images across 20 diseases, benchmarking ${studyCount} study models and ${extra} additional models.`,
-    `覆盖 20 个病种、1,000 张内镜图像，统一评测 ${studyCount} 个研究模型与 ${extra} 个扩展模型。`
+    `1,000 endoscopy images across 20 diseases, benchmarking ${studyCount} paper models and ${extra} post-paper models.`,
+    `覆盖 20 个病种、1,000 张内镜图像，统一评测 ${studyCount} 个论文模型与 ${extra} 个后续新增模型。`
   );
   syncThemeControl();
 }
@@ -175,7 +174,7 @@ function draw(board, study) {
     if (key.startsWith("n_")) continue;
     let best = -Infinity;
     for (const { row } of entries) {
-      if (row.respondent_type !== "model" || row[q].status !== "evaluated") continue;
+      if (row[q].status !== "evaluated") continue;
       const v = row[q][key];
       if (Number.isFinite(v) && v > best) best = v;
     }
@@ -201,15 +200,9 @@ function draw(board, study) {
   }
 
   const body = table.createTBody();
-  let clinical = false;
   for (const { row, rank } of entries) {
     const line = body.insertRow();
     const group = respondentGroup(row);
-    const isClinical = row.respondent_type !== "model";
-    if (!clinical && isClinical) {
-      clinical = true;
-      line.classList.add("reference");
-    }
     if (row.respondent_type === "group_mean") line.classList.add("group-mean-row");
 
     const rankCell = cell(line, "td", "");
@@ -220,18 +213,19 @@ function draw(board, study) {
     }
 
     // 保持 firstChild 为纯文本节点，确保单元格结构稳定且兼容自动化校验
-    const name = cell(line, "th", study ? study.label(row) : row.respondent);
+    const labelText = study ? study.label(row) : displayName(row);
+    const name = cell(line, "th", labelText);
     name.scope = "row";
     name.dataset.category = group;
-    if (row.respondent_type === "group_mean") {
-      const tag = cell(name, "small", tr("Group mean", "年资组均值"));
-      tag.className = "row-tag row-tag--clinical";
-    } else if (isClinical) {
-      const tag = cell(name, "small", tr("Clinical reference", "临床参照"));
-      tag.className = "row-tag row-tag--clinical";
-    } else if (row.source === "additional") {
-      const tag = cell(name, "small", tr("Additional", "扩展模型"));
-      tag.className = "row-tag row-tag--additional";
+    if (row.respondent_type === "model" && labelText !== row.respondent) {
+      name.title = `${labelText} (${row.respondent})`;
+    }
+    const groupTag = cell(name, "small", tr(...groupTagLabels[group]));
+    groupTag.className = "row-tag row-tag--group";
+    groupTag.dataset.category = group;
+    if (row.source === "additional") {
+      const extraTag = cell(name, "small", tr("Post-paper", "后续新增"));
+      extraTag.className = "row-tag row-tag--postpaper";
     }
 
     const scores = row[q];
@@ -245,7 +239,7 @@ function draw(board, study) {
       const val = scores[key];
       const td = cell(line, "td", format(key, val));
       if (key === metric) td.classList.add("selected");
-      if (!isClinical && Number.isFinite(val) && bestByMetric.get(key) === val) {
+      if (Number.isFinite(val) && bestByMetric.get(key) === val) {
         td.classList.add("is-max");
       }
       if (key === metrics[0] && study) {
@@ -272,20 +266,28 @@ function render() {
       "固定交集仅排除 12 个研究模型在任一题出现显式 API 错误的图像，仍可能包含空回复或文字拒答。"
     ),
     reader_study: tr(
-      "Same 60 images for models and six readers, 3 per disease.",
-      "模型和 6 名对照医师使用同一批 60 张图像，每病种 3 张。"
+      "Same 60 images (3 per disease). Models rank alongside 2 reader group means (3 junior + 3 trainee).",
+      "同一批 60 张图像（每病种 3 张）。模型与 2 个年资组均值（3 低年资 + 3 培训医师）同榜排名。"
     )
   }[set];
 
   const q = question.value;
   const study = set === "reader_study" ? readerStudy(data, lang) : null;
   const board = leaderboard(study?.records ?? data.records, set, disease.value, q, sort, ascending);
-  const count = board.entries.filter(e => e.rank !== null).length;
+  const rankedEntries = board.entries.filter(e => e.rank !== null);
+  const count = rankedEntries.length;
+  const groupCount = rankedEntries.filter(e => e.row.respondent_type === "group_mean").length;
+  const modelCount = count - groupCount;
   const n = board.images.toLocaleString("en-US");
-  get("summary").textContent = tr(
-    `${n} images, ${count} models ranked`,
-    `${n} 张图像，${count} 个模型参与排名`
-  );
+  get("summary").textContent = study && groupCount > 0
+    ? tr(
+      `${n} images, ${count} ranked (${modelCount} models + ${groupCount} reader groups)`,
+      `${n} 张图像，${count} 项参与排名（${modelCount} 模型 + ${groupCount} 医师组）`
+    )
+    : tr(
+      `${n} images, ${count} models ranked`,
+      `${n} 张图像，${count} 个模型参与排名`
+    );
 
   drawLegend(board.entries, Boolean(study));
   draw(board, study);
@@ -339,7 +341,7 @@ async function changeView() {
       get("scope").textContent = "";
       get("summary").textContent = tr("Loading...", "加载中...");
       for (const button of sets) button.setAttribute("aria-pressed", String(button.value === set));
-      readerStudy = (await import("./human_vs_model.js")).readerStudy;
+      readerStudy = (await import("./human_vs_model.js?v=20261220")).readerStudy;
       if (set !== "reader_study") return;
     }
     render();

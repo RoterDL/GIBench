@@ -6,7 +6,7 @@
 
 ## 概述
 
-GI-Bench 包含 1,000 张内镜图像，覆盖 20 个病种，每病种 50 张。[榜单](index.html)默认展示全量图集。固定的 947 张交集图集仅排除 12 个研究模型在五题中任一题出现显式 API 错误的图像，仍可能包含空回复或文字拒答。人机对比使用同一批 60 张图像（每病种 3 张），展示模型、6 名匿名对照医师及两个年资组的均值。
+GI-Bench 包含 1,000 张内镜图像，覆盖 20 个病种，每病种 50 张。[榜单](index.html)默认展示全量图集。固定的 947 张交集图集仅排除 12 个论文模型在五题中任一题出现显式 API 错误的图像，仍可能包含空回复或文字拒答。人机对比使用同一批 60 张图像（每病种 3 张），将模型与两个年资组均值（3 名低年资内镜医师、3 名培训医师）同榜排名；6 名独立医师明细保留在 `results/paper-v1/` 中。
 
 > 如需获取完整 GI-Bench 数据集，请联系论文通信作者。
 
@@ -24,13 +24,13 @@ GI-Bench 包含 1,000 张内镜图像，覆盖 20 个病种，每病种 50 张�
 
 ### 模型
 
-论文中的 12 个研究模型均评测五题。
+论文中的 12 个模型均评测五题。
 
 - `ERNIE-4.5-Turbo-VL-32K`、`GLM-4.5V`、`HuatuoGPT-Vision-34B`、`Lingshu-32B`
-- `Qwen2.5-VL-72B-Instruct`、`claude-sonnet-4-5-20250929-thinking`、`gemini-2.5-pro-thinking`、`gemini-3-pro-preview`
-- `gpt-4o`、`gpt-5-chat`、`medgemma-27b-it`、`qwen3-vl-plus`
+- `Qwen2.5-VL-72B-Instruct`、`claude-sonnet-4-5`、`gemini-2.5-pro`、`gemini-3-pro`
+- `gpt-4o`、`gpt-5`、`medgemma-27b-it`、`Qwen3-VL-plus`
 
-三个扩展模型 `claude-opus-4-6-think`、`gemini-3.1-pro-preview` 和 `qwen3.5-plus` 仅参与 Q1–Q3 的描述性比较，Q4、Q5 显示“未评测”。GI-Bench 团队持续评测模型、核验成绩并更新榜单，首版不接受外部成绩投稿。
+三个后续新增模型 `claude-opus-4-6`、`gemini-3.1-pro` 和 `Qwen3.5-plus` 仅参与 Q1-Q3 的描述性比较，Q4、Q5 显示“未评测”。GI-Bench 团队持续评测模型、核验成绩并更新榜单，首版不接受外部成绩投稿。
 
 ## 离线评测与论文结果
 

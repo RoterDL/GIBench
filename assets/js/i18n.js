@@ -24,6 +24,25 @@ const MEDICAL_MODELS = new Set([
   "HuatuoGPT-Vision-34B", "Lingshu-32B", "medgemma-27b-it"
 ]);
 
+// 论文修订稿表 2/3 规范展示名（新增模型按同规则去除后缀/统一大小写）
+export const modelDisplayNames = {
+  "gpt-5-chat": "gpt-5",
+  "claude-sonnet-4-5-20250929-thinking": "claude-sonnet-4-5",
+  "gemini-2.5-pro-thinking": "gemini-2.5-pro",
+  "gemini-3-pro-preview": "gemini-3-pro",
+  "qwen3-vl-plus": "Qwen3-VL-plus",
+  "claude-opus-4-6-think": "claude-opus-4-6",
+  "gemini-3.1-pro-preview": "gemini-3.1-pro",
+  "qwen3.5-plus": "Qwen3.5-plus"
+};
+
+export function displayName(row) {
+  if (row.respondent_type !== "model") {
+    return row.respondent.replace(/-0?/, " ");
+  }
+  return modelDisplayNames[row.respondent] ?? row.respondent;
+}
+
 export function respondentGroup(row) {
   if (row.respondent_type !== "model") {
     return row.respondent.startsWith("Junior") ? "junior" : "trainee";
@@ -43,6 +62,15 @@ export const groupLabels = {
   other: ["Other models", "其他模型"]
 };
 
+export const groupTagLabels = {
+  commercial: ["Commercial", "商业"],
+  opensource: ["Open-source", "通用开源"],
+  "medical-opensource": ["Medical open-source", "医学开源"],
+  junior: ["Junior endoscopists", "低年资医师"],
+  trainee: ["Residency trainees", "培训医师"],
+  other: ["Other", "其他"]
+};
+
 export const labels = {
   eyebrow: ["Gastrointestinal Endoscopy VQA Benchmark", "消化内镜多模态视觉问答基准"],
   title: ["GI-Bench Model Leaderboard", "GI-Bench 模型榜单"],
@@ -53,19 +81,9 @@ export const labels = {
   statDiseasesLabel: ["Disease classes", "覆盖病种"],
   statDiseasesSub: ["Esophagus 7, Stomach 6, Colorectum 7", "食管 7 / 胃 6 / 结直肠 7"],
   statModelsLabel: ["Evaluated models", "评测模型"],
-  statModelsSub: ["12 study models + 3 additional models", "12 研究模型 + 3 扩展模型"],
+  statModelsSub: ["12 paper models + 3 post-paper models", "12 论文模型 + 3 后续新增"],
   statReadersLabel: ["Clinical readers", "临床对照"],
-  statReadersSub: ["3 junior + 3 trainee on 60 images", "3 低年资 + 3 培训医师（60 图）"],
-  guide: ["Offline evaluation", "离线评测"],
-  results: ["paper-v1 results", "paper-v1 论文结果"],
-  updates: [
-    "The GI-Bench team evaluates models, verifies results and maintains this leaderboard. Additional models are descriptive only. This version does not accept external submissions.",
-    "GI-Bench 团队持续评测模型、核验成绩并更新榜单。扩展模型仅作描述性比较，首版不接受外部成绩投稿。"
-  ],
-  access: [
-    "To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.",
-    "如需获取完整 GI-Bench 数据集，请联系论文通信作者。"
-  ],
+  statReadersSub: ["3 junior + 3 trainee (2 group means, 60 images)", "3 低年资 + 3 培训医师（60 图，2 组均值）"],
   full: ["Full set", "全量图集"],
   intersection: ["Intersection", "交集图集"],
   reader_study: ["Reader study", "人机对比"],

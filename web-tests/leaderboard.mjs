@@ -1,12 +1,28 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import data from "../assets/data/leaderboard.json" with { type: "json" };
-import { respondentGroup } from "../assets/js/i18n.js";
+import { displayName, respondentGroup } from "../assets/js/i18n.js";
 import { standings, leaderboard } from "../assets/js/leaderboard.js";
 
-test("qwen3.5-plus 归入商业模型组", () => {
+test("qwen3.5-plus 归入商业模型组，展示名对齐论文修订稿", () => {
   const row = data.records.find(r => r.respondent === "qwen3.5-plus");
   assert.equal(respondentGroup(row), "commercial");
+  const cases = [
+    ["gpt-5-chat", "gpt-5"],
+    ["claude-sonnet-4-5-20250929-thinking", "claude-sonnet-4-5"],
+    ["gemini-2.5-pro-thinking", "gemini-2.5-pro"],
+    ["gemini-3-pro-preview", "gemini-3-pro"],
+    ["qwen3-vl-plus", "Qwen3-VL-plus"],
+    ["claude-opus-4-6-think", "claude-opus-4-6"],
+    ["gemini-3.1-pro-preview", "gemini-3.1-pro"],
+    ["qwen3.5-plus", "Qwen3.5-plus"],
+    ["HuatuoGPT-Vision-34B", "HuatuoGPT-Vision-34B"],
+  ];
+  for (const [raw, expected] of cases) {
+    assert.equal(displayName({ respondent_type: "model", respondent: raw }), expected);
+  }
+  assert.equal(displayName({ respondent_type: "group_mean", respondent: "Junior-Mean" }), "Junior Mean");
+  assert.equal(displayName({ respondent_type: "group_mean", respondent: "Trainee-Mean" }), "Trainee Mean");
 });
 
 test("综合分按整数总分比较，保留原值和显示相同的近分", () => {
@@ -22,18 +38,31 @@ test("综合分按整数总分比较，保留原值和显示相同的近分", ()
   }
 });
 
-test("按原值排序，并列取平均名次，缺值与临床参照不排名", () => {
-  const rows = [1, 1, .123401, .123402, 0, "NA", "NE", null, 1].map((accuracy, i) => ({
-    respondent_type: i === 8 ? "reader" : "model",
+test("按原值排序，并列取平均名次，年资组均值参与混排且缺值不排名", () => {
+  const rows = [1, 1, .123401, .123402, 0, "NA", "NE", null, .8].map((accuracy, i) => ({
+    respondent_type: i === 8 ? "group_mean" : "model",
     Q1: { status: accuracy === null ? "not_evaluated" : "evaluated", accuracy }
   }));
   for (const ascending of [false, true]) {
     const result = standings(rows, "Q1", "accuracy", ascending);
     assert.deepEqual(result.map(x => rows.indexOf(x.row)),
-      ascending ? [4, 2, 3, 0, 1, 5, 6, 7, 8] : [0, 1, 3, 2, 4, 5, 6, 7, 8]);
+      ascending ? [4, 2, 3, 8, 0, 1, 5, 6, 7] : [0, 1, 8, 3, 2, 4, 5, 6, 7]);
     assert.deepEqual(result.map(x => x.rank),
-      ascending ? [1, 2, 3, 4.5, 4.5, null, null, null, null] : [1.5, 1.5, 3, 4, 5, null, null, null, null]);
+      ascending ? [1, 2, 3, 4, 5.5, 5.5, null, null, null] : [1.5, 1.5, 3, 4, 5, 6, null, null, null]);
   }
+  // group_mean 的 n_valid 为 NA，在 Q4/Q5 综合分排序时不得产生 NaN
+  const mixed = [
+    { respondent_type: "model", Q4: { status: "evaluated", composite_mean: 2.5, n_valid: 60 } },
+    { respondent_type: "group_mean", Q4: { status: "evaluated", composite_mean: 2.442, n_valid: "NA" } },
+    { respondent_type: "model", Q4: { status: "evaluated", composite_mean: 2.1, n_valid: 60 } },
+  ];
+  const sorted = standings(mixed, "Q4", "composite_mean", false);
+  assert.deepEqual(sorted.map(x => mixed.indexOf(x.row)), [0, 1, 2]);
+  assert.deepEqual(sorted.map(x => x.rank), [1, 2, 3]);
+  // 即使直接传入包含独立医师的原始记录，也必须过滤隐藏且不参与排名
+  const withReader = leaderboard(data.records, "reader_study", "ALL", "Q1");
+  assert.equal(withReader.entries.length, 17);
+  assert.equal(withReader.entries.some(e => e.row.respondent_type === "reader"), false);
 });
 
 test("两套图集逐题独立排名，新增模型只影响已评测题目", () => {

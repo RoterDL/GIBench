@@ -92,3 +92,23 @@ test("五分制均分保留标准差及坐标轴裁切，有效作答率不展�
   assert.equal(rate("chart-whisker"), undefined);
   assert.equal(rate("chart-note"), undefined);
 });
+
+test("条形图展示论文模型名、分组色块、后续新增标签且不插入临床分隔栏", () => {
+  const rows = [
+    { respondent_type: "group_mean", respondent: "Junior-Mean", Q1: { status: "evaluated", accuracy: .972 } },
+    { respondent_type: "model", respondent: "gpt-5-chat", source: "paper-v1", Q1: { status: "evaluated", accuracy: .617 } },
+    { respondent_type: "model", respondent: "claude-opus-4-6-think", source: "additional", Q1: { status: "evaluated", accuracy: .65 } },
+  ];
+  const chart = element();
+  renderBarChart(chart, { metric: "accuracy", metrics: ["accuracy"], images: 60, entries: rows.map(row => ({ row })) }, {
+    q: "Q1", study: null, format: (_, v) => String(v), tr: (en, cn) => cn
+  });
+  const nodes = [chart];
+  for (const node of nodes) nodes.push(...(node.children ?? []));
+  const all = name => nodes.filter(node => node.className?.split(" ").includes(name));
+  assert.deepEqual(all("chart-name-text").map(n => n.textContent), ["Junior Mean", "gpt-5", "claude-opus-4-6"]);
+  assert.equal(all("chart-name-text")[1].title, "gpt-5 (gpt-5-chat)");
+  assert.deepEqual(all("chart-dot").map(n => n.dataset.category), ["junior", "commercial", "commercial"]);
+  assert.deepEqual(all("inline-tag--postpaper").map(n => n.textContent), ["后续新增"]);
+  assert.equal(all("chart-divider").length, 0);
+});

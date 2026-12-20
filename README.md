@@ -6,7 +6,7 @@
 
 ## Overview
 
-GI-Bench covers 1,000 endoscopy images from 20 diseases (50 per disease). The [leaderboard](index.html) defaults to the full set. The fixed 947-image intersection excludes only images with explicit API errors on any of the five tasks for the 12 study models. Empty responses and text refusals may remain. The reader study compares models with six anonymous physicians and two group means on the same 60 images (three per disease).
+GI-Bench covers 1,000 endoscopy images from 20 diseases (50 per disease). The [leaderboard](index.html) defaults to the full set. The fixed 947-image intersection excludes only images with explicit API errors on any of the five tasks for the 12 paper models. Empty responses and text refusals may remain. The reader study ranks models alongside two seniority-group means (3 junior endoscopists and 3 residency trainees) on the same 60 images (three per disease); individual reader scores are archived in `results/paper-v1/`.
 
 > To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.
 
@@ -24,13 +24,13 @@ Select a disease to use its image count. Q3 accuracy within a disease is its rec
 
 ### Models
 
-The 12 study models completed the five-task evaluation.
+The 12 paper models completed the five-task evaluation.
 
 - `ERNIE-4.5-Turbo-VL-32K`, `GLM-4.5V`, `HuatuoGPT-Vision-34B`, `Lingshu-32B`
-- `Qwen2.5-VL-72B-Instruct`, `claude-sonnet-4-5-20250929-thinking`, `gemini-2.5-pro-thinking`, `gemini-3-pro-preview`
-- `gpt-4o`, `gpt-5-chat`, `medgemma-27b-it`, `qwen3-vl-plus`
+- `Qwen2.5-VL-72B-Instruct`, `claude-sonnet-4-5`, `gemini-2.5-pro`, `gemini-3-pro`
+- `gpt-4o`, `gpt-5`, `medgemma-27b-it`, `Qwen3-VL-plus`
 
-Three additional models enter descriptive comparisons for Q1–Q3 only. `claude-opus-4-6-think`, `gemini-3.1-pro-preview` and `qwen3.5-plus` show “Not evaluated” for Q4 and Q5. The GI-Bench team evaluates models, verifies results and maintains the leaderboard. This version does not accept external submissions.
+Three post-paper models enter descriptive comparisons for Q1-Q3 only. `claude-opus-4-6`, `gemini-3.1-pro` and `Qwen3.5-plus` show "Not evaluated" for Q4 and Q5. The GI-Bench team evaluates models, verifies results and maintains the leaderboard. This version does not accept external submissions.
 
 ## Offline evaluation and study results
 

@@ -1,15 +1,15 @@
 export function standings(rows, question, metric, ascending = false) {
-  const ranked = [], missing = [], clinical = [];
+  const ranked = [], missing = [];
   for (const row of rows) {
+    if (row.respondent_type === "reader") continue;
     const score = row[question][metric];
     const entry = { row, rank: null };
-    if (row.respondent_type !== "model") clinical.push(entry);
-    else if (row[question].status === "evaluated" && Number.isFinite(score)) ranked.push(entry);
+    if (row[question].status === "evaluated" && Number.isFinite(score)) ranked.push(entry);
     else missing.push(entry);
   }
   const value = entry => {
     const score = entry.row[question];
-    if (metric !== "composite_mean") return score[metric];
+    if (metric !== "composite_mean" || !Number.isFinite(score.n_valid)) return score[metric];
     // 每条有效作答有五个整数评分，先还原总分，消除两次平均的尾差。
     const count = 5 * score.n_valid;
     return Math.round(score.composite_mean * count) / count;
@@ -21,7 +21,7 @@ export function standings(rows, question, metric, ascending = false) {
     const rank = (i + 1 + end) / 2;
     while (i < end) ranked[i++].rank = rank;
   }
-  return ranked.concat(missing, clinical);
+  return ranked.concat(missing);
 }
 
 export function leaderboard(records, set, disease, question, sort, ascending) {

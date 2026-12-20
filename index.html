@@ -13,8 +13,8 @@
       } catch {}
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/gibench.css">
-  <script type="module" src="assets/js/app.js"></script>
+  <link rel="stylesheet" href="assets/css/gibench.css?v=20261220b">
+  <script type="module" src="assets/js/app.js?v=20261220b"></script>
 </head>
 <body>
   <div class="page">
@@ -36,7 +36,7 @@
       <div class="hero-copy">
         <p class="hero-eyebrow" id="eyebrow">Gastrointestinal Endoscopy VQA Benchmark</p>
         <h1 id="title">GI-Bench Model Leaderboard</h1>
-        <p id="overview" class="hero-overview">1,000 endoscopy images across 20 diseases, benchmarking 12 study models and 3 additional models.</p>
+        <p id="overview" class="hero-overview">1,000 endoscopy images across 20 diseases, benchmarking 12 paper models and 3 post-paper models.</p>
         <div class="hero-actions">
           <a class="action-link action-link--primary" href="https://arxiv.org/abs/2601.08183" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/><path d="M9 9l1 0"/><path d="M9 13l6 0"/><path d="M9 17l6 0"/></svg>
@@ -63,12 +63,12 @@
         <div class="stat-card">
           <div class="stat-label" id="statModelsLabel">Evaluated models</div>
           <div class="stat-value" id="stat-models-value">15</div>
-          <div class="stat-sub" id="statModelsSub">12 study models + 3 additional models</div>
+          <div class="stat-sub" id="statModelsSub">12 paper models + 3 post-paper models</div>
         </div>
         <div class="stat-card">
           <div class="stat-label" id="statReadersLabel">Clinical readers</div>
           <div class="stat-value">6</div>
-          <div class="stat-sub" id="statReadersSub">3 junior + 3 trainee on 60 images</div>
+          <div class="stat-sub" id="statReadersSub">3 junior + 3 trainee (2 group means, 60 images)</div>
         </div>
       </div>
     </section>
@@ -76,11 +76,16 @@
     <main class="main-stack">
       <section class="surface board-surface" aria-label="Leaderboard table">
         <div class="surface-head">
-          <nav class="set-tabs" aria-label="Image sets">
-            <button type="button" value="full" aria-pressed="true"><span class="set-name">Full set</span><span class="set-count">1,000</span></button>
-            <button type="button" value="intersection" aria-pressed="false"><span class="set-name">Intersection</span><span class="set-count">947</span></button>
-            <button type="button" value="reader_study" aria-pressed="false"><span class="set-name">Reader study</span><span class="set-count">60</span></button>
-          </nav>
+          <div class="surface-tabs-row">
+            <nav class="set-tabs" aria-label="Image sets">
+              <button type="button" value="full" aria-pressed="true"><span class="set-name">Full set</span><span class="set-count">1,000</span></button>
+              <button type="button" value="intersection" aria-pressed="false"><span class="set-name">Intersection</span><span class="set-count">947</span></button>
+              <button type="button" value="reader_study" aria-pressed="false"><span class="set-name">Reader study</span><span class="set-count">60</span></button>
+            </nav>
+            <div class="summary-status">
+              <strong id="summary" role="status">Loading...</strong>
+            </div>
+          </div>
           <p id="scope" class="scope-note"></p>
         </div>
 
@@ -95,9 +100,6 @@
               <span id="category">Disease</span>
               <select id="disease"></select>
             </label>
-            <div class="summary-status">
-              <strong id="summary" role="status">Loading...</strong>
-            </div>
           </div>
         </div>
 
@@ -128,15 +130,6 @@
         <div id="bar-chart" class="bar-chart"></div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="footer-links">
-        <a id="guide" href="PAPER.md">Offline evaluation</a>
-        <a id="results" href="results/paper-v1/README.md">paper-v1 results</a>
-      </div>
-      <p id="updates"></p>
-      <p id="access">To request access to the complete GI-Bench dataset, please contact the corresponding authors of the paper.</p>
-    </footer>
   </div>
 </body>
 </html>

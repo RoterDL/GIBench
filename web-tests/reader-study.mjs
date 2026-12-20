@@ -6,20 +6,23 @@ import { leaderboard } from "../assets/js/leaderboard.js";
 
 const questions = ["Q1", "Q2", "Q3", "Q4", "Q5"];
 
-test("同一图集包含 15 个模型和按论文顺序排列的八行临床参照", () => {
-  const { records, label } = readerStudy(data, "zh");
+test("人机对比仅展示 15 个模型与两个年资组均值并共同排名，底层仍保留 6 名独立医师", () => {
+  const { records, allRecords, label } = readerStudy(data, "zh");
   const diseases = new Set(records.map(row => row.disease));
   assert.equal(diseases.size, 21);
   for (const disease of diseases) {
     const rows = records.filter(row => row.disease === disease);
-    assert.equal(rows.length, 23);
-    assert.deepEqual(rows.slice(15).map(label), [
+    assert.equal(rows.length, 17);
+    assert.equal(rows.some(row => row.respondent_type === "reader"), false);
+    assert.deepEqual(rows.slice(15).map(label), ["Junior Mean", "Trainee Mean"]);
+    const rawRows = allRecords.filter(row => row.disease === disease);
+    assert.equal(rawRows.length, 23);
+    assert.deepEqual(rawRows.slice(15).map(label), [
       "Junior 1", "Junior 2", "Junior 3", "Trainee 1", "Trainee 2", "Trainee 3",
       "Junior Mean", "Trainee Mean",
     ]);
     for (const row of rows) {
       assert.equal(row.image_set, "reader_study");
-      if (row.respondent_type === "model") assert.equal(label(row), row.respondent);
       for (const q of questions) {
         if (row.source === "additional" && ["Q4", "Q5"].includes(q)) {
           assert.deepEqual(row[q], { status: "not_evaluated" });
@@ -29,14 +32,24 @@ test("同一图集包含 15 个模型和按论文顺序排列的八行临床参�
       }
     }
   }
+  // 核对两个年资组均值直接参与各题排名变化，并在 NA 列自动不占名次
+  const q1 = leaderboard(records, "reader_study", "ALL", "Q1");
+  assert.equal(q1.entries.filter(e => e.rank !== null).length, 17);
+  assert.deepEqual(q1.entries.slice(0, 2).map(e => label(e.row)), ["Junior Mean", "Trainee Mean"]);
+  const q5 = leaderboard(records, "reader_study", "ALL", "Q5");
+  assert.equal(q5.entries.filter(e => e.rank !== null).length, 14);
+  assert.equal(label(q5.entries[0].row), "gemini-3-pro");
+  assert.ok(q5.entries.find(e => e.row.respondent === "Junior-Mean").rank > 5);
+  const q4Rate = leaderboard(records, "reader_study", "ALL", "Q4", "valid_answer_rate");
+  assert.equal(q4Rate.entries.find(e => e.row.respondent === "Junior-Mean").rank, null);
 });
 
 test("新增模型按人机图集实际参评题目排名，逐病种核对总体状态", () => {
   const extra = data.records.filter(r => r.respondent === "qwen3.5-plus")
     .map(r => ({ ...r, respondent: "Example" }));
   const view = rows => readerStudy({ ...data, records: data.records.concat(rows) }, "zh");
-  assert.equal(view(extra.filter(r => r.image_set === "full")).records.length, 483);
-  assert.equal(view(extra).records.length, 504);
+  assert.equal(view(extra.filter(r => r.image_set === "full")).records.length, 357);
+  assert.equal(view(extra).records.length, 378);
   for (const row of extra) {
     row.Q2 = { status: "not_evaluated" };
     row.Q4 = data.records.find(r => r.respondent === "gpt-4o" &&
@@ -104,13 +117,15 @@ test("切换语言保留逐有效作答统计和临床参照，只改变说明",
     }
   }
   assert.match(en.notes.join(" "), /no lesion/);
+  assert.match(en.notes.join(" "), /Post-paper/);
   assert.match(zh.notes.join(" "), /无病灶/);
+  assert.match(zh.notes.join(" "), /后续新增/);
 });
 
 test("各病种及总体的组均值和组 SD 使用三名医师的个人指标", () => {
-  const { records } = readerStudy(data, "zh");
-  for (const group of records.filter(r => r.respondent_type === "group_mean")) {
-    const readers = records.filter(r => r.disease === group.disease && r.respondent_type === "reader" &&
+  const { allRecords } = readerStudy(data, "zh");
+  for (const group of allRecords.filter(r => r.respondent_type === "group_mean")) {
+    const readers = allRecords.filter(r => r.disease === group.disease && r.respondent_type === "reader" &&
       r.respondent.startsWith(group.respondent.split("-")[0]));
     assert.equal(readers.length, 3);
     for (const q of questions) {

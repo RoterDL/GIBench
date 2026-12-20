@@ -1,4 +1,4 @@
-import { respondentGroup } from "./i18n.js";
+import { displayName, respondentGroup } from "./i18n.js?v=20261220";
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -45,7 +45,7 @@ function intervalNote(metric, study, images, tr) {
   }
   if (study) {
     note += tr(
-      " We keep the same readers and draw the same images for all participants in each resample. Significance marks refer to paired model–reader differences.",
+      " We keep the same readers and draw the same images for all participants in each resample. Significance marks refer to paired model-reader differences.",
       "医师人选固定，每次重抽样时所有答题者使用同一批图像。显著性标记针对人机配对差值。"
     );
   }
@@ -58,18 +58,23 @@ function buildRow(entry, ctx) {
   const scores = row[q];
   const value = scores[metric];
   const group = respondentGroup(row);
-  const labelText = study ? study.label(row) : row.respondent;
+  const labelText = study ? study.label(row) : displayName(row);
 
   const item = el("div", "chart-row");
   if (row.respondent_type === "group_mean") item.classList.add("is-group-mean");
   item.dataset.category = group;
 
   const nameBox = el("div", "chart-name");
+  const dot = el("span", "chart-dot");
+  dot.dataset.category = group;
+  dot.setAttribute?.("aria-hidden", "true");
   const nameText = el("span", "chart-name-text", labelText);
-  nameText.title = labelText;
-  nameBox.append(nameText);
+  nameText.title = (row.respondent_type === "model" && labelText !== row.respondent)
+    ? `${labelText} (${row.respondent})`
+    : labelText;
+  nameBox.append(dot, nameText);
   if (row.source === "additional") {
-    nameBox.append(el("span", "inline-tag inline-tag--additional", tr("Additional", "扩展")));
+    nameBox.append(el("span", "inline-tag inline-tag--postpaper", tr("Post-paper", "后续新增")));
   }
 
   const plot = el("div", "chart-plot");
@@ -126,7 +131,7 @@ export function renderBarChart(container, board, options) {
         ? tr("Not evaluated", "未评测")
         : String(scores[metric]);
       omitted.push({
-        label: study ? study.label(entry.row) : entry.row.respondent,
+        label: study ? study.label(entry.row) : displayName(entry.row),
         reason
       });
     }
@@ -167,12 +172,7 @@ export function renderBarChart(container, board, options) {
   axisRow.append(axisTicks, el("div", "chart-axis-spacer"));
   canvas.append(axisRow);
 
-  let splitShown = false;
   plotted.forEach((entry, index) => {
-    if (!splitShown && entry.row.respondent_type !== "model") {
-      splitShown = true;
-      canvas.append(el("div", "chart-divider", tr("Clinical reference", "临床参照")));
-    }
     canvas.append(buildRow(entry, { q, metric, max, format, study, isPrimary, tr, index }));
   });
 

@@ -19,17 +19,26 @@
   --accent-border: #b8d3c4;
   --accent-on: #f7faf8;
 
-  /* 语义分组色：仅用于图例、行首色条与条形图 */
-  --cat-commercial: #2b628a;
-  --cat-opensource: #5b52a3;
-  --cat-medical: #2a5c43;
-  --cat-junior: #946318;
-  --cat-trainee: #9b3939;
-  --cat-other: #5e666e;
+  /* 语义分组色：用于图例、前置色块、彩色分类徽章与条形图 */
+  --cat-commercial: #1f5e8a;
+  --cat-commercial-bg: #e5f0fa;
+  --cat-commercial-border: #b6d2e8;
+  --cat-opensource: #5447a1;
+  --cat-opensource-bg: #eeeaf8;
+  --cat-opensource-border: #c9c1e8;
+  --cat-medical: #1f6f5e;
+  --cat-medical-bg: #e3f2ee;
+  --cat-medical-border: #b1d9ce;
+  --cat-junior: #8c5a10;
+  --cat-junior-bg: #f9efd9;
+  --cat-junior-border: #e0ca96;
+  --cat-trainee: #9a2f2f;
+  --cat-trainee-bg: #fae8e8;
+  --cat-trainee-border: #e4baba;
+  --cat-other: #555e66;
+  --cat-other-bg: #edf0f2;
+  --cat-other-border: #ced4da;
 
-  --tag-add-bg: #f5efe2;
-  --tag-add-text: #7a5012;
-  --tag-add-border: #e0cfa9;
   --danger: #a33232;
 
   /* 统一圆角标尺与暖调阴影 */
@@ -66,16 +75,25 @@
   --accent-border: rgba(110, 194, 148, 0.36);
   --accent-on: #102118;
 
-  --cat-commercial: #70b0e2;
-  --cat-opensource: #a59ceb;
-  --cat-medical: #6ec294;
-  --cat-junior: #dfad55;
-  --cat-trainee: #e07d7d;
-  --cat-other: #9aa3ac;
+  --cat-commercial: #7cbbf0;
+  --cat-commercial-bg: rgba(112, 176, 226, 0.16);
+  --cat-commercial-border: rgba(112, 176, 226, 0.36);
+  --cat-opensource: #b2a8f5;
+  --cat-opensource-bg: rgba(165, 156, 235, 0.16);
+  --cat-opensource-border: rgba(165, 156, 235, 0.36);
+  --cat-medical: #59cdb5;
+  --cat-medical-bg: rgba(89, 205, 181, 0.15);
+  --cat-medical-border: rgba(89, 205, 181, 0.35);
+  --cat-junior: #e8b85f;
+  --cat-junior-bg: rgba(223, 173, 85, 0.16);
+  --cat-junior-border: rgba(223, 173, 85, 0.36);
+  --cat-trainee: #eb8888;
+  --cat-trainee-bg: rgba(224, 125, 125, 0.16);
+  --cat-trainee-border: rgba(224, 125, 125, 0.36);
+  --cat-other: #a4adb6;
+  --cat-other-bg: rgba(154, 163, 172, 0.16);
+  --cat-other-border: rgba(154, 163, 172, 0.34);
 
-  --tag-add-bg: rgba(223, 173, 85, 0.14);
-  --tag-add-text: #e6bc70;
-  --tag-add-border: rgba(223, 173, 85, 0.34);
   --danger: #e27878;
 
   --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 8px 24px rgba(0, 0, 0, 0.22);
@@ -204,11 +222,11 @@ a:focus-visible,
 /* 编辑式双栏 Hero：紧凑上边距，首屏即可直达核心榜单 */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
-  gap: 24px 32px;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+  gap: 20px 30px;
   align-items: center;
-  margin-top: 20px;
-  padding: 26px 28px;
+  margin-top: 16px;
+  padding: 22px 26px;
   border: 1px solid var(--border-soft);
   border-radius: var(--radius-card);
   background: var(--bg-surface);
@@ -287,13 +305,15 @@ a:focus-visible,
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  gap: 1px;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-control);
+  background: var(--border-soft);
+  overflow: hidden;
 }
 
 .stat-card {
-  padding: 13px 15px;
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius-control);
+  padding: 12px 14px;
   background: var(--bg-canvas);
 }
 
@@ -338,9 +358,18 @@ a:focus-visible,
 }
 
 .surface-head {
-  padding: 6px 24px 14px;
+  padding: 4px 24px 12px;
   border-bottom: 1px solid var(--border-soft);
   background: var(--bg-surface);
+}
+
+.surface-tabs-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border-soft);
 }
 
 /* 三套图集下划线 Tabs：保持激活态悬停背景一致 */
@@ -348,7 +377,6 @@ a:focus-visible,
   display: flex;
   align-items: stretch;
   gap: 4px;
-  border-bottom: 1px solid var(--border-soft);
 }
 
 .set-tabs button {
@@ -408,10 +436,17 @@ a:focus-visible,
 /* 题型分段控制 + 病种筛选栏 */
 .controls-bar {
   display: grid;
-  gap: 14px;
-  padding: 16px 24px;
+  gap: 12px 16px;
+  padding: 13px 24px;
   border-bottom: 1px solid var(--border-soft);
   background: var(--bg-canvas);
+}
+
+@media (min-width: 1100px) {
+  .controls-bar {
+    grid-template-columns: minmax(0, 1fr) 256px;
+    align-items: end;
+  }
 }
 
 .task-tabs {
@@ -532,18 +567,18 @@ a:focus-visible,
   margin-left: auto;
   display: flex;
   align-items: center;
-  min-height: 40px;
+  padding: 4px 0;
 }
 
 #summary {
   display: inline-flex;
   align-items: center;
-  padding: 6px 12px;
+  padding: 5px 11px;
   border: 1px solid var(--accent-border);
   border-radius: var(--radius-control);
   background: var(--accent-soft);
   color: var(--accent);
-  font: 600 13px/1.2 var(--font-mono);
+  font: 600 12.5px/1.25 var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
 
@@ -590,12 +625,36 @@ a:focus-visible,
   background: var(--border-strong);
 }
 
-[data-category="commercial"] { --cat-color: var(--cat-commercial); }
-[data-category="opensource"] { --cat-color: var(--cat-opensource); }
-[data-category="medical-opensource"] { --cat-color: var(--cat-medical); }
-[data-category="junior"] { --cat-color: var(--cat-junior); }
-[data-category="trainee"] { --cat-color: var(--cat-trainee); }
-[data-category="other"] { --cat-color: var(--cat-other); }
+[data-category="commercial"] {
+  --cat-color: var(--cat-commercial);
+  --cat-bg: var(--cat-commercial-bg);
+  --cat-border: var(--cat-commercial-border);
+}
+[data-category="opensource"] {
+  --cat-color: var(--cat-opensource);
+  --cat-bg: var(--cat-opensource-bg);
+  --cat-border: var(--cat-opensource-border);
+}
+[data-category="medical-opensource"] {
+  --cat-color: var(--cat-medical);
+  --cat-bg: var(--cat-medical-bg);
+  --cat-border: var(--cat-medical-border);
+}
+[data-category="junior"] {
+  --cat-color: var(--cat-junior);
+  --cat-bg: var(--cat-junior-bg);
+  --cat-border: var(--cat-junior-border);
+}
+[data-category="trainee"] {
+  --cat-color: var(--cat-trainee);
+  --cat-bg: var(--cat-trainee-bg);
+  --cat-border: var(--cat-trainee-border);
+}
+[data-category="other"] {
+  --cat-color: var(--cat-other);
+  --cat-bg: var(--cat-other-bg);
+  --cat-border: var(--cat-other-border);
+}
 
 .legend-swatch[data-category] {
   background: var(--cat-color);
@@ -603,8 +662,7 @@ a:focus-visible,
 
 /* 榜单数据表 */
 .table-scroll {
-  overflow: auto;
-  max-height: 760px;
+  overflow-x: auto;
   background: var(--bg-surface);
 }
 
@@ -665,7 +723,7 @@ th:nth-child(2) {
   position: sticky;
   left: 0;
   z-index: 1;
-  min-width: 220px;
+  min-width: 260px;
   white-space: normal;
   overflow-wrap: anywhere;
 }
@@ -745,23 +803,24 @@ tbody td.is-max {
 tbody th {
   position: sticky;
   left: 0;
-  padding-left: 18px;
+  padding-left: 26px;
   font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 560;
   color: var(--text-primary);
 }
 
-/* 使用伪元素绘制左侧语义分组色条，不污染文本首节点 */
+/* 使用伪元素绘制前置分组圆角色块，不污染文本首节点 */
 tbody th[data-category]::before {
   content: "";
   position: absolute;
-  left: 6px;
-  top: 9px;
-  bottom: 9px;
-  width: 3px;
-  border-radius: 2px;
+  left: 10px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 2.5px;
   background: var(--cat-color);
+  transform: translateY(-50%);
 }
 
 .rank-cell {
@@ -792,20 +851,23 @@ tbody th[data-category]::before {
   padding: 1px 6px;
   border-radius: var(--radius-tag);
   border: 1px solid var(--border-soft);
-  font: 550 11px/1.4 var(--font-sans);
+  font: 600 11px/1.45 var(--font-sans);
   vertical-align: middle;
+  white-space: nowrap;
 }
 
-.row-tag--additional {
-  background: var(--tag-add-bg);
-  border-color: var(--tag-add-border);
-  color: var(--tag-add-text);
+.row-tag--group {
+  background: var(--cat-bg);
+  border-color: var(--cat-border);
+  color: var(--cat-color);
 }
 
-.row-tag--clinical {
-  background: var(--bg-subtle);
-  border-color: var(--border-soft);
+.row-tag--postpaper {
+  margin-left: 5px;
+  background: transparent;
+  border: 1px dashed var(--border-strong);
   color: var(--text-secondary);
+  font-weight: 550;
 }
 
 td small {
@@ -831,10 +893,6 @@ td sup,
   font-size: 13px;
   color: var(--text-muted);
   font-style: italic;
-}
-
-.reference > * {
-  border-top: 2px solid var(--border-strong);
 }
 
 /* 方法说明区 */
@@ -961,10 +1019,18 @@ td sup,
 .chart-name {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   min-width: 0;
   font-size: 13.5px;
   color: var(--text-primary);
+}
+
+.chart-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2.5px;
+  background: var(--cat-color);
+  flex-shrink: 0;
 }
 
 .chart-name-text {
@@ -973,15 +1039,15 @@ td sup,
   white-space: nowrap;
 }
 
-.inline-tag--additional {
+.inline-tag--postpaper {
   flex-shrink: 0;
   padding: 1px 5px;
-  border: 1px solid var(--tag-add-border);
+  border: 1px dashed var(--border-strong);
   border-radius: var(--radius-tag);
-  background: var(--tag-add-bg);
-  color: var(--tag-add-text);
+  background: transparent;
+  color: var(--text-secondary);
   font-size: 10.5px;
-  font-weight: 600;
+  font-weight: 550;
 }
 
 .chart-plot {
@@ -1052,15 +1118,6 @@ td sup,
   margin-top: 2px;
 }
 
-.chart-divider {
-  margin: 8px 0 4px;
-  padding-top: 8px;
-  border-top: 1.5px solid var(--border-strong);
-  font-size: 12px;
-  font-weight: 650;
-  color: var(--text-muted);
-}
-
 .chart-omitted {
   margin-top: 14px;
   padding-top: 10px;
@@ -1079,28 +1136,6 @@ td sup,
   margin: 8px 0 0;
   font-size: 13.5px;
   color: var(--text-muted);
-}
-
-/* 页脚 */
-.site-footer {
-  margin-top: 24px;
-  padding: 20px 4px 8px;
-  border-top: 1px solid var(--border-soft);
-  font-size: 13.5px;
-  color: var(--text-secondary);
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-bottom: 10px;
-  font-weight: 550;
-}
-
-.site-footer p {
-  margin: 5px 0;
-  max-width: 82ch;
 }
 
 @keyframes surface-enter {
@@ -1158,11 +1193,11 @@ td sup,
   }
 
   .hero-stats {
-    gap: 8px;
+    gap: 1px;
   }
 
   .stat-card {
-    padding: 11px 12px;
+    padding: 10px 12px;
   }
 
   .stat-value {
@@ -1173,7 +1208,13 @@ td sup,
     padding: 4px 12px 12px;
   }
 
+  .surface-tabs-row {
+    gap: 8px;
+    padding-bottom: 6px;
+  }
+
   .set-tabs {
+    width: 100%;
     gap: 0;
   }
 
@@ -1201,7 +1242,16 @@ td sup,
   .summary-status {
     width: 100%;
     margin-left: 0;
-    min-height: 0;
+    padding: 0;
+  }
+
+  #summary {
+    font-size: 11.5px;
+    padding: 5px 9px;
+  }
+
+  .legend-sep {
+    display: none;
   }
 
   .group-legend,
@@ -1211,6 +1261,7 @@ td sup,
   }
 
   .table-scroll {
+    overflow: auto;
     max-height: 68vh;
   }
 
@@ -1226,16 +1277,25 @@ td sup,
   }
 
   th:nth-child(2) {
-    min-width: 122px;
-    max-width: 126px;
-    padding-left: 13px;
+    min-width: 132px;
+    max-width: 148px;
+    padding-left: 20px;
     font-size: 13px;
   }
 
+  tbody th[data-category]::before {
+    left: 6px;
+    top: 13px;
+    width: 7px;
+    height: 7px;
+    transform: none;
+  }
+
   .row-tag {
-    display: block;
-    margin: 3px 0 0;
-    width: fit-content;
+    display: inline-block;
+    margin: 3px 4px 0 0;
+    font-size: 10px;
+    padding: 0 5px;
   }
 
   .chart-axis-row {
@@ -1283,9 +1343,9 @@ td sup,
   }
 
   th:nth-child(2) {
-    min-width: 110px;
-    max-width: 114px;
-    padding-left: 11px;
+    min-width: 122px;
+    max-width: 132px;
+    padding-left: 18px;
     font-size: 12.5px;
   }
 }
